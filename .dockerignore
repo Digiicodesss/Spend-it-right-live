@@ -1,0 +1,13 @@
+.git/
+.venv/
+venv/
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/_ref/
+backend/.env
+.env
+backend/data/checkpoints/
+__pycache__/
+*.pyc
+AGENTS.md
