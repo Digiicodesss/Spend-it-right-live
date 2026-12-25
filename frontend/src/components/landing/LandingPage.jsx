@@ -6,7 +6,13 @@ import AsciiWave from "./AsciiWave";
 import CodePreview from "./CodePreview";
 import useRevealObserver from "./useRevealObserver";
 import useAnimatedCounter from "./useAnimatedCounter";
-import { fetchBacktest, fetchHealth, fetchPresets } from "../../lib/api";
+import {
+  fetchBacktest,
+  fetchHealth,
+  fetchPresets,
+  getCachedBacktest,
+  getCachedPresets,
+} from "../../lib/api";
 import {
   briefShortLabel,
   formatCompact,
@@ -106,20 +112,24 @@ export default function LandingPage({ isDark, onToggleTheme, onNavigate }) {
   const [copied, setCopied] = useState(false);
   const [istTime, setIstTime] = useState("");
 
-  // Live background hydration (non-blocking, wakes Render free tier silently).
+  // Live background hydration (SWR cached for instant repeat loads, never blocking).
   const [health, setHealth] = useState(null);
-  const [sunscreenPlan, setSunscreenPlan] = useState(null);
-  const [backtest, setBacktest] = useState(null);
+  const [sunscreenPlan, setSunscreenPlan] = useState(() => {
+    const cached = getCachedPresets();
+    const found = (cached?.presets || []).find((p) => p.brief_id === "sunscreen");
+    return found?.sample_plan || null;
+  });
+  const [backtest, setBacktest] = useState(() => getCachedBacktest());
   const [showWakeNote, setShowWakeNote] = useState(false);
 
   useRevealObserver(rootRef);
 
   useEffect(() => {
     let active = true;
-    let arrived = false;
+    let arrived = Boolean(getCachedBacktest());
     const wakeTimer = setTimeout(() => {
       if (active && !arrived) setShowWakeNote(true);
-    }, 3000);
+    }, 2500);
 
     fetchHealth()
       .then((h) => {

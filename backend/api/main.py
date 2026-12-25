@@ -27,8 +27,9 @@ import numpy as np
 import pandas as pd
 import pulp
 from dotenv import load_dotenv
-from fastapi import FastAPI, HTTPException, Query
+from fastapi import FastAPI, HTTPException, Query, Request
 from fastapi.middleware.cors import CORSMiddleware
+from fastapi.middleware.gzip import GZipMiddleware
 from fastapi.responses import FileResponse, JSONResponse
 from fastapi.staticfiles import StaticFiles
 from sklearn.feature_extraction.text import TfidfVectorizer
@@ -377,6 +378,8 @@ def _load_startup_state() -> dict[str, Any]:
     trend_index, brand_fit_index = _build_fast_scoring_indices(creators_df, pre_test_posts, scout)
 
     gemini_model = get_configured_model_name()
+    available_solvers = pulp.listSolvers(onlyAvailable=True)
+    default_solver = "HiGHS" if "HiGHS" in available_solvers else (available_solvers[0] if available_solvers else "NONE")
     elapsed_ms = (time.perf_counter() - t0) * 1000.0
     log.info(
         "Startup complete in %.1fms | creators=%d | posts=%d | artifacts=%d | gemini_model=%s",
@@ -406,6 +409,8 @@ def _load_startup_state() -> dict[str, Any]:
         "loaded_artifacts": list(REQUIRED_ARTIFACTS),
         "as_of_date": TEST_CUTOFF.isoformat(),
         "gemini_model": gemini_model,
+        "solver_name": default_solver,
+        "pulp_version": pulp.__version__,
     }
 
 
@@ -537,6 +542,7 @@ app = FastAPI(
 )
 
 _default_origins = [
+    "https://spend-it-right-live.vercel.app",
     "http://localhost:5173",
     "http://127.0.0.1:5173",
     "http://localhost:3000",
@@ -546,13 +552,31 @@ _extra_origins = [
     for o in (os.getenv("ALLOWED_ORIGINS") or "").split(",")
     if o.strip()
 ]
+_allowed_origins = list(dict.fromkeys(_default_origins + _extra_origins))
+app.add_middleware(GZipMiddleware, minimum_size=500)
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=_default_origins + _extra_origins,
+    allow_origins=_allowed_origins,
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
 )
+
+
+@app.middleware("http")
+async def add_cache_control_headers(request: Request, call_next):
+    response = await call_next(request)
+    path = request.url.path
+    if path.startswith("/assets/"):
+        response.headers["Cache-Control"] = "public, max-age=31536000, immutable"
+    elif path.startswith("/api/") or path == "/health":
+        response.headers.setdefault("Cache-Control", "no-store")
+    elif path == "/" or path == "/index.html" or (
+        response.headers.get("content-type", "").startswith("text/html")
+    ):
+        response.headers["Cache-Control"] = "no-cache, no-store, must-revalidate"
+        response.headers["Pragma"] = "no-cache"
+    return response
 
 
 # ---------------------------------------------------------------------------
@@ -563,13 +587,12 @@ app.add_middleware(
 @app.get("/health", response_model=HealthResponse, tags=["system"])
 @app.get("/api/health", response_model=HealthResponse, tags=["system"])
 def health() -> HealthResponse:
-    solvers = pulp.listSolvers(onlyAvailable=True)
     return HealthResponse(
         status="ok",
         creator_count=int(len(STATE["creators_df"])),
         post_count=int(STATE["posts_count"]),
-        solver="HiGHS" if "HiGHS" in solvers else (solvers[0] if solvers else "NONE"),
-        pulp_version=pulp.__version__,
+        solver=STATE.get("solver_name", "HiGHS"),
+        pulp_version=STATE.get("pulp_version", pulp.__version__),
         loaded_artifacts=STATE["loaded_artifacts"],
         gemini_configured=is_gemini_configured(),
         gemini_model=STATE.get("gemini_model"),

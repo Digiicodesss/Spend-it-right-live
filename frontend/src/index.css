@@ -114,6 +114,14 @@
     overflow-x: clip;
   }
 
+  button,
+  a,
+  select,
+  input,
+  textarea {
+    touch-action: manipulation;
+  }
+
   .dark input:-webkit-autofill,
   .dark input:-webkit-autofill:hover,
   .dark input:-webkit-autofill:focus,
@@ -153,6 +161,11 @@
   background-image:
     radial-gradient(circle at bottom right, rgba(30, 64, 175, 0.30), transparent 70%),
     linear-gradient(135deg, #000000 0%, #000000 48%, #0a1a3f 100%);
+}
+
+.min-h-dvh {
+  min-height: 100vh;
+  min-height: 100dvh;
 }
 
 .tabular-nums {

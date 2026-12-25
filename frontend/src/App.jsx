@@ -1,14 +1,5 @@
-import { useCallback, useEffect, useRef, useState } from "react";
+import { lazy, Suspense, useCallback, useEffect, useRef, useState } from "react";
 import { Download, Info, Trash2 } from "lucide-react";
-import TopNav from "./components/TopNav";
-import BriefBar from "./components/BriefBar";
-import KpiAndConstraints from "./components/KpiAndConstraints";
-import AllocationTable from "./components/AllocationTable";
-import ConflictsPanel from "./components/ConflictsPanel";
-import ProofAndBacktest from "./components/ProofAndBacktest";
-import CreatorExplorer from "./components/CreatorExplorer";
-import AskDrawer from "./components/AskDrawer";
-import PrintBrief from "./components/PrintBrief";
 import LandingPage from "./components/landing/LandingPage";
 import {
   approvePlan,
@@ -16,6 +7,9 @@ import {
   fetchCreators,
   fetchHealth,
   generatePlan,
+  getCachedBacktest,
+  getCachedCreators,
+  getCachedPresets,
 } from "./lib/api";
 import {
   briefShortLabel,
@@ -23,6 +17,28 @@ import {
   formatINR,
   formatUtcTimestamp,
 } from "./utils/formatters";
+
+// Lazy-load non-landing views & drawer so `/` paints fast without chart/table bundles.
+const TopNav = lazy(() => import("./components/TopNav"));
+const BriefBar = lazy(() => import("./components/BriefBar"));
+const KpiAndConstraints = lazy(() => import("./components/KpiAndConstraints"));
+const AllocationTable = lazy(() => import("./components/AllocationTable"));
+const ConflictsPanel = lazy(() => import("./components/ConflictsPanel"));
+const ProofAndBacktest = lazy(() => import("./components/ProofAndBacktest"));
+const CreatorExplorer = lazy(() => import("./components/CreatorExplorer"));
+const AskDrawer = lazy(() => import("./components/AskDrawer"));
+const PrintBrief = lazy(() => import("./components/PrintBrief"));
+
+function ViewFallback({ label = "Loading view…" }) {
+  return (
+    <div className="flex min-h-[240px] items-center justify-center rounded-xl border border-zinc-200/80 bg-white/60 px-4 py-10 text-xs text-zinc-500 dark:border-white/10 dark:bg-white/[0.02] dark:text-gray-400">
+      <span className="inline-flex items-center gap-2">
+        <span className="h-3.5 w-3.5 animate-spin rounded-full border-2 border-zinc-300 border-t-zinc-700 dark:border-white/20 dark:border-t-white" />
+        {label}
+      </span>
+    </div>
+  );
+}
 
 const APPROVALS_STORAGE_KEY = "spend-it-right-approvals";
 
@@ -110,10 +126,13 @@ export default function App() {
   const [approvalsLoaded, setApprovalsLoaded] = useState(false);
   const [showHistory, setShowHistory] = useState(false);
 
-  const [backtest, setBacktest] = useState(null);
-  const [creatorsCatalog, setCreatorsCatalog] = useState([]);
+  const [backtest, setBacktest] = useState(() => getCachedBacktest());
+  const [creatorsCatalog, setCreatorsCatalog] = useState(() => getCachedCreators() || []);
   const [creatorsLoading, setCreatorsLoading] = useState(false);
-  const [creatorsLoaded, setCreatorsLoaded] = useState(false);
+  const [creatorsLoaded, setCreatorsLoaded] = useState(() => {
+    const cached = getCachedCreators();
+    return Array.isArray(cached) && cached.length > 0;
+  });
   const [creatorsError, setCreatorsError] = useState(null);
   const [assistantOpen, setAssistantOpen] = useState(false);
 
@@ -364,6 +383,19 @@ export default function App() {
     [activePreset, customText, budget, lockedIds, excludedIds]
   );
 
+  // Seed preset Sunscreen plan from SWR cache for instant paint on repeat visits.
+  useEffect(() => {
+    const cachedPresets = getCachedPresets();
+    const found = (cachedPresets?.presets || []).find((p) => p.brief_id === "sunscreen");
+    if (found?.sample_plan) {
+      const ck = makePlanCacheKey({ preset: "sunscreen", text: "", bud: 1_000_000, locked: [], excluded: [] });
+      if (!planCacheRef.current.has(ck)) {
+        planCacheRef.current.set(ck, found.sample_plan);
+      }
+      setPlan((prev) => prev || found.sample_plan);
+    }
+  }, []);
+
   // Smart priority loading & background sequential prefetch (zero choking on single-worker server).
   const startBackgroundPrefetch = useCallback(async () => {
     if (prefetchStartedRef.current) return;
@@ -612,19 +644,23 @@ export default function App() {
     <div className="relative flex min-h-dvh flex-col bg-[#FAFAFA] text-[#18181B] transition-colors duration-150 dark:bg-transparent dark:text-white">
       <div className="midnight-backdrop" aria-hidden="true" />
       <div className="no-print sticky top-0 z-30">
-        <TopNav
-          activeTab={activeTab}
-          onTabChange={handleTabChange}
-          onGoHome={() => navigate("landing")}
-          healthStatus={healthStatus}
-          onToggleAssistant={handleToggleAssistant}
-          assistantOpen={assistantOpen}
-          isDark={isDark}
-          onToggleTheme={handleToggleTheme}
-        />
+        <Suspense fallback={<div className="h-14 border-b border-zinc-200 bg-white/95 dark:border-white/10 dark:bg-black/75" />}>
+          <TopNav
+            activeTab={activeTab}
+            onTabChange={handleTabChange}
+            onGoHome={() => navigate("landing")}
+            healthStatus={healthStatus}
+            onToggleAssistant={handleToggleAssistant}
+            assistantOpen={assistantOpen}
+            isDark={isDark}
+            onToggleTheme={handleToggleTheme}
+          />
+        </Suspense>
       </div>
 
-      <PrintBrief plan={plan} approvedStamp={approvedStamp} />
+      <Suspense fallback={null}>
+        <PrintBrief plan={plan} approvedStamp={approvedStamp} />
+      </Suspense>
 
       <main
         className={`no-print relative z-10 mx-auto w-full max-w-[1360px] flex-1 px-3 py-5 sm:px-6 sm:py-6 lg:px-8 ${
@@ -633,67 +669,73 @@ export default function App() {
       >
         {activeTab === "planner" && (
           <div key="planner" className="animate-tab-enter space-y-6">
-            <BriefBar
-              activePreset={activePreset}
-              activeCustomText={customText}
-              activeBudget={budget}
-              onSelectPreset={handleSelectPreset}
-              onGenerate={(opts) => runOptimization(opts)}
-              loading={loadingPlan}
-              parsedBrief={plan?.parsed_brief}
-            />
-            <KpiAndConstraints
-              plan={plan}
-              backtest={backtest}
-              isBenchmarkContext={isBenchmarkContext}
-              onOpenBacktest={() => handleTabChange("backtest")}
-            />
-            <AllocationTable
-              plan={plan}
-              lockedIds={lockedIds}
-              excludedIds={excludedIds}
-              creatorNamesById={creatorNamesById}
-              onToggleLock={handleToggleLock}
-              onExclude={handleExclude}
-              onRemoveLock={handleRemoveLock}
-              onRemoveExclude={handleRemoveExclude}
-              onResetOverrides={handleResetOverrides}
-              infeasibleError={infeasibleError}
-              errorKind={errorKind}
-              onRetryOptimize={() => runOptimization()}
-              onDismissError={() => setInfeasibleError(null)}
-              onUndoLastOverride={handleUndoLastOverride}
-              onApprove={handleApprove}
-              approvedStamp={approvedStamp}
-              approving={approving}
-              modalOpen={approveModalOpen}
-              onOpenModal={() => openOverlay("approve")}
-              onCloseModal={() => closeOverlay("approve")}
-              loading={loadingPlan}
-            />
-            <ConflictsPanel plan={plan} onQuickLock={handleToggleLock} />
+            <Suspense fallback={<ViewFallback label="Loading planner…" />}>
+              <BriefBar
+                activePreset={activePreset}
+                activeCustomText={customText}
+                activeBudget={budget}
+                onSelectPreset={handleSelectPreset}
+                onGenerate={(opts) => runOptimization(opts)}
+                loading={loadingPlan}
+                parsedBrief={plan?.parsed_brief}
+              />
+              <KpiAndConstraints
+                plan={plan}
+                backtest={backtest}
+                isBenchmarkContext={isBenchmarkContext}
+                onOpenBacktest={() => handleTabChange("backtest")}
+              />
+              <AllocationTable
+                plan={plan}
+                lockedIds={lockedIds}
+                excludedIds={excludedIds}
+                creatorNamesById={creatorNamesById}
+                onToggleLock={handleToggleLock}
+                onExclude={handleExclude}
+                onRemoveLock={handleRemoveLock}
+                onRemoveExclude={handleRemoveExclude}
+                onResetOverrides={handleResetOverrides}
+                infeasibleError={infeasibleError}
+                errorKind={errorKind}
+                onRetryOptimize={() => runOptimization()}
+                onDismissError={() => setInfeasibleError(null)}
+                onUndoLastOverride={handleUndoLastOverride}
+                onApprove={handleApprove}
+                approvedStamp={approvedStamp}
+                approving={approving}
+                modalOpen={approveModalOpen}
+                onOpenModal={() => openOverlay("approve")}
+                onCloseModal={() => closeOverlay("approve")}
+                loading={loadingPlan}
+              />
+              <ConflictsPanel plan={plan} onQuickLock={handleToggleLock} />
+            </Suspense>
           </div>
         )}
 
         {activeTab === "backtest" && (
           <div key="backtest" className="animate-tab-enter">
-            <ProofAndBacktest backtest={backtest} isDark={isDark} />
+            <Suspense fallback={<ViewFallback label="Loading backtest charts…" />}>
+              <ProofAndBacktest backtest={backtest} isDark={isDark} />
+            </Suspense>
           </div>
         )}
 
         {activeTab === "explorer" && (
           <div key="explorer" className="animate-tab-enter">
-            <CreatorExplorer
-              creators={creatorsCatalog}
-              isLoading={creatorsLoading}
-              isLoaded={creatorsLoaded}
-              error={creatorsError}
-              onRetry={() => loadCreatorsCatalog({ force: true })}
-              lockedIds={lockedIds}
-              excludedIds={excludedIds}
-              onLockFromExplorer={handleLockFromExplorer}
-              onExcludeFromExplorer={handleExcludeFromExplorer}
-            />
+            <Suspense fallback={<ViewFallback label="Loading creator catalog…" />}>
+              <CreatorExplorer
+                creators={creatorsCatalog}
+                isLoading={creatorsLoading}
+                isLoaded={creatorsLoaded}
+                error={creatorsError}
+                onRetry={() => loadCreatorsCatalog({ force: true })}
+                lockedIds={lockedIds}
+                excludedIds={excludedIds}
+                onLockFromExplorer={handleLockFromExplorer}
+                onExcludeFromExplorer={handleExcludeFromExplorer}
+              />
+            </Suspense>
           </div>
         )}
       </main>
@@ -843,11 +885,15 @@ export default function App() {
       </footer>
 
       <div className="no-print">
-        <AskDrawer
-          open={assistantOpen}
-          onClose={() => closeOverlay("qa")}
-          plan={plan}
-        />
+        {assistantOpen && (
+          <Suspense fallback={null}>
+            <AskDrawer
+              open={assistantOpen}
+              onClose={() => closeOverlay("qa")}
+              plan={plan}
+            />
+          </Suspense>
+        )}
       </div>
     </div>
   );
