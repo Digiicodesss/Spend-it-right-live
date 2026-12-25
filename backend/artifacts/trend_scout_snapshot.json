@@ -1,0 +1,1606 @@
+{
+  "cutoff_date": "2026-09-25T00:00:00+00:00",
+  "recent_days": 28,
+  "baseline_days": 84,
+  "min_recent_support": 3,
+  "slice_stats": {
+    "fitness_nutrition::long": {
+      "niche": "fitness_nutrition",
+      "is_short": false,
+      "total_posts": 992,
+      "recent_posts": 355,
+      "baseline_posts": 637,
+      "recent_start": "2026-08-28T00:00:00+00:00",
+      "cutoff_date": "2026-09-25T00:00:00+00:00"
+    },
+    "fitness_nutrition::short": {
+      "niche": "fitness_nutrition",
+      "is_short": true,
+      "total_posts": 1254,
+      "recent_posts": 424,
+      "baseline_posts": 830,
+      "recent_start": "2026-08-28T00:00:00+00:00",
+      "cutoff_date": "2026-09-25T00:00:00+00:00"
+    },
+    "gaming_budget_tech::long": {
+      "niche": "gaming_budget_tech",
+      "is_short": false,
+      "total_posts": 1285,
+      "recent_posts": 419,
+      "baseline_posts": 866,
+      "recent_start": "2026-08-28T00:00:00+00:00",
+      "cutoff_date": "2026-09-25T00:00:00+00:00"
+    },
+    "gaming_budget_tech::short": {
+      "niche": "gaming_budget_tech",
+      "is_short": true,
+      "total_posts": 821,
+      "recent_posts": 295,
+      "baseline_posts": 526,
+      "recent_start": "2026-08-28T00:00:00+00:00",
+      "cutoff_date": "2026-09-25T00:00:00+00:00"
+    },
+    "skincare_beauty::long": {
+      "niche": "skincare_beauty",
+      "is_short": false,
+      "total_posts": 731,
+      "recent_posts": 242,
+      "baseline_posts": 489,
+      "recent_start": "2026-08-28T00:00:00+00:00",
+      "cutoff_date": "2026-09-25T00:00:00+00:00"
+    },
+    "skincare_beauty::short": {
+      "niche": "skincare_beauty",
+      "is_short": true,
+      "total_posts": 1436,
+      "recent_posts": 485,
+      "baseline_posts": 951,
+      "recent_start": "2026-08-28T00:00:00+00:00",
+      "cutoff_date": "2026-09-25T00:00:00+00:00"
+    }
+  },
+  "topics_by_slice": {
+    "fitness_nutrition::long": [
+      {
+        "term": "sources",
+        "niche": "fitness_nutrition",
+        "is_short": false,
+        "trend_score": 100.0,
+        "momentum_lift_pct": 550.0,
+        "acceleration_pct": 1200.0,
+        "recent_post_count": 13,
+        "baseline_weekly_avg": 0.5,
+        "recent_weekly_avg": 3.25,
+        "recent_creator_count": 8,
+        "sample_video_ids": [
+          "vFlzLjU-bYo",
+          "676CSvIl-gw",
+          "UyaGeZcpoXY"
+        ]
+      },
+      {
+        "term": "modak",
+        "niche": "fitness_nutrition",
+        "is_short": false,
+        "trend_score": 83.34,
+        "momentum_lift_pct": 700.0,
+        "acceleration_pct": 700.0,
+        "recent_post_count": 7,
+        "baseline_weekly_avg": 0.0,
+        "recent_weekly_avg": 1.75,
+        "recent_creator_count": 4,
+        "sample_video_ids": [
+          "_MzcU9nsmrc",
+          "ZFw7KY0U4RQ",
+          "C7qXbd_KigU"
+        ]
+      },
+      {
+        "term": "running running",
+        "niche": "fitness_nutrition",
+        "is_short": false,
+        "trend_score": 77.21,
+        "momentum_lift_pct": 900.0,
+        "acceleration_pct": 900.0,
+        "recent_post_count": 9,
+        "baseline_weekly_avg": 0.0,
+        "recent_weekly_avg": 2.25,
+        "recent_creator_count": 2,
+        "sample_video_ids": [
+          "kWVx0dYl6-o",
+          "FxxPZIFkJ_M",
+          "RsgA67gDtgM"
+        ]
+      },
+      {
+        "term": "running",
+        "niche": "fitness_nutrition",
+        "is_short": false,
+        "trend_score": 75.15,
+        "momentum_lift_pct": 300.0,
+        "acceleration_pct": 366.7,
+        "recent_post_count": 14,
+        "baseline_weekly_avg": 0.88,
+        "recent_weekly_avg": 3.5,
+        "recent_creator_count": 4,
+        "sample_video_ids": [
+          "8coq0Qbrvs0",
+          "ACjnXo7Bnhk",
+          "kWVx0dYl6-o"
+        ]
+      },
+      {
+        "term": "water",
+        "niche": "fitness_nutrition",
+        "is_short": false,
+        "trend_score": 46.56,
+        "momentum_lift_pct": 100.0,
+        "acceleration_pct": 107.1,
+        "recent_post_count": 29,
+        "baseline_weekly_avg": 3.62,
+        "recent_weekly_avg": 7.25,
+        "recent_creator_count": 12,
+        "sample_video_ids": [
+          "H1TUwcxY_ys",
+          "6qERrHAsR-0",
+          "p58hq5EVrq4"
+        ]
+      },
+      {
+        "term": "chicken",
+        "niche": "fitness_nutrition",
+        "is_short": false,
+        "trend_score": 44.99,
+        "momentum_lift_pct": 214.3,
+        "acceleration_pct": 450.0,
+        "recent_post_count": 11,
+        "baseline_weekly_avg": 0.88,
+        "recent_weekly_avg": 2.75,
+        "recent_creator_count": 8,
+        "sample_video_ids": [
+          "bBnlDrOcKdc",
+          "BH-ZpfO9Hg4",
+          "O3cze2dpa7w"
+        ]
+      },
+      {
+        "term": "yogurt",
+        "niche": "fitness_nutrition",
+        "is_short": false,
+        "trend_score": 44.31,
+        "momentum_lift_pct": 300.0,
+        "acceleration_pct": 600.0,
+        "recent_post_count": 6,
+        "baseline_weekly_avg": 0.38,
+        "recent_weekly_avg": 1.5,
+        "recent_creator_count": 4,
+        "sample_video_ids": [
+          "NNa6pGdUrRY",
+          "NyT2xkA64aQ",
+          "xNT_p5irSfE"
+        ]
+      },
+      {
+        "term": "save",
+        "niche": "fitness_nutrition",
+        "is_short": false,
+        "trend_score": 44.17,
+        "momentum_lift_pct": 357.1,
+        "acceleration_pct": 300.0,
+        "recent_post_count": 16,
+        "baseline_weekly_avg": 0.88,
+        "recent_weekly_avg": 4.0,
+        "recent_creator_count": 10,
+        "sample_video_ids": [
+          "X0YysxyW6QI",
+          "o-Yc9uMHW38",
+          "baZBjNxUkYA"
+        ]
+      },
+      {
+        "term": "preparation",
+        "niche": "fitness_nutrition",
+        "is_short": false,
+        "trend_score": 42.75,
+        "momentum_lift_pct": 240.0,
+        "acceleration_pct": 142.9,
+        "recent_post_count": 17,
+        "baseline_weekly_avg": 1.25,
+        "recent_weekly_avg": 4.25,
+        "recent_creator_count": 5,
+        "sample_video_ids": [
+          "k4CiYCjVCuM",
+          "Gtm9zv5ezr8",
+          "FxxPZIFkJ_M"
+        ]
+      },
+      {
+        "term": "coming",
+        "niche": "fitness_nutrition",
+        "is_short": false,
+        "trend_score": 40.57,
+        "momentum_lift_pct": 200.0,
+        "acceleration_pct": 200.0,
+        "recent_post_count": 6,
+        "baseline_weekly_avg": 0.5,
+        "recent_weekly_avg": 1.5,
+        "recent_creator_count": 6,
+        "sample_video_ids": [
+          "h5jU9yjSQ8k",
+          "hr1HhPAOr30",
+          "AY0FA0pL3pw"
+        ]
+      },
+      {
+        "term": "fitnesstips",
+        "niche": "fitness_nutrition",
+        "is_short": false,
+        "trend_score": 40.25,
+        "momentum_lift_pct": 350.0,
+        "acceleration_pct": 300.0,
+        "recent_post_count": 4,
+        "baseline_weekly_avg": 0.12,
+        "recent_weekly_avg": 1.0,
+        "recent_creator_count": 3,
+        "sample_video_ids": [
+          "KLQRp2PixtQ",
+          "j3-M3MEdKSc",
+          "dh2rMLC5194"
+        ]
+      },
+      {
+        "term": "white",
+        "niche": "fitness_nutrition",
+        "is_short": false,
+        "trend_score": 40.24,
+        "momentum_lift_pct": 900.0,
+        "acceleration_pct": 1000.0,
+        "recent_post_count": 10,
+        "baseline_weekly_avg": 0.25,
+        "recent_weekly_avg": 2.5,
+        "recent_creator_count": 7,
+        "sample_video_ids": [
+          "lTiobaFPoEM",
+          "yho1BamZiCM",
+          "ILOLW3lM2cI"
+        ]
+      },
+      {
+        "term": "fiber",
+        "niche": "fitness_nutrition",
+        "is_short": false,
+        "trend_score": 39.51,
+        "momentum_lift_pct": 111.8,
+        "acceleration_pct": 500.0,
+        "recent_post_count": 18,
+        "baseline_weekly_avg": 2.12,
+        "recent_weekly_avg": 4.5,
+        "recent_creator_count": 6,
+        "sample_video_ids": [
+          "vFlzLjU-bYo",
+          "676CSvIl-gw",
+          "UyaGeZcpoXY"
+        ]
+      },
+      {
+        "term": "trip",
+        "niche": "fitness_nutrition",
+        "is_short": false,
+        "trend_score": 38.29,
+        "momentum_lift_pct": 600.0,
+        "acceleration_pct": 700.0,
+        "recent_post_count": 7,
+        "baseline_weekly_avg": 0.25,
+        "recent_weekly_avg": 1.75,
+        "recent_creator_count": 3,
+        "sample_video_ids": [
+          "FS7N3xqAWmQ",
+          "MswAJtRdzlY",
+          "w7fbXzJL-7k"
+        ]
+      },
+      {
+        "term": "garlic",
+        "niche": "fitness_nutrition",
+        "is_short": false,
+        "trend_score": 38.1,
+        "momentum_lift_pct": 200.0,
+        "acceleration_pct": 170.0,
+        "recent_post_count": 27,
+        "baseline_weekly_avg": 2.25,
+        "recent_weekly_avg": 6.75,
+        "recent_creator_count": 9,
+        "sample_video_ids": [
+          "lTiobaFPoEM",
+          "PaLMYUKabkE",
+          "_8QVyzp70qM"
+        ]
+      }
+    ],
+    "fitness_nutrition::short": [
+      {
+        "term": "modak",
+        "niche": "fitness_nutrition",
+        "is_short": true,
+        "trend_score": 100.0,
+        "momentum_lift_pct": 2200.0,
+        "acceleration_pct": 2200.0,
+        "recent_post_count": 22,
+        "baseline_weekly_avg": 0.0,
+        "recent_weekly_avg": 5.5,
+        "recent_creator_count": 7,
+        "sample_video_ids": [
+          "Jl-5q0QRFdc",
+          "waEe2bvtzrM",
+          "AkeZXKc-hj8"
+        ]
+      },
+      {
+        "term": "modak recipe",
+        "niche": "fitness_nutrition",
+        "is_short": true,
+        "trend_score": 54.98,
+        "momentum_lift_pct": 1900.0,
+        "acceleration_pct": 1900.0,
+        "recent_post_count": 19,
+        "baseline_weekly_avg": 0.0,
+        "recent_weekly_avg": 4.75,
+        "recent_creator_count": 5,
+        "sample_video_ids": [
+          "brEupWOvFU0",
+          "vkiPZ-D9Wxw",
+          "GtYT8bM6ej0"
+        ]
+      },
+      {
+        "term": "ganesh",
+        "niche": "fitness_nutrition",
+        "is_short": true,
+        "trend_score": 46.31,
+        "momentum_lift_pct": 2000.0,
+        "acceleration_pct": 2000.0,
+        "recent_post_count": 20,
+        "baseline_weekly_avg": 0.0,
+        "recent_weekly_avg": 5.0,
+        "recent_creator_count": 8,
+        "sample_video_ids": [
+          "Gnzt2qXOzJQ",
+          "R_hCVlASFIg",
+          "AkeZXKc-hj8"
+        ]
+      },
+      {
+        "term": "chaturthi",
+        "niche": "fitness_nutrition",
+        "is_short": true,
+        "trend_score": 38.74,
+        "momentum_lift_pct": 1900.0,
+        "acceleration_pct": 1900.0,
+        "recent_post_count": 19,
+        "baseline_weekly_avg": 0.0,
+        "recent_weekly_avg": 4.75,
+        "recent_creator_count": 8,
+        "sample_video_ids": [
+          "Gnzt2qXOzJQ",
+          "R_hCVlASFIg",
+          "AkeZXKc-hj8"
+        ]
+      },
+      {
+        "term": "ganesh chaturthi",
+        "niche": "fitness_nutrition",
+        "is_short": true,
+        "trend_score": 38.68,
+        "momentum_lift_pct": 1900.0,
+        "acceleration_pct": 1900.0,
+        "recent_post_count": 19,
+        "baseline_weekly_avg": 0.0,
+        "recent_weekly_avg": 4.75,
+        "recent_creator_count": 8,
+        "sample_video_ids": [
+          "Gnzt2qXOzJQ",
+          "R_hCVlASFIg",
+          "AkeZXKc-hj8"
+        ]
+      },
+      {
+        "term": "recipe modak",
+        "niche": "fitness_nutrition",
+        "is_short": true,
+        "trend_score": 23.75,
+        "momentum_lift_pct": 1500.0,
+        "acceleration_pct": 1500.0,
+        "recent_post_count": 15,
+        "baseline_weekly_avg": 0.0,
+        "recent_weekly_avg": 3.75,
+        "recent_creator_count": 4,
+        "sample_video_ids": [
+          "vkiPZ-D9Wxw",
+          "GtYT8bM6ej0",
+          "KcFDrC0pzz8"
+        ]
+      },
+      {
+        "term": "janmashtami",
+        "niche": "fitness_nutrition",
+        "is_short": true,
+        "trend_score": 23.35,
+        "momentum_lift_pct": 1000.0,
+        "acceleration_pct": 1000.0,
+        "recent_post_count": 10,
+        "baseline_weekly_avg": 0.0,
+        "recent_weekly_avg": 2.5,
+        "recent_creator_count": 6,
+        "sample_video_ids": [
+          "i5Yq8-etlTo",
+          "xv4QyHn5bMk",
+          "f1R8NvlTSaA"
+        ]
+      },
+      {
+        "term": "modak modak",
+        "niche": "fitness_nutrition",
+        "is_short": true,
+        "trend_score": 21.55,
+        "momentum_lift_pct": 1400.0,
+        "acceleration_pct": 1400.0,
+        "recent_post_count": 14,
+        "baseline_weekly_avg": 0.0,
+        "recent_weekly_avg": 3.5,
+        "recent_creator_count": 5,
+        "sample_video_ids": [
+          "Jl-5q0QRFdc",
+          "CK4iNfaAnng",
+          "vkiPZ-D9Wxw"
+        ]
+      },
+      {
+        "term": "recipe ganesh",
+        "niche": "fitness_nutrition",
+        "is_short": true,
+        "trend_score": 19.33,
+        "momentum_lift_pct": 1600.0,
+        "acceleration_pct": 1600.0,
+        "recent_post_count": 16,
+        "baseline_weekly_avg": 0.0,
+        "recent_weekly_avg": 4.0,
+        "recent_creator_count": 5,
+        "sample_video_ids": [
+          "AkeZXKc-hj8",
+          "JrJai8eQ9aI",
+          "R_hCVlASFIg"
+        ]
+      },
+      {
+        "term": "special",
+        "niche": "fitness_nutrition",
+        "is_short": true,
+        "trend_score": 16.56,
+        "momentum_lift_pct": 275.0,
+        "acceleration_pct": 172.7,
+        "recent_post_count": 30,
+        "baseline_weekly_avg": 2.0,
+        "recent_weekly_avg": 7.5,
+        "recent_creator_count": 14,
+        "sample_video_ids": [
+          "sycK6mEf0Nc",
+          "DQj2UOeb9-0",
+          "9O1mtiemFJs"
+        ]
+      },
+      {
+        "term": "chaturthi special",
+        "niche": "fitness_nutrition",
+        "is_short": true,
+        "trend_score": 15.19,
+        "momentum_lift_pct": 1300.0,
+        "acceleration_pct": 1300.0,
+        "recent_post_count": 13,
+        "baseline_weekly_avg": 0.0,
+        "recent_weekly_avg": 3.25,
+        "recent_creator_count": 6,
+        "sample_video_ids": [
+          "JrJai8eQ9aI",
+          "R_hCVlASFIg",
+          "75bglc23TWE"
+        ]
+      },
+      {
+        "term": "september",
+        "niche": "fitness_nutrition",
+        "is_short": true,
+        "trend_score": 12.8,
+        "momentum_lift_pct": 500.0,
+        "acceleration_pct": 500.0,
+        "recent_post_count": 5,
+        "baseline_weekly_avg": 0.0,
+        "recent_weekly_avg": 1.25,
+        "recent_creator_count": 4,
+        "sample_video_ids": [
+          "E8gPagw_Tjo",
+          "hl9PO98kai0",
+          "WMyTVMw9VdE"
+        ]
+      },
+      {
+        "term": "modak recipes",
+        "niche": "fitness_nutrition",
+        "is_short": true,
+        "trend_score": 11.53,
+        "momentum_lift_pct": 1100.0,
+        "acceleration_pct": 1100.0,
+        "recent_post_count": 11,
+        "baseline_weekly_avg": 0.0,
+        "recent_weekly_avg": 2.75,
+        "recent_creator_count": 4,
+        "sample_video_ids": [
+          "Jl-5q0QRFdc",
+          "AkeZXKc-hj8",
+          "GtYT8bM6ej0"
+        ]
+      },
+      {
+        "term": "janmashtami special",
+        "niche": "fitness_nutrition",
+        "is_short": true,
+        "trend_score": 11.35,
+        "momentum_lift_pct": 900.0,
+        "acceleration_pct": 900.0,
+        "recent_post_count": 9,
+        "baseline_weekly_avg": 0.0,
+        "recent_weekly_avg": 2.25,
+        "recent_creator_count": 5,
+        "sample_video_ids": [
+          "1_dj5dWFO28",
+          "mSHAiJgIMVU",
+          "xv4QyHn5bMk"
+        ]
+      },
+      {
+        "term": "festive",
+        "niche": "fitness_nutrition",
+        "is_short": true,
+        "trend_score": 11.13,
+        "momentum_lift_pct": 650.0,
+        "acceleration_pct": 400.0,
+        "recent_post_count": 15,
+        "baseline_weekly_avg": 0.5,
+        "recent_weekly_avg": 3.75,
+        "recent_creator_count": 9,
+        "sample_video_ids": [
+          "d9jak2PdeNc",
+          "Gnzt2qXOzJQ",
+          "75bglc23TWE"
+        ]
+      }
+    ],
+    "gaming_budget_tech::long": [
+      {
+        "term": "iphone duo",
+        "niche": "gaming_budget_tech",
+        "is_short": false,
+        "trend_score": 100.0,
+        "momentum_lift_pct": 1000.0,
+        "acceleration_pct": 1000.0,
+        "recent_post_count": 10,
+        "baseline_weekly_avg": 0.0,
+        "recent_weekly_avg": 2.5,
+        "recent_creator_count": 8,
+        "sample_video_ids": [
+          "tLeQSc-LN9k",
+          "KgbE1JwCII4",
+          "UvR22wkjMj0"
+        ]
+      },
+      {
+        "term": "iphone",
+        "niche": "gaming_budget_tech",
+        "is_short": false,
+        "trend_score": 93.76,
+        "momentum_lift_pct": 291.3,
+        "acceleration_pct": 200.0,
+        "recent_post_count": 45,
+        "baseline_weekly_avg": 2.88,
+        "recent_weekly_avg": 11.25,
+        "recent_creator_count": 20,
+        "sample_video_ids": [
+          "mn3ewQvVCSQ",
+          "8MLlUafCvFM",
+          "msthIq99lZg"
+        ]
+      },
+      {
+        "term": "billion",
+        "niche": "gaming_budget_tech",
+        "is_short": false,
+        "trend_score": 73.0,
+        "momentum_lift_pct": 1020.0,
+        "acceleration_pct": 460.0,
+        "recent_post_count": 28,
+        "baseline_weekly_avg": 0.62,
+        "recent_weekly_avg": 7.0,
+        "recent_creator_count": 8,
+        "sample_video_ids": [
+          "bbh4gX4kli8",
+          "XJvfB4V99Dg",
+          "JcUAoyPWVAY"
+        ]
+      },
+      {
+        "term": "big billion",
+        "niche": "gaming_budget_tech",
+        "is_short": false,
+        "trend_score": 71.47,
+        "momentum_lift_pct": 1020.0,
+        "acceleration_pct": 460.0,
+        "recent_post_count": 28,
+        "baseline_weekly_avg": 0.62,
+        "recent_weekly_avg": 7.0,
+        "recent_creator_count": 8,
+        "sample_video_ids": [
+          "bbh4gX4kli8",
+          "XJvfB4V99Dg",
+          "JcUAoyPWVAY"
+        ]
+      },
+      {
+        "term": "iphone iphone",
+        "niche": "gaming_budget_tech",
+        "is_short": false,
+        "trend_score": 56.8,
+        "momentum_lift_pct": 354.5,
+        "acceleration_pct": 316.7,
+        "recent_post_count": 25,
+        "baseline_weekly_avg": 1.38,
+        "recent_weekly_avg": 6.25,
+        "recent_creator_count": 11,
+        "sample_video_ids": [
+          "Wuq1a-Fjbh0",
+          "hlDqbMeX4OM",
+          "JwFRjmvohb8"
+        ]
+      },
+      {
+        "term": "bbd",
+        "niche": "gaming_budget_tech",
+        "is_short": false,
+        "trend_score": 49.03,
+        "momentum_lift_pct": 1700.0,
+        "acceleration_pct": 800.0,
+        "recent_post_count": 18,
+        "baseline_weekly_avg": 0.25,
+        "recent_weekly_avg": 4.5,
+        "recent_creator_count": 6,
+        "sample_video_ids": [
+          "kH3gNd2I774",
+          "JcUAoyPWVAY",
+          "gq7kqZ_j9Dc"
+        ]
+      },
+      {
+        "term": "boltt",
+        "niche": "gaming_budget_tech",
+        "is_short": false,
+        "trend_score": 47.47,
+        "momentum_lift_pct": 1000.0,
+        "acceleration_pct": 1000.0,
+        "recent_post_count": 11,
+        "baseline_weekly_avg": 0.25,
+        "recent_weekly_avg": 2.75,
+        "recent_creator_count": 5,
+        "sample_video_ids": [
+          "tizQTaJnH8Q",
+          "q5V2fR80icE",
+          "Ta02moT9ZOs"
+        ]
+      },
+      {
+        "term": "iphone camera",
+        "niche": "gaming_budget_tech",
+        "is_short": false,
+        "trend_score": 39.09,
+        "momentum_lift_pct": 550.0,
+        "acceleration_pct": 500.0,
+        "recent_post_count": 6,
+        "baseline_weekly_avg": 0.12,
+        "recent_weekly_avg": 1.5,
+        "recent_creator_count": 5,
+        "sample_video_ids": [
+          "z7RuUbDow70",
+          "ufH8tv-iyPA",
+          "Wuq1a-Fjbh0"
+        ]
+      },
+      {
+        "term": "big",
+        "niche": "gaming_budget_tech",
+        "is_short": false,
+        "trend_score": 37.21,
+        "momentum_lift_pct": 371.4,
+        "acceleration_pct": 230.0,
+        "recent_post_count": 33,
+        "baseline_weekly_avg": 1.75,
+        "recent_weekly_avg": 8.25,
+        "recent_creator_count": 13,
+        "sample_video_ids": [
+          "bbh4gX4kli8",
+          "XJvfB4V99Dg",
+          "JcUAoyPWVAY"
+        ]
+      },
+      {
+        "term": "ace",
+        "niche": "gaming_budget_tech",
+        "is_short": false,
+        "trend_score": 32.72,
+        "momentum_lift_pct": 700.0,
+        "acceleration_pct": 700.0,
+        "recent_post_count": 7,
+        "baseline_weekly_avg": 0.0,
+        "recent_weekly_avg": 1.75,
+        "recent_creator_count": 4,
+        "sample_video_ids": [
+          "Ta02moT9ZOs",
+          "7cEbpxlDncw",
+          "Hjt4YBZxrIs"
+        ]
+      },
+      {
+        "term": "duo iphone",
+        "niche": "gaming_budget_tech",
+        "is_short": false,
+        "trend_score": 32.15,
+        "momentum_lift_pct": 600.0,
+        "acceleration_pct": 600.0,
+        "recent_post_count": 6,
+        "baseline_weekly_avg": 0.0,
+        "recent_weekly_avg": 1.5,
+        "recent_creator_count": 5,
+        "sample_video_ids": [
+          "UvR22wkjMj0",
+          "tLeQSc-LN9k",
+          "TifukQlsFF4"
+        ]
+      },
+      {
+        "term": "apple",
+        "niche": "gaming_budget_tech",
+        "is_short": false,
+        "trend_score": 26.92,
+        "momentum_lift_pct": 111.1,
+        "acceleration_pct": 137.5,
+        "recent_post_count": 19,
+        "baseline_weekly_avg": 2.25,
+        "recent_weekly_avg": 4.75,
+        "recent_creator_count": 12,
+        "sample_video_ids": [
+          "ywU9xIJDokY",
+          "C3nYliFAuU8",
+          "iqNL0iEm53Q"
+        ]
+      },
+      {
+        "term": "evo",
+        "niche": "gaming_budget_tech",
+        "is_short": false,
+        "trend_score": 23.81,
+        "momentum_lift_pct": 750.0,
+        "acceleration_pct": 700.0,
+        "recent_post_count": 8,
+        "baseline_weekly_avg": 0.12,
+        "recent_weekly_avg": 2.0,
+        "recent_creator_count": 6,
+        "sample_video_ids": [
+          "q5V2fR80icE",
+          "Ta02moT9ZOs",
+          "Hjt4YBZxrIs"
+        ]
+      },
+      {
+        "term": "duo",
+        "niche": "gaming_budget_tech",
+        "is_short": false,
+        "trend_score": 23.25,
+        "momentum_lift_pct": 340.0,
+        "acceleration_pct": 1100.0,
+        "recent_post_count": 11,
+        "baseline_weekly_avg": 0.62,
+        "recent_weekly_avg": 2.75,
+        "recent_creator_count": 8,
+        "sample_video_ids": [
+          "WaR_u4x2diY",
+          "tLeQSc-LN9k",
+          "KgbE1JwCII4"
+        ]
+      },
+      {
+        "term": "iphone18pro",
+        "niche": "gaming_budget_tech",
+        "is_short": false,
+        "trend_score": 22.96,
+        "momentum_lift_pct": 800.0,
+        "acceleration_pct": 800.0,
+        "recent_post_count": 8,
+        "baseline_weekly_avg": 0.0,
+        "recent_weekly_avg": 2.0,
+        "recent_creator_count": 4,
+        "sample_video_ids": [
+          "msthIq99lZg",
+          "QTAE95J_37U",
+          "hlDqbMeX4OM"
+        ]
+      }
+    ],
+    "gaming_budget_tech::short": [
+      {
+        "term": "bbd",
+        "niche": "gaming_budget_tech",
+        "is_short": true,
+        "trend_score": 100.0,
+        "momentum_lift_pct": 550.0,
+        "acceleration_pct": 600.0,
+        "recent_post_count": 6,
+        "baseline_weekly_avg": 0.12,
+        "recent_weekly_avg": 1.5,
+        "recent_creator_count": 3,
+        "sample_video_ids": [
+          "tMY_jurRF94",
+          "mePmocv-tKg",
+          "ijwXQv_ecTM"
+        ]
+      },
+      {
+        "term": "actually",
+        "niche": "gaming_budget_tech",
+        "is_short": true,
+        "trend_score": 81.35,
+        "momentum_lift_pct": 154.5,
+        "acceleration_pct": 180.0,
+        "recent_post_count": 14,
+        "baseline_weekly_avg": 1.38,
+        "recent_weekly_avg": 3.5,
+        "recent_creator_count": 8,
+        "sample_video_ids": [
+          "mw6bCdK3Vhg",
+          "-PU58Hsl9qk",
+          "8gobEswTFZU"
+        ]
+      },
+      {
+        "term": "speed",
+        "niche": "gaming_budget_tech",
+        "is_short": true,
+        "trend_score": 71.22,
+        "momentum_lift_pct": 300.0,
+        "acceleration_pct": 500.0,
+        "recent_post_count": 6,
+        "baseline_weekly_avg": 0.38,
+        "recent_weekly_avg": 1.5,
+        "recent_creator_count": 5,
+        "sample_video_ids": [
+          "3HB3PBsRO7Y",
+          "W6rnAWG0WDs",
+          "KD8lDFWLmWs"
+        ]
+      },
+      {
+        "term": "airpods",
+        "niche": "gaming_budget_tech",
+        "is_short": true,
+        "trend_score": 67.43,
+        "momentum_lift_pct": 550.0,
+        "acceleration_pct": 600.0,
+        "recent_post_count": 6,
+        "baseline_weekly_avg": 0.12,
+        "recent_weekly_avg": 1.5,
+        "recent_creator_count": 3,
+        "sample_video_ids": [
+          "2YFxp_t_FQU",
+          "SsamN_KtiL4",
+          "tTHBsjy96-E"
+        ]
+      },
+      {
+        "term": "apple",
+        "niche": "gaming_budget_tech",
+        "is_short": true,
+        "trend_score": 65.73,
+        "momentum_lift_pct": 216.7,
+        "acceleration_pct": 137.5,
+        "recent_post_count": 19,
+        "baseline_weekly_avg": 1.5,
+        "recent_weekly_avg": 4.75,
+        "recent_creator_count": 10,
+        "sample_video_ids": [
+          "AM_NrKnsPZI",
+          "n9QJ-WKypDc",
+          "JL8kOTJFS2w"
+        ]
+      },
+      {
+        "term": "iphone",
+        "niche": "gaming_budget_tech",
+        "is_short": true,
+        "trend_score": 62.9,
+        "momentum_lift_pct": 150.0,
+        "acceleration_pct": 150.0,
+        "recent_post_count": 20,
+        "baseline_weekly_avg": 2.0,
+        "recent_weekly_avg": 5.0,
+        "recent_creator_count": 12,
+        "sample_video_ids": [
+          "ijwXQv_ecTM",
+          "Q-uDBHOciRw",
+          "AM_NrKnsPZI"
+        ]
+      },
+      {
+        "term": "beginners",
+        "niche": "gaming_budget_tech",
+        "is_short": true,
+        "trend_score": 61.76,
+        "momentum_lift_pct": 350.0,
+        "acceleration_pct": 300.0,
+        "recent_post_count": 4,
+        "baseline_weekly_avg": 0.12,
+        "recent_weekly_avg": 1.0,
+        "recent_creator_count": 4,
+        "sample_video_ids": [
+          "JQaQrIZHMoc",
+          "PwcT_W1muuQ",
+          "MwYglNgnoOk"
+        ]
+      },
+      {
+        "term": "camera",
+        "niche": "gaming_budget_tech",
+        "is_short": true,
+        "trend_score": 58.92,
+        "momentum_lift_pct": 140.0,
+        "acceleration_pct": 100.0,
+        "recent_post_count": 24,
+        "baseline_weekly_avg": 2.5,
+        "recent_weekly_avg": 6.0,
+        "recent_creator_count": 9,
+        "sample_video_ids": [
+          "lTiHTLS90ug",
+          "eot_DcXZuCg",
+          "696FwG1P3qI"
+        ]
+      },
+      {
+        "term": "screen",
+        "niche": "gaming_budget_tech",
+        "is_short": true,
+        "trend_score": 45.19,
+        "momentum_lift_pct": 300.0,
+        "acceleration_pct": 100.0,
+        "recent_post_count": 6,
+        "baseline_weekly_avg": 0.38,
+        "recent_weekly_avg": 1.5,
+        "recent_creator_count": 5,
+        "sample_video_ids": [
+          "F1RNsEgSS-w",
+          "JL8kOTJFS2w",
+          "5pFLXAOxkNQ"
+        ]
+      },
+      {
+        "term": "hike",
+        "niche": "gaming_budget_tech",
+        "is_short": true,
+        "trend_score": 41.29,
+        "momentum_lift_pct": 500.0,
+        "acceleration_pct": 600.0,
+        "recent_post_count": 6,
+        "baseline_weekly_avg": 0.25,
+        "recent_weekly_avg": 1.5,
+        "recent_creator_count": 5,
+        "sample_video_ids": [
+          "BSAPAIAe3Vg",
+          "tKssTbJWi6Q",
+          "FNR6O34N2Sw"
+        ]
+      },
+      {
+        "term": "bought",
+        "niche": "gaming_budget_tech",
+        "is_short": true,
+        "trend_score": 39.89,
+        "momentum_lift_pct": 400.0,
+        "acceleration_pct": 400.0,
+        "recent_post_count": 5,
+        "baseline_weekly_avg": 0.25,
+        "recent_weekly_avg": 1.25,
+        "recent_creator_count": 3,
+        "sample_video_ids": [
+          "osNSZpzwgPU",
+          "lH_PJjXJfFI",
+          "KU6q613puW8"
+        ]
+      },
+      {
+        "term": "folding",
+        "niche": "gaming_budget_tech",
+        "is_short": true,
+        "trend_score": 36.01,
+        "momentum_lift_pct": 300.0,
+        "acceleration_pct": 300.0,
+        "recent_post_count": 3,
+        "baseline_weekly_avg": 0.0,
+        "recent_weekly_avg": 0.75,
+        "recent_creator_count": 3,
+        "sample_video_ids": [
+          "8gobEswTFZU",
+          "P3rf2YwvFtU",
+          "I_z-dxraewA"
+        ]
+      },
+      {
+        "term": "minecraft",
+        "niche": "gaming_budget_tech",
+        "is_short": true,
+        "trend_score": 35.66,
+        "momentum_lift_pct": 233.3,
+        "acceleration_pct": 150.0,
+        "recent_post_count": 5,
+        "baseline_weekly_avg": 0.38,
+        "recent_weekly_avg": 1.25,
+        "recent_creator_count": 2,
+        "sample_video_ids": [
+          "ct369w1xu-Q",
+          "3Iu5jricfsE",
+          "jnDxcGCg8WI"
+        ]
+      },
+      {
+        "term": "tech news",
+        "niche": "gaming_budget_tech",
+        "is_short": true,
+        "trend_score": 35.19,
+        "momentum_lift_pct": 500.0,
+        "acceleration_pct": 500.0,
+        "recent_post_count": 5,
+        "baseline_weekly_avg": 0.0,
+        "recent_weekly_avg": 1.25,
+        "recent_creator_count": 3,
+        "sample_video_ids": [
+          "5mkuYUY8FwU",
+          "FNR6O34N2Sw",
+          "rf7TH_g07Fs"
+        ]
+      },
+      {
+        "term": "body",
+        "niche": "gaming_budget_tech",
+        "is_short": true,
+        "trend_score": 34.21,
+        "momentum_lift_pct": 200.0,
+        "acceleration_pct": 50.0,
+        "recent_post_count": 3,
+        "baseline_weekly_avg": 0.25,
+        "recent_weekly_avg": 0.75,
+        "recent_creator_count": 3,
+        "sample_video_ids": [
+          "H-xwYsbqb3U",
+          "PwcT_W1muuQ",
+          "e0r3SVhWul0"
+        ]
+      }
+    ],
+    "skincare_beauty::long": [
+      {
+        "term": "years",
+        "niche": "skincare_beauty",
+        "is_short": false,
+        "trend_score": 100.0,
+        "momentum_lift_pct": 750.0,
+        "acceleration_pct": 750.0,
+        "recent_post_count": 17,
+        "baseline_weekly_avg": 0.5,
+        "recent_weekly_avg": 4.25,
+        "recent_creator_count": 7,
+        "sample_video_ids": [
+          "cbyuHc5QeqI",
+          "EPSXqH9NWB8",
+          "hMpqWhDOREg"
+        ]
+      },
+      {
+        "term": "wonder",
+        "niche": "skincare_beauty",
+        "is_short": false,
+        "trend_score": 50.55,
+        "momentum_lift_pct": 1150.0,
+        "acceleration_pct": 1200.0,
+        "recent_post_count": 12,
+        "baseline_weekly_avg": 0.12,
+        "recent_weekly_avg": 3.0,
+        "recent_creator_count": 3,
+        "sample_video_ids": [
+          "JwHSJaIxWqA",
+          "WXEPs7RrEDo",
+          "Q59A0Kx2tq4"
+        ]
+      },
+      {
+        "term": "big",
+        "niche": "skincare_beauty",
+        "is_short": false,
+        "trend_score": 49.66,
+        "momentum_lift_pct": 450.0,
+        "acceleration_pct": 500.0,
+        "recent_post_count": 5,
+        "baseline_weekly_avg": 0.12,
+        "recent_weekly_avg": 1.25,
+        "recent_creator_count": 5,
+        "sample_video_ids": [
+          "o8RrpwP9epg",
+          "vekSJrZNkXI",
+          "TAM5e2OeRwg"
+        ]
+      },
+      {
+        "term": "ready",
+        "niche": "skincare_beauty",
+        "is_short": false,
+        "trend_score": 43.21,
+        "momentum_lift_pct": 118.2,
+        "acceleration_pct": 71.4,
+        "recent_post_count": 12,
+        "baseline_weekly_avg": 1.38,
+        "recent_weekly_avg": 3.0,
+        "recent_creator_count": 10,
+        "sample_video_ids": [
+          "qQBjAGN8JCQ",
+          "TAM5e2OeRwg",
+          "P9ajdN4K9AA"
+        ]
+      },
+      {
+        "term": "moments",
+        "niche": "skincare_beauty",
+        "is_short": false,
+        "trend_score": 34.38,
+        "momentum_lift_pct": 500.0,
+        "acceleration_pct": 400.0,
+        "recent_post_count": 15,
+        "baseline_weekly_avg": 0.62,
+        "recent_weekly_avg": 3.75,
+        "recent_creator_count": 4,
+        "sample_video_ids": [
+          "rkrxjBPtWt8",
+          "lxFrBOZ2g8s",
+          "3Suy8dc_jqI"
+        ]
+      },
+      {
+        "term": "nostalgia",
+        "niche": "skincare_beauty",
+        "is_short": false,
+        "trend_score": 28.79,
+        "momentum_lift_pct": 1100.0,
+        "acceleration_pct": 1100.0,
+        "recent_post_count": 11,
+        "baseline_weekly_avg": 0.0,
+        "recent_weekly_avg": 2.75,
+        "recent_creator_count": 2,
+        "sample_video_ids": [
+          "81qWedcL8d4",
+          "lzcfWpVljmU",
+          "3Suy8dc_jqI"
+        ]
+      },
+      {
+        "term": "bag",
+        "niche": "skincare_beauty",
+        "is_short": false,
+        "trend_score": 25.99,
+        "momentum_lift_pct": 140.0,
+        "acceleration_pct": 200.0,
+        "recent_post_count": 6,
+        "baseline_weekly_avg": 0.62,
+        "recent_weekly_avg": 1.5,
+        "recent_creator_count": 6,
+        "sample_video_ids": [
+          "s-mYOpkDO8s",
+          "u-Eoy-8z3IM",
+          "_e-erCMca08"
+        ]
+      },
+      {
+        "term": "special",
+        "niche": "skincare_beauty",
+        "is_short": false,
+        "trend_score": 24.54,
+        "momentum_lift_pct": 220.0,
+        "acceleration_pct": 128.6,
+        "recent_post_count": 16,
+        "baseline_weekly_avg": 1.25,
+        "recent_weekly_avg": 4.0,
+        "recent_creator_count": 5,
+        "sample_video_ids": [
+          "TAM5e2OeRwg",
+          "rkrxjBPtWt8",
+          "ESg7k5qbDLQ"
+        ]
+      },
+      {
+        "term": "wear",
+        "niche": "skincare_beauty",
+        "is_short": false,
+        "trend_score": 23.75,
+        "momentum_lift_pct": 84.6,
+        "acceleration_pct": 20.0,
+        "recent_post_count": 12,
+        "baseline_weekly_avg": 1.62,
+        "recent_weekly_avg": 3.0,
+        "recent_creator_count": 9,
+        "sample_video_ids": [
+          "mzD6xLpOXV0",
+          "W7YPXTmA7_c",
+          "2cAzWsQtjAM"
+        ]
+      },
+      {
+        "term": "gold",
+        "niche": "skincare_beauty",
+        "is_short": false,
+        "trend_score": 23.31,
+        "momentum_lift_pct": 200.0,
+        "acceleration_pct": 200.0,
+        "recent_post_count": 6,
+        "baseline_weekly_avg": 0.5,
+        "recent_weekly_avg": 1.5,
+        "recent_creator_count": 5,
+        "sample_video_ids": [
+          "qRzzcZk1_lI",
+          "s4U8q5-M51o",
+          "wdbFDH321Hg"
+        ]
+      },
+      {
+        "term": "retro",
+        "niche": "skincare_beauty",
+        "is_short": false,
+        "trend_score": 22.73,
+        "momentum_lift_pct": 1100.0,
+        "acceleration_pct": 1100.0,
+        "recent_post_count": 11,
+        "baseline_weekly_avg": 0.0,
+        "recent_weekly_avg": 2.75,
+        "recent_creator_count": 2,
+        "sample_video_ids": [
+          "Ak1jjzBm26s",
+          "lzcfWpVljmU",
+          "3Suy8dc_jqI"
+        ]
+      },
+      {
+        "term": "actually worked",
+        "niche": "skincare_beauty",
+        "is_short": false,
+        "trend_score": 21.73,
+        "momentum_lift_pct": 400.0,
+        "acceleration_pct": 400.0,
+        "recent_post_count": 4,
+        "baseline_weekly_avg": 0.0,
+        "recent_weekly_avg": 1.0,
+        "recent_creator_count": 4,
+        "sample_video_ids": [
+          "WefQ_zpd-tQ",
+          "rdetfp05LPQ",
+          "KB4hiFEtBvs"
+        ]
+      },
+      {
+        "term": "water",
+        "niche": "skincare_beauty",
+        "is_short": false,
+        "trend_score": 21.73,
+        "momentum_lift_pct": 69.2,
+        "acceleration_pct": 83.3,
+        "recent_post_count": 11,
+        "baseline_weekly_avg": 1.62,
+        "recent_weekly_avg": 2.75,
+        "recent_creator_count": 8,
+        "sample_video_ids": [
+          "swGlV__2vJU",
+          "KbuP-9hMuIw",
+          "8tz_p-Di0-Y"
+        ]
+      },
+      {
+        "term": "worked",
+        "niche": "skincare_beauty",
+        "is_short": false,
+        "trend_score": 21.62,
+        "momentum_lift_pct": 500.0,
+        "acceleration_pct": 200.0,
+        "recent_post_count": 6,
+        "baseline_weekly_avg": 0.25,
+        "recent_weekly_avg": 1.5,
+        "recent_creator_count": 5,
+        "sample_video_ids": [
+          "WefQ_zpd-tQ",
+          "rdetfp05LPQ",
+          "KB4hiFEtBvs"
+        ]
+      },
+      {
+        "term": "feels",
+        "niche": "skincare_beauty",
+        "is_short": false,
+        "trend_score": 21.45,
+        "momentum_lift_pct": 166.7,
+        "acceleration_pct": 300.0,
+        "recent_post_count": 8,
+        "baseline_weekly_avg": 0.75,
+        "recent_weekly_avg": 2.0,
+        "recent_creator_count": 6,
+        "sample_video_ids": [
+          "_RBEHezL1uo",
+          "3GJjMPLAo80",
+          "YC6a-L-ULTo"
+        ]
+      }
+    ],
+    "skincare_beauty::short": [
+      {
+        "term": "festive",
+        "niche": "skincare_beauty",
+        "is_short": true,
+        "trend_score": 100.0,
+        "momentum_lift_pct": 411.1,
+        "acceleration_pct": 228.6,
+        "recent_post_count": 23,
+        "baseline_weekly_avg": 1.12,
+        "recent_weekly_avg": 5.75,
+        "recent_creator_count": 14,
+        "sample_video_ids": [
+          "8jrC_6PJXlo",
+          "4vu32WBkZkU",
+          "klrGC_zPbG8"
+        ]
+      },
+      {
+        "term": "ganesh",
+        "niche": "skincare_beauty",
+        "is_short": true,
+        "trend_score": 82.4,
+        "momentum_lift_pct": 600.0,
+        "acceleration_pct": 600.0,
+        "recent_post_count": 6,
+        "baseline_weekly_avg": 0.0,
+        "recent_weekly_avg": 1.5,
+        "recent_creator_count": 5,
+        "sample_video_ids": [
+          "etbqN91VcRI",
+          "zYFNOAjMSaU",
+          "rBG_zl-3OIc"
+        ]
+      },
+      {
+        "term": "janmashtami",
+        "niche": "skincare_beauty",
+        "is_short": true,
+        "trend_score": 56.87,
+        "momentum_lift_pct": 400.0,
+        "acceleration_pct": 400.0,
+        "recent_post_count": 4,
+        "baseline_weekly_avg": 0.0,
+        "recent_weekly_avg": 1.0,
+        "recent_creator_count": 3,
+        "sample_video_ids": [
+          "blAYUa4Fzm8",
+          "NM6xoFZd9nc",
+          "9hdjBqPXuiU"
+        ]
+      },
+      {
+        "term": "ganpati",
+        "niche": "skincare_beauty",
+        "is_short": true,
+        "trend_score": 55.97,
+        "momentum_lift_pct": 500.0,
+        "acceleration_pct": 500.0,
+        "recent_post_count": 5,
+        "baseline_weekly_avg": 0.0,
+        "recent_weekly_avg": 1.25,
+        "recent_creator_count": 5,
+        "sample_video_ids": [
+          "7jtEbFLPREk",
+          "IdZKtwCN_zs",
+          "KLIWVniSiHY"
+        ]
+      },
+      {
+        "term": "meeshoapp",
+        "niche": "skincare_beauty",
+        "is_short": true,
+        "trend_score": 50.18,
+        "momentum_lift_pct": 600.0,
+        "acceleration_pct": 600.0,
+        "recent_post_count": 6,
+        "baseline_weekly_avg": 0.0,
+        "recent_weekly_avg": 1.5,
+        "recent_creator_count": 3,
+        "sample_video_ids": [
+          "vsPF6Rqq5s8",
+          "3xgTni3YCnA",
+          "dctavQNkYhs"
+        ]
+      },
+      {
+        "term": "saree",
+        "niche": "skincare_beauty",
+        "is_short": true,
+        "trend_score": 41.67,
+        "momentum_lift_pct": 200.0,
+        "acceleration_pct": 200.0,
+        "recent_post_count": 9,
+        "baseline_weekly_avg": 0.75,
+        "recent_weekly_avg": 2.25,
+        "recent_creator_count": 7,
+        "sample_video_ids": [
+          "psK_J4bheBA",
+          "Op9O4PCRsZk",
+          "KJD3qinnF-U"
+        ]
+      },
+      {
+        "term": "jewellery",
+        "niche": "skincare_beauty",
+        "is_short": true,
+        "trend_score": 34.63,
+        "momentum_lift_pct": 500.0,
+        "acceleration_pct": 500.0,
+        "recent_post_count": 6,
+        "baseline_weekly_avg": 0.25,
+        "recent_weekly_avg": 1.5,
+        "recent_creator_count": 3,
+        "sample_video_ids": [
+          "_pystmrU0Jo",
+          "8qqcXldHziY",
+          "vvP6ml9NYhY"
+        ]
+      },
+      {
+        "term": "apple",
+        "niche": "skincare_beauty",
+        "is_short": true,
+        "trend_score": 32.53,
+        "momentum_lift_pct": 400.0,
+        "acceleration_pct": 400.0,
+        "recent_post_count": 4,
+        "baseline_weekly_avg": 0.0,
+        "recent_weekly_avg": 1.0,
+        "recent_creator_count": 2,
+        "sample_video_ids": [
+          "AcUpIVKh910",
+          "sVwD0TI-lNI",
+          "hRQNmHoaCec"
+        ]
+      },
+      {
+        "term": "family",
+        "niche": "skincare_beauty",
+        "is_short": true,
+        "trend_score": 28.1,
+        "momentum_lift_pct": 40.0,
+        "acceleration_pct": 0.0,
+        "recent_post_count": 7,
+        "baseline_weekly_avg": 1.25,
+        "recent_weekly_avg": 1.75,
+        "recent_creator_count": 7,
+        "sample_video_ids": [
+          "QSNtstXKrBE",
+          "-GsAdtRVF7M",
+          "43d6sNcHJMY"
+        ]
+      },
+      {
+        "term": "season",
+        "niche": "skincare_beauty",
+        "is_short": true,
+        "trend_score": 26.38,
+        "momentum_lift_pct": 850.0,
+        "acceleration_pct": 800.0,
+        "recent_post_count": 9,
+        "baseline_weekly_avg": 0.12,
+        "recent_weekly_avg": 2.25,
+        "recent_creator_count": 8,
+        "sample_video_ids": [
+          "BuEJZ8FrJnU",
+          "nXxKxxj4Y-8",
+          "aAmm0tnrrIc"
+        ]
+      },
+      {
+        "term": "tint mars",
+        "niche": "skincare_beauty",
+        "is_short": true,
+        "trend_score": 26.31,
+        "momentum_lift_pct": 500.0,
+        "acceleration_pct": 500.0,
+        "recent_post_count": 5,
+        "baseline_weekly_avg": 0.0,
+        "recent_weekly_avg": 1.25,
+        "recent_creator_count": 3,
+        "sample_video_ids": [
+          "bMNz10-rqsg",
+          "7NbMxOySJ4s",
+          "hJQH9a3t-Ok"
+        ]
+      },
+      {
+        "term": "skin makeup",
+        "niche": "skincare_beauty",
+        "is_short": true,
+        "trend_score": 26.01,
+        "momentum_lift_pct": 84.0,
+        "acceleration_pct": 27.8,
+        "recent_post_count": 23,
+        "baseline_weekly_avg": 3.12,
+        "recent_weekly_avg": 5.75,
+        "recent_creator_count": 12,
+        "sample_video_ids": [
+          "Nli8kZhnABY",
+          "1WATB75IGsU",
+          "K_5ddmPIKtE"
+        ]
+      },
+      {
+        "term": "event",
+        "niche": "skincare_beauty",
+        "is_short": true,
+        "trend_score": 25.99,
+        "momentum_lift_pct": 450.0,
+        "acceleration_pct": 400.0,
+        "recent_post_count": 5,
+        "baseline_weekly_avg": 0.12,
+        "recent_weekly_avg": 1.25,
+        "recent_creator_count": 3,
+        "sample_video_ids": [
+          "WKiIYpb1_tM",
+          "sVwD0TI-lNI",
+          "7u8xfpzwies"
+        ]
+      },
+      {
+        "term": "meeshofinds",
+        "niche": "skincare_beauty",
+        "is_short": true,
+        "trend_score": 25.75,
+        "momentum_lift_pct": 250.0,
+        "acceleration_pct": 133.3,
+        "recent_post_count": 14,
+        "baseline_weekly_avg": 1.0,
+        "recent_weekly_avg": 3.5,
+        "recent_creator_count": 3,
+        "sample_video_ids": [
+          "S8x91-xayzo",
+          "rhsLvMPZNn4",
+          "qyLYVi2YVik"
+        ]
+      },
+      {
+        "term": "awaken",
+        "niche": "skincare_beauty",
+        "is_short": true,
+        "trend_score": 24.86,
+        "momentum_lift_pct": 400.0,
+        "acceleration_pct": 400.0,
+        "recent_post_count": 4,
+        "baseline_weekly_avg": 0.0,
+        "recent_weekly_avg": 1.0,
+        "recent_creator_count": 4,
+        "sample_video_ids": [
+          "LWmebp52TYE",
+          "Y1LcDMcrblo",
+          "5VlPIwWX9iY"
+        ]
+      }
+    ]
+  }
+}

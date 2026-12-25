@@ -1,0 +1,611 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme inline {
+  --color-blue-950: #0a1a3f;
+  --font-sans: "Geist", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --font-display: "Instrument Serif", Georgia, "Times New Roman", serif;
+  --font-code: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --radius: 0.5rem;
+  --color-background: hsl(var(--background));
+  --color-foreground: hsl(var(--foreground));
+  --color-card: hsl(var(--card));
+  --color-card-foreground: hsl(var(--card-foreground));
+  --color-popover: hsl(var(--popover));
+  --color-primary: hsl(var(--primary));
+  --color-secondary: hsl(var(--secondary));
+  --color-muted: hsl(var(--muted));
+  --color-muted-foreground: hsl(var(--muted-foreground));
+  --color-accent: hsl(var(--accent));
+  --color-destructive: hsl(var(--destructive));
+  --color-border: hsl(var(--border));
+  --color-input: hsl(var(--input));
+  --color-ring: hsl(var(--ring));
+  --color-chart-1: hsl(var(--chart-1));
+  --color-chart-2: hsl(var(--chart-2));
+  --color-chart-3: hsl(var(--chart-3));
+  --color-chart-4: hsl(var(--chart-4));
+  --color-chart-5: hsl(var(--chart-5));
+}
+
+:root {
+  color-scheme: light;
+  --background: 0 0% 100%;
+  --foreground: 240 10% 3.9%;
+  --card: 0 0% 100%;
+  --card-foreground: 240 10% 3.9%;
+  --popover: 0 0% 100%;
+  --primary: 240 5.9% 10%;
+  --secondary: 240 4.8% 95.9%;
+  --muted: 240 4.8% 95.9%;
+  --muted-foreground: 240 3.8% 40%;
+  --accent: 240 4.8% 95.9%;
+  --destructive: 0 72% 51%;
+  --border: 240 5.9% 90%;
+  --input: 240 5.9% 90%;
+  --ring: 217 91% 60%;
+  --chart-1: 175 84% 26%;
+  --chart-2: 240 4% 46%;
+  --chart-3: 240 6% 15%;
+  --chart-4: 217 91% 60%;
+  --chart-5: 38 92% 50%;
+
+  /* Scoped hex tokens for Landing Page & ASCII canvases */
+  --surface: #ffffff;
+  --border-subtle: #e4e4e7;
+  --bg-hex: #fafafa;
+  --fg-hex: #18181b;
+  --muted-hex: #52525b;
+  --success: #0f766e;
+  --success-invert: #14b8a6;
+  --nav-shadow: 0 8px 30px rgba(0, 0, 0, 0.06);
+}
+
+.dark {
+  color-scheme: dark;
+  --background: 0 0% 0%;
+  --foreground: 0 0% 100%;
+  --card: 225 60% 5%;
+  --card-foreground: 0 0% 100%;
+  --popover: 225 60% 6%;
+  --primary: 0 0% 100%;
+  --secondary: 220 26% 14%;
+  --muted: 220 20% 12%;
+  --muted-foreground: 218 11% 65%;
+  --accent: 220 35% 18%;
+  --destructive: 0 62% 52%;
+  --border: 0 0% 100% / 0.1;
+  --input: 0 0% 100% / 0.15;
+  --ring: 217 91% 60%;
+  --chart-1: 172 66% 50%;
+  --chart-2: 217 33% 55%;
+  --chart-3: 215 20% 72%;
+  --chart-4: 217 91% 60%;
+  --chart-5: 38 92% 58%;
+
+  /* Scoped hex tokens for Landing Page & ASCII canvases */
+  --surface: rgba(255, 255, 255, 0.03);
+  --border-subtle: rgba(255, 255, 255, 0.1);
+  --bg-hex: #000000;
+  --fg-hex: #ffffff;
+  --muted-hex: #d1d5db;
+  --success: #2dd4bf;
+  --success-invert: #0f766e;
+  --nav-shadow: 0 10px 36px rgba(0, 0, 0, 0.65);
+}
+
+@layer base {
+  * {
+    border-color: hsl(var(--border));
+  }
+
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    overflow-x: clip;
+  }
+
+  body {
+    background-color: var(--bg-hex);
+    color: var(--fg-hex);
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    overflow-x: clip;
+  }
+
+  .dark input:-webkit-autofill,
+  .dark input:-webkit-autofill:hover,
+  .dark input:-webkit-autofill:focus,
+  .dark textarea:-webkit-autofill,
+  .dark textarea:-webkit-autofill:hover,
+  .dark textarea:-webkit-autofill:focus,
+  .dark select:-webkit-autofill {
+    -webkit-box-shadow: 0 0 0 1000px #03060f inset;
+    box-shadow: 0 0 0 1000px #03060f inset;
+    -webkit-text-fill-color: #ffffff;
+    caret-color: #ffffff;
+  }
+
+  ::selection {
+    background-color: rgba(37, 99, 235, 0.22);
+    color: inherit;
+  }
+
+  .dark ::selection {
+    background-color: rgba(59, 130, 246, 0.35);
+    color: #ffffff;
+  }
+}
+
+/* Fixed non-scrolling midnight backdrop (preserves position: sticky everywhere) */
+.midnight-backdrop {
+  display: none;
+}
+
+.dark .midnight-backdrop {
+  display: block;
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background-color: #000000;
+  background-image:
+    radial-gradient(circle at bottom right, rgba(30, 64, 175, 0.30), transparent 70%),
+    linear-gradient(135deg, #000000 0%, #000000 48%, #0a1a3f 100%);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.pt-safe {
+  padding-top: env(safe-area-inset-top, 0px);
+}
+
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+/* -------------------------------------------------------------------------
+ * Dashboard Transitions
+ * ------------------------------------------------------------------------- */
+
+@keyframes tabEnter {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes drawerSlideIn {
+  from {
+    opacity: 0;
+    transform: translateX(16px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes panelExpand {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.animate-tab-enter {
+  animation: tabEnter 200ms cubic-bezier(0.22, 1, 0.36, 1) backwards;
+}
+
+.animate-fade-in {
+  animation: fadeIn 160ms ease-out backwards;
+}
+
+.animate-drawer-slide-in {
+  animation: drawerSlideIn 200ms cubic-bezier(0.22, 1, 0.36, 1) backwards;
+}
+
+.animate-panel-expand {
+  animation: panelExpand 180ms ease-out backwards;
+}
+
+/* -------------------------------------------------------------------------
+ * Editorial Landing Page (Scoped Helpers)
+ * ------------------------------------------------------------------------- */
+
+.font-display {
+  font-family: "Instrument Serif", Georgia, "Times New Roman", serif;
+}
+
+.font-code {
+  font-family: "JetBrains Mono", "IBM Plex Mono", ui-monospace, monospace;
+}
+
+.text-stroke {
+  -webkit-text-stroke: 1.5px currentColor;
+  -webkit-text-fill-color: transparent;
+}
+
+.noise-overlay {
+  position: relative;
+}
+
+.noise-overlay::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+  opacity: 0.03;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  background-repeat: repeat;
+  background-size: 180px 180px;
+}
+
+@keyframes charIn {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+    filter: blur(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+    filter: blur(0);
+  }
+}
+
+.animate-char-in {
+  display: inline-block;
+  animation: charIn 0.5s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes marqueeScroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes marqueeScrollReverse {
+  from {
+    transform: translateX(-50%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+}
+
+.marquee {
+  animation: marqueeScroll 30s linear infinite;
+}
+
+.marquee-reverse {
+  animation: marqueeScrollReverse 25s linear infinite;
+}
+
+.marquee-shell:hover .marquee,
+.marquee-shell:hover .marquee-reverse {
+  animation-play-state: paused;
+}
+
+[data-reveal] {
+  opacity: 0;
+  transform: translateY(18px);
+  transition:
+    opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+[data-reveal].is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+@keyframes codeLineReveal {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes codeCharReveal {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.code-line-reveal {
+  animation: codeLineReveal 260ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.code-char-reveal {
+  animation: codeCharReveal 140ms ease-out both;
+}
+
+@keyframes stepProgressFill {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+.how-step .progress-bar {
+  transform-origin: left center;
+  animation: stepProgressFill 5s linear both;
+}
+
+/* Floating shrinking editorial nav */
+.site-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 40;
+  pointer-events: none;
+  transition: padding 260ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.site-nav {
+  pointer-events: auto;
+  margin-left: auto;
+  margin-right: auto;
+  width: 100%;
+  transition:
+    max-width 280ms cubic-bezier(0.22, 1, 0.36, 1),
+    height 260ms cubic-bezier(0.22, 1, 0.36, 1),
+    border-radius 280ms cubic-bezier(0.22, 1, 0.36, 1),
+    background-color 220ms ease,
+    border-color 220ms ease,
+    box-shadow 260ms ease;
+}
+
+.site-header.is-scrolled .site-nav {
+  box-shadow: var(--nav-shadow);
+}
+
+/* Underline hover on editorial links */
+.nav-hover-link {
+  position: relative;
+}
+
+.nav-hover-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -4px;
+  height: 1px;
+  background-color: currentColor;
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 200ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.nav-hover-link:hover::after {
+  transform: scaleX(1);
+}
+
+/* Dev / output tab underline */
+.dev-tab {
+  position: relative;
+}
+
+.dev-tab::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -1px;
+  height: 1.5px;
+  background-color: var(--fg-hex);
+  transform: scaleX(0);
+  transition: transform 200ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.dev-tab[aria-selected="true"]::after {
+  transform: scaleX(1);
+}
+
+/* Backtest cycling row highlight */
+.loc-row {
+  transition:
+    background-color 200ms ease,
+    border-color 200ms ease,
+    opacity 200ms ease;
+}
+
+/* CTA mouse spotlight */
+#cta-box {
+  position: relative;
+  overflow: hidden;
+}
+
+#cta-box::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: var(--spot-opacity, 0);
+  transition: opacity 280ms ease;
+  background: radial-gradient(
+    420px circle at var(--spot-x, 50%) var(--spot-y, 50%),
+    color-mix(in oklab, var(--fg-hex) 14%, transparent),
+    transparent 65%
+  );
+}
+
+/* -------------------------------------------------------------------------
+ * Ask AI Message Reveal & Typing Animations
+ * ------------------------------------------------------------------------- */
+
+@keyframes msgFadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.animate-msg-fade {
+  animation: msgFadeIn 220ms ease-out backwards;
+}
+
+@keyframes user-msg-enter {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.animate-user-msg {
+  animation: user-msg-enter 200ms cubic-bezier(0.22, 1, 0.36, 1) backwards;
+}
+
+@keyframes typing-dot {
+  0%, 80%, 100% {
+    opacity: 0.3;
+    transform: translateY(0);
+  }
+  40% {
+    opacity: 1;
+    transform: translateY(-2.5px);
+  }
+}
+
+.typing-dot {
+  animation: typing-dot 1.2s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .animate-tab-enter,
+  .animate-fade-in,
+  .animate-drawer-slide-in,
+  .animate-panel-expand,
+  .animate-char-in,
+  .code-line-reveal,
+  .code-char-reveal,
+  .marquee,
+  .marquee-reverse,
+  .how-step .progress-bar,
+  .animate-msg-fade,
+  .animate-user-msg,
+  .typing-dot {
+    animation: none !important;
+    transform: none !important;
+    filter: none !important;
+    opacity: 1 !important;
+  }
+
+  [data-reveal] {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+
+  .tab-indicator,
+  .site-header,
+  .site-nav,
+  .nav-hover-link::after,
+  .dev-tab::after,
+  .loc-row {
+    transition: none !important;
+  }
+}
+
+/* -------------------------------------------------------------------------
+ * Executive 1-Page Print Brief
+ * ------------------------------------------------------------------------- */
+
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 14mm;
+  }
+
+  html,
+  body {
+    background: #ffffff !important;
+    color: #18181b !important;
+    color-scheme: light !important;
+    overflow: visible !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-only {
+    display: block !important;
+  }
+
+  .print-brief {
+    color: #18181b !important;
+    background: #ffffff !important;
+    font-size: 10px !important;
+    line-height: 1.4 !important;
+  }
+
+  .print-brief table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+
+  .print-brief th,
+  .print-brief td {
+    border-bottom: 1px solid #e4e4e7;
+    padding: 5px 6px;
+  }
+
+  .print-brief thead th {
+    background: #f4f4f5 !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+}

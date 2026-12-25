@@ -1,0 +1,1185 @@
+{
+  "brief": {
+    "brief_id": "protein_snack",
+    "title": "Clean High-Protein Snack 15g+ (Fitness & Nutrition)",
+    "target_niche": "fitness_nutrition",
+    "brief_text": "Clean high protein bar and healthy evening snack with 15g plus protein, low sugar, no artificial fillers, vegetarian gym diet nutrition for Indian gym-goers, runners, fat loss muscle building plans, and busy college students."
+  },
+  "as_of_date": "2026-09-25T00:00:00+00:00",
+  "feasible": true,
+  "budget_inr": 1000000,
+  "total_spend_inr": 1000000,
+  "budget_utilization_pct": 100.0,
+  "candidate_pool_size": 123,
+  "vetoed_count": 1,
+  "locked_creators": [],
+  "excluded_creators": [],
+  "solver_meta": {
+    "solver": "HiGHS",
+    "pulp_version": "4.4.0",
+    "status": "Optimal",
+    "optimal": true,
+    "objective": 8406005.44,
+    "solve_time_sec": 0.0194,
+    "mip_gap": 0.0,
+    "num_variables": 246,
+    "num_constraints": 373
+  },
+  "objective_weights": {
+    "formula": "downside_weighted_views * fit_multiplier * trend_multiplier * trust_multiplier * conflict_penalty_factor",
+    "expected_views_weight": 0.6,
+    "low_views_weight": 0.4,
+    "fit_base": 0.45,
+    "fit_slope": 0.55,
+    "trend_base": 0.85,
+    "trend_slope": 0.3,
+    "trust_base": 0.35,
+    "trust_slope": 0.65
+  },
+  "rising_topics": [
+    {
+      "term": "modak",
+      "niche": "fitness_nutrition",
+      "is_short": true,
+      "trend_score": 100.0,
+      "momentum_lift_pct": 2200.0,
+      "acceleration_pct": 2200.0,
+      "recent_post_count": 22,
+      "baseline_weekly_avg": 0.0,
+      "recent_weekly_avg": 5.5,
+      "recent_creator_count": 7,
+      "sample_video_ids": [
+        "Jl-5q0QRFdc",
+        "waEe2bvtzrM",
+        "AkeZXKc-hj8"
+      ]
+    },
+    {
+      "term": "sources",
+      "niche": "fitness_nutrition",
+      "is_short": false,
+      "trend_score": 100.0,
+      "momentum_lift_pct": 550.0,
+      "acceleration_pct": 1200.0,
+      "recent_post_count": 13,
+      "baseline_weekly_avg": 0.5,
+      "recent_weekly_avg": 3.25,
+      "recent_creator_count": 8,
+      "sample_video_ids": [
+        "vFlzLjU-bYo",
+        "676CSvIl-gw",
+        "UyaGeZcpoXY"
+      ]
+    },
+    {
+      "term": "modak",
+      "niche": "fitness_nutrition",
+      "is_short": false,
+      "trend_score": 83.34,
+      "momentum_lift_pct": 700.0,
+      "acceleration_pct": 700.0,
+      "recent_post_count": 7,
+      "baseline_weekly_avg": 0.0,
+      "recent_weekly_avg": 1.75,
+      "recent_creator_count": 4,
+      "sample_video_ids": [
+        "_MzcU9nsmrc",
+        "ZFw7KY0U4RQ",
+        "C7qXbd_KigU"
+      ]
+    },
+    {
+      "term": "running running",
+      "niche": "fitness_nutrition",
+      "is_short": false,
+      "trend_score": 77.21,
+      "momentum_lift_pct": 900.0,
+      "acceleration_pct": 900.0,
+      "recent_post_count": 9,
+      "baseline_weekly_avg": 0.0,
+      "recent_weekly_avg": 2.25,
+      "recent_creator_count": 2,
+      "sample_video_ids": [
+        "kWVx0dYl6-o",
+        "FxxPZIFkJ_M",
+        "RsgA67gDtgM"
+      ]
+    },
+    {
+      "term": "running",
+      "niche": "fitness_nutrition",
+      "is_short": false,
+      "trend_score": 75.15,
+      "momentum_lift_pct": 300.0,
+      "acceleration_pct": 366.7,
+      "recent_post_count": 14,
+      "baseline_weekly_avg": 0.88,
+      "recent_weekly_avg": 3.5,
+      "recent_creator_count": 4,
+      "sample_video_ids": [
+        "8coq0Qbrvs0",
+        "ACjnXo7Bnhk",
+        "kWVx0dYl6-o"
+      ]
+    },
+    {
+      "term": "modak recipe",
+      "niche": "fitness_nutrition",
+      "is_short": true,
+      "trend_score": 54.98,
+      "momentum_lift_pct": 1900.0,
+      "acceleration_pct": 1900.0,
+      "recent_post_count": 19,
+      "baseline_weekly_avg": 0.0,
+      "recent_weekly_avg": 4.75,
+      "recent_creator_count": 5,
+      "sample_video_ids": [
+        "brEupWOvFU0",
+        "vkiPZ-D9Wxw",
+        "GtYT8bM6ej0"
+      ]
+    },
+    {
+      "term": "water",
+      "niche": "fitness_nutrition",
+      "is_short": false,
+      "trend_score": 46.56,
+      "momentum_lift_pct": 100.0,
+      "acceleration_pct": 107.1,
+      "recent_post_count": 29,
+      "baseline_weekly_avg": 3.62,
+      "recent_weekly_avg": 7.25,
+      "recent_creator_count": 12,
+      "sample_video_ids": [
+        "H1TUwcxY_ys",
+        "6qERrHAsR-0",
+        "p58hq5EVrq4"
+      ]
+    },
+    {
+      "term": "ganesh",
+      "niche": "fitness_nutrition",
+      "is_short": true,
+      "trend_score": 46.31,
+      "momentum_lift_pct": 2000.0,
+      "acceleration_pct": 2000.0,
+      "recent_post_count": 20,
+      "baseline_weekly_avg": 0.0,
+      "recent_weekly_avg": 5.0,
+      "recent_creator_count": 8,
+      "sample_video_ids": [
+        "Gnzt2qXOzJQ",
+        "R_hCVlASFIg",
+        "AkeZXKc-hj8"
+      ]
+    }
+  ],
+  "selected_creators": [
+    {
+      "channel_id": "UC53cAvFeWsNwsfCQnJmLjDQ",
+      "channel_title": "Satvic Movement",
+      "handle": "@satvicmovement",
+      "niche": "fitness_nutrition",
+      "country": "IN",
+      "subscriber_count": 10400000,
+      "subscriber_tier": "1M+",
+      "is_mega": true,
+      "price_per_post_inr": 300000,
+      "posts_allocated": 1,
+      "total_cost_inr": 300000,
+      "budget_share_pct": 30.0,
+      "dominant_format": "long_form",
+      "recent_short_share": 0.2381,
+      "forecast_per_post": {
+        "low_views": 3263825.5,
+        "expected_views": 10765023.3,
+        "high_views": 29594875.6,
+        "expected_engagement": 300612.4,
+        "uncertainty_ratio": 2.446
+      },
+      "forecast_total": {
+        "low_views": 3263825.5,
+        "expected_views": 10765023.3,
+        "high_views": 29594875.6,
+        "expected_engagement": 300612.4
+      },
+      "scores": {
+        "trust_score": 96.47,
+        "brand_fit_score": 57.5,
+        "tfidf_cosine_sim": 0.0632,
+        "trend_alignment_score": 87.5,
+        "penalty_factor": 1.0,
+        "risk_adjusted_value_per_post": 6467039.06
+      },
+      "trend_matched_topics": [
+        "sources",
+        "running",
+        "water",
+        "chicken",
+        "preparation"
+      ],
+      "evidence_flags": [
+        {
+          "code": "CLEAN_AUDIT",
+          "severity": "OK",
+          "message": "No engagement anomalies, transparency warnings, or dormancy detected vs 1M+::long_form peers."
+        }
+      ],
+      "hidden_likes_rate": 0.0,
+      "disabled_comments_rate": 0.0
+    },
+    {
+      "channel_id": "UCPk2s5c4R_d-EUUNvFFODoA",
+      "channel_title": "Gohar Khan",
+      "handle": "@goharsguide",
+      "niche": "fitness_nutrition",
+      "country": "UNSPECIFIED",
+      "subscriber_count": 8060000,
+      "subscriber_tier": "1M+",
+      "is_mega": true,
+      "price_per_post_inr": 300000,
+      "posts_allocated": 1,
+      "total_cost_inr": 300000,
+      "budget_share_pct": 30.0,
+      "dominant_format": "short",
+      "recent_short_share": 0.9706,
+      "forecast_per_post": {
+        "low_views": 534151.4,
+        "expected_views": 2792332.0,
+        "high_views": 10350486.0,
+        "expected_engagement": 74119.3,
+        "uncertainty_ratio": 3.515
+      },
+      "forecast_total": {
+        "low_views": 534151.4,
+        "expected_views": 2792332.0,
+        "high_views": 10350486.0,
+        "expected_engagement": 74119.3
+      },
+      "scores": {
+        "trust_score": 100.0,
+        "brand_fit_score": 63.6,
+        "tfidf_cosine_sim": 0.0803,
+        "trend_alignment_score": 0.0,
+        "penalty_factor": 1.0,
+        "risk_adjusted_value_per_post": 1284239.5
+      },
+      "trend_matched_topics": [],
+      "evidence_flags": [
+        {
+          "code": "CLEAN_AUDIT",
+          "severity": "OK",
+          "message": "No engagement anomalies, transparency warnings, or dormancy detected vs 1M+::short peers."
+        }
+      ],
+      "hidden_likes_rate": 0.0,
+      "disabled_comments_rate": 0.0
+    },
+    {
+      "channel_id": "UCHO7Wn_VjXJysgi67FreYTw",
+      "channel_title": "Foodwatii",
+      "handle": "@foodwatii",
+      "niche": "fitness_nutrition",
+      "country": "UNSPECIFIED",
+      "subscriber_count": 457000,
+      "subscriber_tier": "200k-1M",
+      "is_mega": false,
+      "price_per_post_inr": 150000,
+      "posts_allocated": 2,
+      "total_cost_inr": 300000,
+      "budget_share_pct": 30.0,
+      "dominant_format": "short",
+      "recent_short_share": 0.9091,
+      "forecast_per_post": {
+        "low_views": 165521.1,
+        "expected_views": 521675.6,
+        "high_views": 3399279.1,
+        "expected_engagement": 22133.6,
+        "uncertainty_ratio": 6.199
+      },
+      "forecast_total": {
+        "low_views": 331042.2,
+        "expected_views": 1043351.2,
+        "high_views": 6798558.2,
+        "expected_engagement": 44267.2
+      },
+      "scores": {
+        "trust_score": 96.46,
+        "brand_fit_score": 76.44,
+        "tfidf_cosine_sim": 0.1164,
+        "trend_alignment_score": 6.77,
+        "penalty_factor": 1.0,
+        "risk_adjusted_value_per_post": 280657.78
+      },
+      "trend_matched_topics": [
+        "special"
+      ],
+      "evidence_flags": [
+        {
+          "code": "CLEAN_AUDIT",
+          "severity": "OK",
+          "message": "No engagement anomalies, transparency warnings, or dormancy detected vs 200k-1M::short peers."
+        }
+      ],
+      "hidden_likes_rate": 0.0,
+      "disabled_comments_rate": 0.0
+    },
+    {
+      "channel_id": "UCcOHDIezcw4SJZnxM06lxTQ",
+      "channel_title": "Gagan Saini",
+      "handle": "@gagansaini03",
+      "niche": "fitness_nutrition",
+      "country": "UNSPECIFIED",
+      "subscriber_count": 160000,
+      "subscriber_tier": "50k-200k",
+      "is_mega": false,
+      "price_per_post_inr": 60000,
+      "posts_allocated": 1,
+      "total_cost_inr": 60000,
+      "budget_share_pct": 6.0,
+      "dominant_format": "short",
+      "recent_short_share": 0.5714,
+      "forecast_per_post": {
+        "low_views": 36049.0,
+        "expected_views": 145385.8,
+        "high_views": 1298448.4,
+        "expected_engagement": 3663.5,
+        "uncertainty_ratio": 8.683
+      },
+      "forecast_total": {
+        "low_views": 36049.0,
+        "expected_views": 145385.8,
+        "high_views": 1298448.4,
+        "expected_engagement": 3663.5
+      },
+      "scores": {
+        "trust_score": 87.27,
+        "brand_fit_score": 66.15,
+        "tfidf_cosine_sim": 0.0875,
+        "trend_alignment_score": 42.66,
+        "penalty_factor": 1.0,
+        "risk_adjusted_value_per_post": 74210.11
+      },
+      "trend_matched_topics": [
+        "running",
+        "chicken",
+        "trip"
+      ],
+      "evidence_flags": [
+        {
+          "code": "EXTREME_VIEW_VOLATILITY",
+          "severity": "WARNING",
+          "message": "View p95/median ratio is 16.3x (> 8x), indicating viral/paid outlier variance."
+        }
+      ],
+      "hidden_likes_rate": 0.0,
+      "disabled_comments_rate": 0.0
+    },
+    {
+      "channel_id": "UC-wlgHHHk21-6itC4oGczJQ",
+      "channel_title": "Gharkonnaa",
+      "handle": "@gharkonnaa",
+      "niche": "fitness_nutrition",
+      "country": "IN",
+      "subscriber_count": 40500,
+      "subscriber_tier": "10k-50k",
+      "is_mega": false,
+      "price_per_post_inr": 20000,
+      "posts_allocated": 1,
+      "total_cost_inr": 20000,
+      "budget_share_pct": 2.0,
+      "dominant_format": "short",
+      "recent_short_share": 1.0,
+      "forecast_per_post": {
+        "low_views": 5323.6,
+        "expected_views": 21378.0,
+        "high_views": 154055.6,
+        "expected_engagement": 412.5,
+        "uncertainty_ratio": 6.957
+      },
+      "forecast_total": {
+        "low_views": 5323.6,
+        "expected_views": 21378.0,
+        "high_views": 154055.6,
+        "expected_engagement": 412.5
+      },
+      "scores": {
+        "trust_score": 79.93,
+        "brand_fit_score": 50.36,
+        "tfidf_cosine_sim": 0.0431,
+        "trend_alignment_score": 98.01,
+        "penalty_factor": 0.8,
+        "risk_adjusted_value_per_post": 8652.95
+      },
+      "trend_matched_topics": [
+        "modak",
+        "modak recipe",
+        "ganesh",
+        "chaturthi",
+        "ganesh chaturthi"
+      ],
+      "evidence_flags": [
+        {
+          "code": "EXTREME_VIEW_VOLATILITY",
+          "severity": "WARNING",
+          "message": "View p95/median ratio is 16.6x (> 8x), indicating viral/paid outlier variance."
+        }
+      ],
+      "hidden_likes_rate": 0.0,
+      "disabled_comments_rate": 0.0
+    },
+    {
+      "channel_id": "UCC48gXyt1tcirJuKrYS9m-g",
+      "channel_title": "Deep Impact",
+      "handle": "@deepimpactindia",
+      "niche": "fitness_nutrition",
+      "country": "UNSPECIFIED",
+      "subscriber_count": 102,
+      "subscriber_tier": "<10k",
+      "is_mega": false,
+      "price_per_post_inr": 5000,
+      "posts_allocated": 3,
+      "total_cost_inr": 15000,
+      "budget_share_pct": 1.5,
+      "dominant_format": "short",
+      "recent_short_share": 0.7083,
+      "forecast_per_post": {
+        "low_views": 345.2,
+        "expected_views": 8200.4,
+        "high_views": 66598.5,
+        "expected_engagement": 8.2,
+        "uncertainty_ratio": 8.079
+      },
+      "forecast_total": {
+        "low_views": 1035.6,
+        "expected_views": 24601.2,
+        "high_views": 199795.5,
+        "expected_engagement": 24.6
+      },
+      "scores": {
+        "trust_score": 78.22,
+        "brand_fit_score": 63.29,
+        "tfidf_cosine_sim": 0.0794,
+        "trend_alignment_score": 5.69,
+        "penalty_factor": 1.0,
+        "risk_adjusted_value_per_post": 3004.83
+      },
+      "trend_matched_topics": [
+        "september"
+      ],
+      "evidence_flags": [
+        {
+          "code": "POSTING_DORMANCY",
+          "severity": "WARNING",
+          "message": "Creator appears dormant/irregular: 22d since last upload (> 3x median cadence of 0.0d)."
+        }
+      ],
+      "hidden_likes_rate": 0.0,
+      "disabled_comments_rate": 0.0
+    },
+    {
+      "channel_id": "UC14fd6S6rj9r9gnn7c9o3JA",
+      "channel_title": "Krish Gautam Vlogz ",
+      "handle": "@krishgautamvlogz",
+      "niche": "fitness_nutrition",
+      "country": "IN",
+      "subscriber_count": 7680,
+      "subscriber_tier": "<10k",
+      "is_mega": false,
+      "price_per_post_inr": 5000,
+      "posts_allocated": 1,
+      "total_cost_inr": 5000,
+      "budget_share_pct": 0.5,
+      "dominant_format": "short",
+      "recent_short_share": 0.8378,
+      "forecast_per_post": {
+        "low_views": 1204.9,
+        "expected_views": 3603.0,
+        "high_views": 24847.2,
+        "expected_engagement": 45.7,
+        "uncertainty_ratio": 6.562
+      },
+      "forecast_total": {
+        "low_views": 1204.9,
+        "expected_views": 3603.0,
+        "high_views": 24847.2,
+        "expected_engagement": 45.7
+      },
+      "scores": {
+        "trust_score": 84.44,
+        "brand_fit_score": 56.24,
+        "tfidf_cosine_sim": 0.0596,
+        "trend_alignment_score": 0.0,
+        "penalty_factor": 1.0,
+        "risk_adjusted_value_per_post": 1533.76
+      },
+      "trend_matched_topics": [],
+      "evidence_flags": [
+        {
+          "code": "EXTREME_VIEW_VOLATILITY",
+          "severity": "WARNING",
+          "message": "View p95/median ratio is 21.4x (> 8x), indicating viral/paid outlier variance."
+        }
+      ],
+      "hidden_likes_rate": 0.027,
+      "disabled_comments_rate": 0.0
+    }
+  ],
+  "predicted_totals": {
+    "low_views": 4172632.2,
+    "expected_views": 14795674.5,
+    "high_views": 48421066.5,
+    "expected_engagement": 423145.2,
+    "expected_views_per_1k_inr": 14795.7
+  },
+  "conflicts_resolved_count": 38,
+  "conflicts_resolved": [
+    {
+      "channel_id": "UC-DOBqjjDVXvcMBBYeXCVyQ",
+      "channel_title": "Optimum Nutrition India",
+      "niche": "fitness_nutrition",
+      "subscriber_tier": "200k-1M",
+      "conflict_type": "INTEL_VS_AUDITOR",
+      "agent_positions": {
+        "trend_scout": "trend_score=0.0/100, momentum_share=0.00",
+        "influencer_intel": "expected_views=1,666,550, uncertainty_ratio=42.61",
+        "campaign_auditor": "trust_score=22.6/100, brand_fit=60.7/100, dormant=True, hidden_likes=0%, disabled_comments=0%"
+      },
+      "action_taken": "VETO",
+      "penalty_factor": 0.0,
+      "max_posts_override": 0,
+      "rationale": "Vetoed: high views (1,666,550) but critical low Trust Score (22.6 < 35)."
+    },
+    {
+      "channel_id": "UCaebxrfVje2g0nRQ92D8DfA",
+      "channel_title": "Desi Gym Fitness",
+      "niche": "fitness_nutrition",
+      "subscriber_tier": "1M+",
+      "conflict_type": "INTEL_VS_AUDITOR",
+      "agent_positions": {
+        "trend_scout": "trend_score=11.3/100, momentum_share=0.03",
+        "influencer_intel": "expected_views=184,852, uncertainty_ratio=5.23",
+        "campaign_auditor": "trust_score=69.8/100, brand_fit=64.3/100, dormant=False, hidden_likes=0%, disabled_comments=0%"
+      },
+      "action_taken": "RISK_PENALTY (0.60x)",
+      "penalty_factor": 0.6,
+      "max_posts_override": 3,
+      "rationale": "Influencer Intel projects top-35% views (184,852 >= 32,063), but Campaign Auditor flagged severe anomaly flag. Applied risk penalty."
+    },
+    {
+      "channel_id": "UCaeQiOlLDAl76NmWWFUlHbg",
+      "channel_title": "DanceWithDeepti",
+      "niche": "fitness_nutrition",
+      "subscriber_tier": "1M+",
+      "conflict_type": "INTEL_VS_AUDITOR",
+      "agent_positions": {
+        "trend_scout": "trend_score=0.0/100, momentum_share=0.00",
+        "influencer_intel": "expected_views=115,572, uncertainty_ratio=2.55",
+        "campaign_auditor": "trust_score=76.2/100, brand_fit=53.2/100, dormant=False, hidden_likes=0%, disabled_comments=0%"
+      },
+      "action_taken": "RISK_PENALTY (0.60x)",
+      "penalty_factor": 0.6,
+      "max_posts_override": 3,
+      "rationale": "Influencer Intel projects top-35% views (115,572 >= 32,063), but Campaign Auditor flagged severe anomaly flag. Applied risk penalty."
+    },
+    {
+      "channel_id": "UC7lmZqhJeTzeQQkqNvfmjqw",
+      "channel_title": "OK Tested",
+      "niche": "fitness_nutrition",
+      "subscriber_tier": "1M+",
+      "conflict_type": "INTEL_VS_AUDITOR",
+      "agent_positions": {
+        "trend_scout": "trend_score=30.5/100, momentum_share=0.07",
+        "influencer_intel": "expected_views=131,690, uncertainty_ratio=7.98",
+        "campaign_auditor": "trust_score=68.7/100, brand_fit=37.8/100, dormant=False, hidden_likes=0%, disabled_comments=0%"
+      },
+      "action_taken": "RISK_PENALTY (0.60x)",
+      "penalty_factor": 0.6,
+      "max_posts_override": 3,
+      "rationale": "Influencer Intel projects top-35% views (131,690 >= 32,063), but Campaign Auditor flagged severe anomaly flag. Applied risk penalty."
+    },
+    {
+      "channel_id": "UCQp0_CISXo8zgQgDE6xpGPA",
+      "channel_title": "Badri Fitness",
+      "niche": "fitness_nutrition",
+      "subscriber_tier": "200k-1M",
+      "conflict_type": "INTEL_VS_AUDITOR",
+      "agent_positions": {
+        "trend_scout": "trend_score=0.0/100, momentum_share=0.00",
+        "influencer_intel": "expected_views=40,563, uncertainty_ratio=3.83",
+        "campaign_auditor": "trust_score=68.6/100, brand_fit=88.3/100, dormant=True, hidden_likes=0%, disabled_comments=0%"
+      },
+      "action_taken": "RISK_PENALTY (0.60x)",
+      "penalty_factor": 0.6,
+      "max_posts_override": 3,
+      "rationale": "Influencer Intel projects top-35% views (40,563 >= 32,063), but Campaign Auditor flagged severe anomaly flag. Applied risk penalty."
+    },
+    {
+      "channel_id": "UCDM1dIPSSUcUo_aMWDi1R2w",
+      "channel_title": "Vikas Choudhary",
+      "niche": "fitness_nutrition",
+      "subscriber_tier": "200k-1M",
+      "conflict_type": "INTEL_VS_AUDITOR",
+      "agent_positions": {
+        "trend_scout": "trend_score=0.0/100, momentum_share=0.00",
+        "influencer_intel": "expected_views=46,632, uncertainty_ratio=14.32",
+        "campaign_auditor": "trust_score=56.0/100, brand_fit=77.7/100, dormant=True, hidden_likes=0%, disabled_comments=2%"
+      },
+      "action_taken": "RISK_PENALTY (0.60x)",
+      "penalty_factor": 0.6,
+      "max_posts_override": 3,
+      "rationale": "Influencer Intel projects top-35% views (46,632 >= 32,063), but Campaign Auditor flagged severe anomaly flag. Applied risk penalty."
+    },
+    {
+      "channel_id": "UC45Sh-pezdiTy1H0A5n65_Q",
+      "channel_title": "Ekansh Taneja",
+      "niche": "fitness_nutrition",
+      "subscriber_tier": "200k-1M",
+      "conflict_type": "INTEL_VS_AUDITOR",
+      "agent_positions": {
+        "trend_scout": "trend_score=43.9/100, momentum_share=0.11",
+        "influencer_intel": "expected_views=102,462, uncertainty_ratio=8.30",
+        "campaign_auditor": "trust_score=74.2/100, brand_fit=61.8/100, dormant=False, hidden_likes=0%, disabled_comments=0%"
+      },
+      "action_taken": "RISK_PENALTY (0.60x)",
+      "penalty_factor": 0.6,
+      "max_posts_override": 3,
+      "rationale": "Influencer Intel projects top-35% views (102,462 >= 32,063), but Campaign Auditor flagged severe anomaly flag. Applied risk penalty."
+    },
+    {
+      "channel_id": "UC15uik_14JCpeLiEgp-6kaw",
+      "channel_title": "Lady asmr cooking",
+      "niche": "fitness_nutrition",
+      "subscriber_tier": "200k-1M",
+      "conflict_type": "INTEL_VS_AUDITOR",
+      "agent_positions": {
+        "trend_scout": "trend_score=0.0/100, momentum_share=0.00",
+        "influencer_intel": "expected_views=93,595, uncertainty_ratio=11.88",
+        "campaign_auditor": "trust_score=61.0/100, brand_fit=78.9/100, dormant=True, hidden_likes=0%, disabled_comments=0%"
+      },
+      "action_taken": "RISK_PENALTY (0.60x)",
+      "penalty_factor": 0.6,
+      "max_posts_override": 3,
+      "rationale": "Influencer Intel projects top-35% views (93,595 >= 32,063), but Campaign Auditor flagged severe anomaly flag. Applied risk penalty."
+    },
+    {
+      "channel_id": "UCOUzUekTe8W7zPhpmNOQ4eA",
+      "channel_title": "Kieana",
+      "niche": "fitness_nutrition",
+      "subscriber_tier": "200k-1M",
+      "conflict_type": "INTEL_VS_AUDITOR",
+      "agent_positions": {
+        "trend_scout": "trend_score=0.0/100, momentum_share=0.00",
+        "influencer_intel": "expected_views=97,677, uncertainty_ratio=10.95",
+        "campaign_auditor": "trust_score=46.9/100, brand_fit=35.0/100, dormant=False, hidden_likes=0%, disabled_comments=0%"
+      },
+      "action_taken": "RISK_PENALTY (0.60x)",
+      "penalty_factor": 0.6,
+      "max_posts_override": 3,
+      "rationale": "Influencer Intel projects top-35% views (97,677 >= 32,063), but Campaign Auditor flagged Trust Score 46.9 < 55 & severe anomaly flag. Applied risk penalty."
+    },
+    {
+      "channel_id": "UCFRS1NepCWJE5s3oolBgWSQ",
+      "channel_title": "Beauty by Kareena",
+      "niche": "fitness_nutrition",
+      "subscriber_tier": "200k-1M",
+      "conflict_type": "INTEL_VS_AUDITOR",
+      "agent_positions": {
+        "trend_scout": "trend_score=40.9/100, momentum_share=0.10",
+        "influencer_intel": "expected_views=67,425, uncertainty_ratio=8.88",
+        "campaign_auditor": "trust_score=56.8/100, brand_fit=42.5/100, dormant=False, hidden_likes=100%, disabled_comments=0%"
+      },
+      "action_taken": "RISK_PENALTY (0.60x)",
+      "penalty_factor": 0.6,
+      "max_posts_override": 3,
+      "rationale": "Influencer Intel projects top-35% views (67,425 >= 32,063), but Campaign Auditor flagged severe anomaly flag. Applied risk penalty."
+    },
+    {
+      "channel_id": "UC7z6SRLl8NZoRXZS43wIBrg",
+      "channel_title": "Shameem's kitchen",
+      "niche": "fitness_nutrition",
+      "subscriber_tier": "50k-200k",
+      "conflict_type": "INTEL_VS_AUDITOR",
+      "agent_positions": {
+        "trend_scout": "trend_score=62.2/100, momentum_share=0.35",
+        "influencer_intel": "expected_views=34,552, uncertainty_ratio=12.71",
+        "campaign_auditor": "trust_score=83.3/100, brand_fit=54.6/100, dormant=False, hidden_likes=0%, disabled_comments=0%"
+      },
+      "action_taken": "RISK_PENALTY (0.60x)",
+      "penalty_factor": 0.6,
+      "max_posts_override": 3,
+      "rationale": "Influencer Intel projects top-35% views (34,552 >= 32,063), but Campaign Auditor flagged severe anomaly flag. Applied risk penalty."
+    },
+    {
+      "channel_id": "UCYDFdOCKM4GFY5R6G9qB_SA",
+      "channel_title": "Jabir Rizvi",
+      "niche": "fitness_nutrition",
+      "subscriber_tier": "50k-200k",
+      "conflict_type": "INTEL_VS_AUDITOR",
+      "agent_positions": {
+        "trend_scout": "trend_score=60.6/100, momentum_share=0.12",
+        "influencer_intel": "expected_views=38,601, uncertainty_ratio=3.61",
+        "campaign_auditor": "trust_score=58.7/100, brand_fit=79.1/100, dormant=False, hidden_likes=0%, disabled_comments=0%"
+      },
+      "action_taken": "RISK_PENALTY (0.60x)",
+      "penalty_factor": 0.6,
+      "max_posts_override": 3,
+      "rationale": "Influencer Intel projects top-35% views (38,601 >= 32,063), but Campaign Auditor flagged severe anomaly flag. Applied risk penalty."
+    },
+    {
+      "channel_id": "UC_TRXd-zaLsok6UhfIBCd3g",
+      "channel_title": "Royal Rice Bazar {Facts}",
+      "niche": "fitness_nutrition",
+      "subscriber_tier": "50k-200k",
+      "conflict_type": "INTEL_VS_AUDITOR",
+      "agent_positions": {
+        "trend_scout": "trend_score=0.0/100, momentum_share=0.00",
+        "influencer_intel": "expected_views=37,571, uncertainty_ratio=13.19",
+        "campaign_auditor": "trust_score=71.3/100, brand_fit=67.6/100, dormant=False, hidden_likes=0%, disabled_comments=0%"
+      },
+      "action_taken": "RISK_PENALTY (0.60x)",
+      "penalty_factor": 0.6,
+      "max_posts_override": 3,
+      "rationale": "Influencer Intel projects top-35% views (37,571 >= 32,063), but Campaign Auditor flagged severe anomaly flag. Applied risk penalty."
+    },
+    {
+      "channel_id": "UCH5-sww11RE0kHV-d5ORtjg",
+      "channel_title": "Health Fit Hindi ",
+      "niche": "fitness_nutrition",
+      "subscriber_tier": "1M+",
+      "conflict_type": "FIT_VS_ACTIVITY_TRANSPARENCY",
+      "agent_positions": {
+        "trend_scout": "trend_score=0.0/100, momentum_share=0.00",
+        "influencer_intel": "expected_views=7,517, uncertainty_ratio=6.76",
+        "campaign_auditor": "trust_score=53.2/100, brand_fit=79.4/100, dormant=True, hidden_likes=0%, disabled_comments=0%"
+      },
+      "action_taken": "CAP_POSTS_1_AND_PENALTY (0.72x)",
+      "penalty_factor": 0.72,
+      "max_posts_override": 1,
+      "rationale": "Strong Brand Fit (79.4/100 >= 70), but Auditor flagged posting dormancy. Capped to 1 post and penalized objective."
+    },
+    {
+      "channel_id": "UCQp0_CISXo8zgQgDE6xpGPA",
+      "channel_title": "Badri Fitness",
+      "niche": "fitness_nutrition",
+      "subscriber_tier": "200k-1M",
+      "conflict_type": "FIT_VS_ACTIVITY_TRANSPARENCY",
+      "agent_positions": {
+        "trend_scout": "trend_score=0.0/100, momentum_share=0.00",
+        "influencer_intel": "expected_views=40,563, uncertainty_ratio=3.83",
+        "campaign_auditor": "trust_score=68.6/100, brand_fit=88.3/100, dormant=True, hidden_likes=0%, disabled_comments=0%"
+      },
+      "action_taken": "CAP_POSTS_1_AND_PENALTY (0.72x)",
+      "penalty_factor": 0.72,
+      "max_posts_override": 1,
+      "rationale": "Strong Brand Fit (88.3/100 >= 70), but Auditor flagged posting dormancy. Capped to 1 post and penalized objective."
+    },
+    {
+      "channel_id": "UCDM1dIPSSUcUo_aMWDi1R2w",
+      "channel_title": "Vikas Choudhary",
+      "niche": "fitness_nutrition",
+      "subscriber_tier": "200k-1M",
+      "conflict_type": "FIT_VS_ACTIVITY_TRANSPARENCY",
+      "agent_positions": {
+        "trend_scout": "trend_score=0.0/100, momentum_share=0.00",
+        "influencer_intel": "expected_views=46,632, uncertainty_ratio=14.32",
+        "campaign_auditor": "trust_score=56.0/100, brand_fit=77.7/100, dormant=True, hidden_likes=0%, disabled_comments=2%"
+      },
+      "action_taken": "CAP_POSTS_1_AND_PENALTY (0.72x)",
+      "penalty_factor": 0.72,
+      "max_posts_override": 1,
+      "rationale": "Strong Brand Fit (77.7/100 >= 70), but Auditor flagged posting dormancy. Capped to 1 post and penalized objective."
+    },
+    {
+      "channel_id": "UC15uik_14JCpeLiEgp-6kaw",
+      "channel_title": "Lady asmr cooking",
+      "niche": "fitness_nutrition",
+      "subscriber_tier": "200k-1M",
+      "conflict_type": "FIT_VS_ACTIVITY_TRANSPARENCY",
+      "agent_positions": {
+        "trend_scout": "trend_score=0.0/100, momentum_share=0.00",
+        "influencer_intel": "expected_views=93,595, uncertainty_ratio=11.88",
+        "campaign_auditor": "trust_score=61.0/100, brand_fit=78.9/100, dormant=True, hidden_likes=0%, disabled_comments=0%"
+      },
+      "action_taken": "CAP_POSTS_1_AND_PENALTY (0.72x)",
+      "penalty_factor": 0.72,
+      "max_posts_override": 1,
+      "rationale": "Strong Brand Fit (78.9/100 >= 70), but Auditor flagged posting dormancy. Capped to 1 post and penalized objective."
+    },
+    {
+      "channel_id": "UCQpNZDC980WW3ew-es-h-KQ",
+      "channel_title": "Healthy Tips",
+      "niche": "fitness_nutrition",
+      "subscriber_tier": "200k-1M",
+      "conflict_type": "FIT_VS_ACTIVITY_TRANSPARENCY",
+      "agent_positions": {
+        "trend_scout": "trend_score=0.0/100, momentum_share=0.00",
+        "influencer_intel": "expected_views=6,579, uncertainty_ratio=4.80",
+        "campaign_auditor": "trust_score=61.7/100, brand_fit=85.7/100, dormant=False, hidden_likes=100%, disabled_comments=0%"
+      },
+      "action_taken": "CAP_POSTS_1_AND_PENALTY (0.72x)",
+      "penalty_factor": 0.72,
+      "max_posts_override": 1,
+      "rationale": "Strong Brand Fit (85.7/100 >= 70), but Auditor flagged hidden likes 100% (>40%, transparency warning). Capped to 1 post and penalized objective."
+    },
+    {
+      "channel_id": "UC2_esJlDY1OcL7md9zp070A",
+      "channel_title": "The Diet Channel (Hindi)",
+      "niche": "fitness_nutrition",
+      "subscriber_tier": "10k-50k",
+      "conflict_type": "FIT_VS_ACTIVITY_TRANSPARENCY",
+      "agent_positions": {
+        "trend_scout": "trend_score=0.0/100, momentum_share=0.00",
+        "influencer_intel": "expected_views=2,651, uncertainty_ratio=6.57",
+        "campaign_auditor": "trust_score=76.4/100, brand_fit=79.0/100, dormant=True, hidden_likes=13%, disabled_comments=0%"
+      },
+      "action_taken": "CAP_POSTS_1_AND_PENALTY (0.72x)",
+      "penalty_factor": 0.72,
+      "max_posts_override": 1,
+      "rationale": "Strong Brand Fit (79.0/100 >= 70), but Auditor flagged posting dormancy. Capped to 1 post and penalized objective."
+    },
+    {
+      "channel_id": "UCPcfTP7wtKP4bk10IRLf7vA",
+      "channel_title": "Indian Fitness Evolution",
+      "niche": "fitness_nutrition",
+      "subscriber_tier": "10k-50k",
+      "conflict_type": "FIT_VS_ACTIVITY_TRANSPARENCY",
+      "agent_positions": {
+        "trend_scout": "trend_score=0.0/100, momentum_share=0.00",
+        "influencer_intel": "expected_views=2,182, uncertainty_ratio=11.15",
+        "campaign_auditor": "trust_score=73.0/100, brand_fit=99.7/100, dormant=True, hidden_likes=0%, disabled_comments=0%"
+      },
+      "action_taken": "CAP_POSTS_1_AND_PENALTY (0.72x)",
+      "penalty_factor": 0.72,
+      "max_posts_override": 1,
+      "rationale": "Strong Brand Fit (99.7/100 >= 70), but Auditor flagged posting dormancy. Capped to 1 post and penalized objective."
+    },
+    {
+      "channel_id": "UC8PnmCQLkLXJfi1jSzaEl-Q",
+      "channel_title": "Fit Foodie",
+      "niche": "fitness_nutrition",
+      "subscriber_tier": "10k-50k",
+      "conflict_type": "FIT_VS_ACTIVITY_TRANSPARENCY",
+      "agent_positions": {
+        "trend_scout": "trend_score=0.0/100, momentum_share=0.00",
+        "influencer_intel": "expected_views=8,922, uncertainty_ratio=6.84",
+        "campaign_auditor": "trust_score=80.4/100, brand_fit=79.8/100, dormant=False, hidden_likes=44%, disabled_comments=0%"
+      },
+      "action_taken": "CAP_POSTS_1_AND_PENALTY (0.72x)",
+      "penalty_factor": 0.72,
+      "max_posts_override": 1,
+      "rationale": "Strong Brand Fit (79.8/100 >= 70), but Auditor flagged hidden likes 44% (>40%, transparency warning). Capped to 1 post and penalized objective."
+    },
+    {
+      "channel_id": "UCLn6I6b2h6ska9mzj3eg0pw",
+      "channel_title": "FITNESS JUNCTION INDIA 🇮🇳 ",
+      "niche": "fitness_nutrition",
+      "subscriber_tier": "10k-50k",
+      "conflict_type": "FIT_VS_ACTIVITY_TRANSPARENCY",
+      "agent_positions": {
+        "trend_scout": "trend_score=0.0/100, momentum_share=0.00",
+        "influencer_intel": "expected_views=2,347, uncertainty_ratio=3.59",
+        "campaign_auditor": "trust_score=62.2/100, brand_fit=100.0/100, dormant=False, hidden_likes=57%, disabled_comments=0%"
+      },
+      "action_taken": "CAP_POSTS_1_AND_PENALTY (0.72x)",
+      "penalty_factor": 0.72,
+      "max_posts_override": 1,
+      "rationale": "Strong Brand Fit (100.0/100 >= 70), but Auditor flagged hidden likes 57% (>40%, transparency warning). Capped to 1 post and penalized objective."
+    },
+    {
+      "channel_id": "UC0aHrVAO4UKSp02_Rkt1wbQ",
+      "channel_title": "Harsh Lalwani | Sparkle Fitness",
+      "niche": "fitness_nutrition",
+      "subscriber_tier": "<10k",
+      "conflict_type": "FIT_VS_ACTIVITY_TRANSPARENCY",
+      "agent_positions": {
+        "trend_scout": "trend_score=0.0/100, momentum_share=0.00",
+        "influencer_intel": "expected_views=739, uncertainty_ratio=3.19",
+        "campaign_auditor": "trust_score=83.0/100, brand_fit=76.5/100, dormant=True, hidden_likes=43%, disabled_comments=0%"
+      },
+      "action_taken": "CAP_POSTS_1_AND_PENALTY (0.72x)",
+      "penalty_factor": 0.72,
+      "max_posts_override": 1,
+      "rationale": "Strong Brand Fit (76.5/100 >= 70), but Auditor flagged posting dormancy, hidden likes 43% (>40%, transparency warning). Capped to 1 post and penalized objective."
+    },
+    {
+      "channel_id": "UCAMXw6Wuv3FtBAEzFbgvCQQ",
+      "channel_title": "Varun Wadhwa SUPPLEMENT MENTOR",
+      "niche": "fitness_nutrition",
+      "subscriber_tier": "<10k",
+      "conflict_type": "FIT_VS_ACTIVITY_TRANSPARENCY",
+      "agent_positions": {
+        "trend_scout": "trend_score=0.0/100, momentum_share=0.00",
+        "influencer_intel": "expected_views=1,163, uncertainty_ratio=3.58",
+        "campaign_auditor": "trust_score=73.0/100, brand_fit=84.4/100, dormant=True, hidden_likes=2%, disabled_comments=0%"
+      },
+      "action_taken": "CAP_POSTS_1_AND_PENALTY (0.72x)",
+      "penalty_factor": 0.72,
+      "max_posts_override": 1,
+      "rationale": "Strong Brand Fit (84.4/100 >= 70), but Auditor flagged posting dormancy. Capped to 1 post and penalized objective."
+    },
+    {
+      "channel_id": "UC79WLpd-z4GoGEUg4TX9FMA",
+      "channel_title": "Devinder yadav hr36\n",
+      "niche": "fitness_nutrition",
+      "subscriber_tier": "<10k",
+      "conflict_type": "FIT_VS_ACTIVITY_TRANSPARENCY",
+      "agent_positions": {
+        "trend_scout": "trend_score=0.0/100, momentum_share=0.00",
+        "influencer_intel": "expected_views=526, uncertainty_ratio=2.26",
+        "campaign_auditor": "trust_score=75.1/100, brand_fit=94.2/100, dormant=False, hidden_likes=100%, disabled_comments=0%"
+      },
+      "action_taken": "CAP_POSTS_1_AND_PENALTY (0.72x)",
+      "penalty_factor": 0.72,
+      "max_posts_override": 1,
+      "rationale": "Strong Brand Fit (94.2/100 >= 70), but Auditor flagged hidden likes 100% (>40%, transparency warning). Capped to 1 post and penalized objective."
+    },
+    {
+      "channel_id": "UCC-zh-GG7vIajabqYd2XFtw",
+      "channel_title": "Train with Aman",
+      "niche": "fitness_nutrition",
+      "subscriber_tier": "<10k",
+      "conflict_type": "FIT_VS_ACTIVITY_TRANSPARENCY",
+      "agent_positions": {
+        "trend_scout": "trend_score=0.0/100, momentum_share=0.00",
+        "influencer_intel": "expected_views=691, uncertainty_ratio=2.04",
+        "campaign_auditor": "trust_score=74.4/100, brand_fit=76.9/100, dormant=True, hidden_likes=0%, disabled_comments=0%"
+      },
+      "action_taken": "CAP_POSTS_1_AND_PENALTY (0.72x)",
+      "penalty_factor": 0.72,
+      "max_posts_override": 1,
+      "rationale": "Strong Brand Fit (76.9/100 >= 70), but Auditor flagged posting dormancy. Capped to 1 post and penalized objective."
+    },
+    {
+      "channel_id": "UCGG2Jjzzb5WotOEwzYmgEgg",
+      "channel_title": "Kunal Kapur",
+      "niche": "fitness_nutrition",
+      "subscriber_tier": "1M+",
+      "conflict_type": "TREND_VS_INTEL",
+      "agent_positions": {
+        "trend_scout": "trend_score=73.7/100, momentum_share=0.27",
+        "influencer_intel": "expected_views=128,482, uncertainty_ratio=5.04",
+        "campaign_auditor": "trust_score=89.8/100, brand_fit=47.8/100, dormant=False, hidden_likes=0%, disabled_comments=0%"
+      },
+      "action_taken": "CAP_POSTS_1_AND_DISCOUNT (0.80x)",
+      "penalty_factor": 0.8,
+      "max_posts_override": 1,
+      "rationale": "Trend Scout reports high alignment (73.7/100 >= 65), but Influencer Intel shows unstable forecast (uncertainty_ratio=5.04 >= 2.50). Capped to 1 post and discounted downside."
+    },
+    {
+      "channel_id": "UC1n9asjArhhGERn6FxSPAGA",
+      "channel_title": "FoodFitness&Fun",
+      "niche": "fitness_nutrition",
+      "subscriber_tier": "1M+",
+      "conflict_type": "TREND_VS_INTEL",
+      "agent_positions": {
+        "trend_scout": "trend_score=81.0/100, momentum_share=0.38",
+        "influencer_intel": "expected_views=22,317, uncertainty_ratio=3.09",
+        "campaign_auditor": "trust_score=89.4/100, brand_fit=79.4/100, dormant=False, hidden_likes=0%, disabled_comments=0%"
+      },
+      "action_taken": "CAP_POSTS_1_AND_DISCOUNT (0.80x)",
+      "penalty_factor": 0.8,
+      "max_posts_override": 1,
+      "rationale": "Trend Scout reports high alignment (81.0/100 >= 65), but Influencer Intel shows unstable forecast (uncertainty_ratio=3.09 >= 2.50). Capped to 1 post and discounted downside."
+    },
+    {
+      "channel_id": "UCBlHQ_3IbklAd-G68UfZEDw",
+      "channel_title": "Cook with Dillifoodies",
+      "niche": "fitness_nutrition",
+      "subscriber_tier": "1M+",
+      "conflict_type": "TREND_VS_INTEL",
+      "agent_positions": {
+        "trend_scout": "trend_score=73.5/100, momentum_share=0.06",
+        "influencer_intel": "expected_views=1,054,803, uncertainty_ratio=3.03",
+        "campaign_auditor": "trust_score=99.2/100, brand_fit=44.6/100, dormant=False, hidden_likes=0%, disabled_comments=0%"
+      },
+      "action_taken": "CAP_POSTS_1_AND_DISCOUNT (0.80x)",
+      "penalty_factor": 0.8,
+      "max_posts_override": 1,
+      "rationale": "Trend Scout reports high alignment (73.5/100 >= 65), but Influencer Intel shows unstable forecast (uncertainty_ratio=3.03 >= 2.50). Capped to 1 post and discounted downside."
+    },
+    {
+      "channel_id": "UCBCioqx1WWawmS-jsNElmrw",
+      "channel_title": "Healthy Food Kitchen",
+      "niche": "fitness_nutrition",
+      "subscriber_tier": "200k-1M",
+      "conflict_type": "TREND_VS_INTEL",
+      "agent_positions": {
+        "trend_scout": "trend_score=90.2/100, momentum_share=0.78",
+        "influencer_intel": "expected_views=5,449, uncertainty_ratio=7.24",
+        "campaign_auditor": "trust_score=47.4/100, brand_fit=47.4/100, dormant=False, hidden_likes=0%, disabled_comments=0%"
+      },
+      "action_taken": "CAP_POSTS_1_AND_DISCOUNT (0.80x)",
+      "penalty_factor": 0.8,
+      "max_posts_override": 1,
+      "rationale": "Trend Scout reports high alignment (90.2/100 >= 65), but Influencer Intel shows unstable forecast (uncertainty_ratio=7.24 >= 2.50). Capped to 1 post and discounted downside."
+    },
+    {
+      "channel_id": "UCLBRUKmsxn76xnlyHDQx-rA",
+      "channel_title": "All About Nutrition",
+      "niche": "fitness_nutrition",
+      "subscriber_tier": "200k-1M",
+      "conflict_type": "TREND_VS_INTEL",
+      "agent_positions": {
+        "trend_scout": "trend_score=76.5/100, momentum_share=0.23",
+        "influencer_intel": "expected_views=96,079, uncertainty_ratio=5.47",
+        "campaign_auditor": "trust_score=92.3/100, brand_fit=95.7/100, dormant=False, hidden_likes=0%, disabled_comments=0%"
+      },
+      "action_taken": "CAP_POSTS_1_AND_DISCOUNT (0.80x)",
+      "penalty_factor": 0.8,
+      "max_posts_override": 1,
+      "rationale": "Trend Scout reports high alignment (76.5/100 >= 65), but Influencer Intel shows unstable forecast (uncertainty_ratio=5.47 >= 2.50). Capped to 1 post and discounted downside."
+    },
+    {
+      "channel_id": "UCGw6nRiWNEkrA6ubNS_BAWA",
+      "channel_title": "Longlivelives Hindi",
+      "niche": "fitness_nutrition",
+      "subscriber_tier": "200k-1M",
+      "conflict_type": "TREND_VS_INTEL",
+      "agent_positions": {
+        "trend_scout": "trend_score=79.0/100, momentum_share=0.16",
+        "influencer_intel": "expected_views=24,367, uncertainty_ratio=33.48",
+        "campaign_auditor": "trust_score=83.5/100, brand_fit=59.4/100, dormant=False, hidden_likes=0%, disabled_comments=0%"
+      },
+      "action_taken": "CAP_POSTS_1_AND_DISCOUNT (0.80x)",
+      "penalty_factor": 0.8,
+      "max_posts_override": 1,
+      "rationale": "Trend Scout reports high alignment (79.0/100 >= 65), but Influencer Intel shows unstable forecast (uncertainty_ratio=33.48 >= 2.50). Capped to 1 post and discounted downside."
+    },
+    {
+      "channel_id": "UCGmT2ItseDCcJbJDGIpHp6w",
+      "channel_title": "FitFood Flavours",
+      "niche": "fitness_nutrition",
+      "subscriber_tier": "200k-1M",
+      "conflict_type": "TREND_VS_INTEL",
+      "agent_positions": {
+        "trend_scout": "trend_score=91.0/100, momentum_share=0.40",
+        "influencer_intel": "expected_views=25,767, uncertainty_ratio=5.31",
+        "campaign_auditor": "trust_score=93.4/100, brand_fit=83.8/100, dormant=False, hidden_likes=0%, disabled_comments=0%"
+      },
+      "action_taken": "CAP_POSTS_1_AND_DISCOUNT (0.80x)",
+      "penalty_factor": 0.8,
+      "max_posts_override": 1,
+      "rationale": "Trend Scout reports high alignment (91.0/100 >= 65), but Influencer Intel shows unstable forecast (uncertainty_ratio=5.31 >= 2.50). Capped to 1 post and discounted downside."
+    },
+    {
+      "channel_id": "UC3ql1f6f1NSO4Hp3ij9tB0A",
+      "channel_title": "mrsyumtum ",
+      "niche": "fitness_nutrition",
+      "subscriber_tier": "50k-200k",
+      "conflict_type": "TREND_VS_INTEL",
+      "agent_positions": {
+        "trend_scout": "trend_score=71.0/100, momentum_share=0.09",
+        "influencer_intel": "expected_views=41,901, uncertainty_ratio=8.45",
+        "campaign_auditor": "trust_score=85.5/100, brand_fit=56.0/100, dormant=False, hidden_likes=0%, disabled_comments=0%"
+      },
+      "action_taken": "CAP_POSTS_1_AND_DISCOUNT (0.80x)",
+      "penalty_factor": 0.8,
+      "max_posts_override": 1,
+      "rationale": "Trend Scout reports high alignment (71.0/100 >= 65), but Influencer Intel shows unstable forecast (uncertainty_ratio=8.45 >= 2.50). Capped to 1 post and discounted downside."
+    },
+    {
+      "channel_id": "UCh7EpUMQX936IdabljPmmNg",
+      "channel_title": "Smiling Apron",
+      "niche": "fitness_nutrition",
+      "subscriber_tier": "50k-200k",
+      "conflict_type": "TREND_VS_INTEL",
+      "agent_positions": {
+        "trend_scout": "trend_score=88.4/100, momentum_share=0.38",
+        "influencer_intel": "expected_views=3,184, uncertainty_ratio=10.54",
+        "campaign_auditor": "trust_score=72.3/100, brand_fit=67.7/100, dormant=False, hidden_likes=0%, disabled_comments=0%"
+      },
+      "action_taken": "CAP_POSTS_1_AND_DISCOUNT (0.80x)",
+      "penalty_factor": 0.8,
+      "max_posts_override": 1,
+      "rationale": "Trend Scout reports high alignment (88.4/100 >= 65), but Influencer Intel shows unstable forecast (uncertainty_ratio=10.54 >= 2.50). Capped to 1 post and discounted downside."
+    },
+    {
+      "channel_id": "UCCUTgf6qN-RuqfmyaZlH4zw",
+      "channel_title": "vijayas-kitchen-chronicles",
+      "niche": "fitness_nutrition",
+      "subscriber_tier": "50k-200k",
+      "conflict_type": "TREND_VS_INTEL",
+      "agent_positions": {
+        "trend_scout": "trend_score=82.4/100, momentum_share=0.22",
+        "influencer_intel": "expected_views=30,271, uncertainty_ratio=7.40",
+        "campaign_auditor": "trust_score=82.3/100, brand_fit=70.8/100, dormant=False, hidden_likes=0%, disabled_comments=0%"
+      },
+      "action_taken": "CAP_POSTS_1_AND_DISCOUNT (0.80x)",
+      "penalty_factor": 0.8,
+      "max_posts_override": 1,
+      "rationale": "Trend Scout reports high alignment (82.4/100 >= 65), but Influencer Intel shows unstable forecast (uncertainty_ratio=7.40 >= 2.50). Capped to 1 post and discounted downside."
+    },
+    {
+      "channel_id": "UC-wlgHHHk21-6itC4oGczJQ",
+      "channel_title": "Gharkonnaa",
+      "niche": "fitness_nutrition",
+      "subscriber_tier": "10k-50k",
+      "conflict_type": "TREND_VS_INTEL",
+      "agent_positions": {
+        "trend_scout": "trend_score=98.0/100, momentum_share=0.65",
+        "influencer_intel": "expected_views=21,378, uncertainty_ratio=6.96",
+        "campaign_auditor": "trust_score=79.9/100, brand_fit=50.4/100, dormant=False, hidden_likes=0%, disabled_comments=0%"
+      },
+      "action_taken": "CAP_POSTS_1_AND_DISCOUNT (0.80x)",
+      "penalty_factor": 0.8,
+      "max_posts_override": 1,
+      "rationale": "Trend Scout reports high alignment (98.0/100 >= 65), but Influencer Intel shows unstable forecast (uncertainty_ratio=6.96 >= 2.50). Capped to 1 post and discounted downside."
+    },
+    {
+      "channel_id": "UCTLoY28q2Vq79wMIzzXrYUg",
+      "channel_title": "Shellyfoodspot",
+      "niche": "fitness_nutrition",
+      "subscriber_tier": "10k-50k",
+      "conflict_type": "TREND_VS_INTEL",
+      "agent_positions": {
+        "trend_scout": "trend_score=77.2/100, momentum_share=0.08",
+        "influencer_intel": "expected_views=6,185, uncertainty_ratio=9.06",
+        "campaign_auditor": "trust_score=83.7/100, brand_fit=66.9/100, dormant=False, hidden_likes=0%, disabled_comments=0%"
+      },
+      "action_taken": "CAP_POSTS_1_AND_DISCOUNT (0.80x)",
+      "penalty_factor": 0.8,
+      "max_posts_override": 1,
+      "rationale": "Trend Scout reports high alignment (77.2/100 >= 65), but Influencer Intel shows unstable forecast (uncertainty_ratio=9.06 >= 2.50). Capped to 1 post and discounted downside."
+    }
+  ],
+  "constraint_checks": {
+    "total_budget": {
+      "rule": "Total spend <= ₹10,00,000",
+      "limit": 1000000,
+      "achieved": 1000000,
+      "passed": true,
+      "status": "PASS"
+    },
+    "min_creators": {
+      "rule": "Selected creators >= 4",
+      "limit": 4,
+      "achieved": 7,
+      "passed": true,
+      "status": "PASS"
+    },
+    "max_mega_creators": {
+      "rule": "Mega creators (>= 10,00,000 subs) <= 2",
+      "limit": 2,
+      "achieved": 2,
+      "passed": true,
+      "status": "PASS"
+    },
+    "max_posts_per_creator": {
+      "rule": "Posts per creator <= 3",
+      "limit": 3,
+      "achieved": 3,
+      "passed": true,
+      "status": "PASS"
+    },
+    "max_single_creator_share": {
+      "rule": "Single creator spend <= 35% (₹3,50,000)",
+      "limit": 350000,
+      "achieved": 300000,
+      "achieved_share_pct": 30.0,
+      "passed": true,
+      "status": "PASS"
+    }
+  },
+  "all_constraints_passed": true
+}

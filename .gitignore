@@ -35,3 +35,6 @@ backend/data/checkpoints/
 Thumbs.db
 .vscode/
 .idea/
+
+.vercel
+.env*

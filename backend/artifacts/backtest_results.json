@@ -1,0 +1,1553 @@
+{
+  "schema_check": {
+    "creators_count": 360,
+    "posts_count": 46929,
+    "country_unspecified": 41,
+    "mega_creators": 64,
+    "likes_null": 2854,
+    "comments_null": 140,
+    "pricing_verified": {
+      "ok": true,
+      "rows_checked": 360,
+      "price_mismatches": 0,
+      "tier_mismatches": 0,
+      "mega_creator_count": 64
+    }
+  },
+  "highs_smoke_test": {
+    "pulp_version": "4.4.0",
+    "available_solvers": [
+      "HiGHS"
+    ],
+    "status": "Optimal",
+    "optimal": true,
+    "objective": 35.0,
+    "solve_time_sec": 0.00283,
+    "gap_rel": 0.0
+  },
+  "intel_metrics": {
+    "split": {
+      "train_start": "2025-12-24T00:00:00+00:00",
+      "calibration_start": "2026-08-27T00:00:00+00:00",
+      "test_cutoff": "2026-09-25T00:00:00+00:00",
+      "historical_context_posts": 16704,
+      "train_posts": 22119,
+      "subtrain_posts": 19827,
+      "calibration_posts": 2292,
+      "test_posts": 8106
+    },
+    "feature_cols_era": [
+      "is_short",
+      "niche_code",
+      "log_subs",
+      "log_duration_sec",
+      "publish_hour",
+      "publish_dow",
+      "days_since_last_post",
+      "cadence_median_days_10",
+      "lag_log_views_med_5",
+      "lag_log_views_med_10",
+      "lag_log_views_med_20",
+      "lag_log_views_iqr_5",
+      "lag_log_views_iqr_10",
+      "lag_log_views_iqr_20",
+      "lag_like_rate_med_10",
+      "lag_comment_rate_med_10",
+      "lag_log_eng_med_10",
+      "hidden_likes_rate_20",
+      "disabled_comments_rate_20",
+      "past_post_count",
+      "post_aug27_flag"
+    ],
+    "feature_cols_no_era": [
+      "is_short",
+      "niche_code",
+      "log_subs",
+      "log_duration_sec",
+      "publish_hour",
+      "publish_dow",
+      "days_since_last_post",
+      "cadence_median_days_10",
+      "lag_log_views_med_5",
+      "lag_log_views_med_10",
+      "lag_log_views_med_20",
+      "lag_log_views_iqr_5",
+      "lag_log_views_iqr_10",
+      "lag_log_views_iqr_20",
+      "lag_like_rate_med_10",
+      "lag_comment_rate_med_10",
+      "lag_log_eng_med_10",
+      "hidden_likes_rate_20",
+      "disabled_comments_rate_20",
+      "past_post_count"
+    ],
+    "conformal_q_hat_log": 0.1755,
+    "conformal_q_hat_no_era_log": 0.1755,
+    "views_with_era_flag": {
+      "overall": {
+        "n_posts": 8106,
+        "mae": 231851.7,
+        "mdape_pct": 68.94,
+        "wape_pct": 75.64,
+        "signed_median_bias_pct": 22.19,
+        "pinball_log_q10": 0.2171,
+        "pinball_log_q50": 0.4806,
+        "pinball_log_q90": 0.2535,
+        "pinball_log_avg": 0.3171,
+        "raw_picp_pct": 71.81,
+        "mean_interval_width_views": 591926.3,
+        "median_interval_width_views": 65921.3,
+        "conformal_picp_pct": 77.55,
+        "conformal_median_width_views": 80411.3
+      },
+      "shorts": {
+        "n_posts": 4339,
+        "mae": 229414.9,
+        "mdape_pct": 66.69,
+        "wape_pct": 86.76,
+        "signed_median_bias_pct": 17.97,
+        "pinball_log_q10": 0.2218,
+        "pinball_log_q50": 0.4834,
+        "pinball_log_q90": 0.2698,
+        "pinball_log_avg": 0.325,
+        "raw_picp_pct": 71.56,
+        "mean_interval_width_views": 559500.4,
+        "median_interval_width_views": 58107.5,
+        "conformal_picp_pct": 77.28,
+        "conformal_median_width_views": 71037.1
+      },
+      "long_form": {
+        "n_posts": 3767,
+        "mae": 234658.5,
+        "mdape_pct": 71.63,
+        "wape_pct": 66.1,
+        "signed_median_bias_pct": 27.77,
+        "pinball_log_q10": 0.2116,
+        "pinball_log_q50": 0.4773,
+        "pinball_log_q90": 0.2348,
+        "pinball_log_avg": 0.3079,
+        "raw_picp_pct": 72.1,
+        "mean_interval_width_views": 629276.0,
+        "median_interval_width_views": 73101.0,
+        "conformal_picp_pct": 77.86,
+        "conformal_median_width_views": 89618.5
+      }
+    },
+    "views_no_era_flag_ablation": {
+      "overall": {
+        "n_posts": 8106,
+        "mae": 228920.8,
+        "mdape_pct": 66.55,
+        "wape_pct": 74.69,
+        "signed_median_bias_pct": 13.7,
+        "pinball_log_q10": 0.2142,
+        "pinball_log_q50": 0.4754,
+        "pinball_log_q90": 0.2553,
+        "pinball_log_avg": 0.315,
+        "raw_picp_pct": 72.51,
+        "mean_interval_width_views": 580364.7,
+        "median_interval_width_views": 65838.7,
+        "conformal_picp_pct": 78.45,
+        "conformal_median_width_views": 80504.6
+      },
+      "shorts": {
+        "n_posts": 4339,
+        "mae": 227429.6,
+        "mdape_pct": 66.25,
+        "wape_pct": 86.01,
+        "signed_median_bias_pct": 14.8,
+        "pinball_log_q10": 0.2222,
+        "pinball_log_q50": 0.4826,
+        "pinball_log_q90": 0.2706,
+        "pinball_log_avg": 0.3251,
+        "raw_picp_pct": 71.21,
+        "mean_interval_width_views": 540448.9,
+        "median_interval_width_views": 61596.0,
+        "conformal_picp_pct": 77.11,
+        "conformal_median_width_views": 74687.7
+      },
+      "long_form": {
+        "n_posts": 3767,
+        "mae": 230638.3,
+        "mdape_pct": 67.06,
+        "wape_pct": 64.97,
+        "signed_median_bias_pct": 12.53,
+        "pinball_log_q10": 0.205,
+        "pinball_log_q50": 0.4671,
+        "pinball_log_q90": 0.2377,
+        "pinball_log_avg": 0.3033,
+        "raw_picp_pct": 74.01,
+        "mean_interval_width_views": 626341.5,
+        "median_interval_width_views": 70245.9,
+        "conformal_picp_pct": 79.98,
+        "conformal_median_width_views": 86212.7
+      }
+    },
+    "engagement_shift_invariant": {
+      "overall": {
+        "n_visible_posts": 7607,
+        "n_excluded_hidden_or_disabled": 499,
+        "mae": 4767.4,
+        "mdape_pct": 60.72,
+        "wape_pct": 67.74,
+        "pinball_log_q50": 0.422
+      },
+      "by_format": {
+        "shorts": {
+          "n_visible_posts": 4039,
+          "mae": 3690.8,
+          "mdape_pct": 61.63,
+          "wape_pct": 75.62,
+          "pinball_log_q50": 0.4274
+        },
+        "long_form": {
+          "n_visible_posts": 3568,
+          "mae": 5986.0,
+          "mdape_pct": 60.16,
+          "wape_pct": 63.14,
+          "pinball_log_q50": 0.416
+        }
+      }
+    }
+  },
+  "brief_comparisons": {
+    "sunscreen": {
+      "ai_optimizer": {
+        "solver_meta": {
+          "solver": "HiGHS",
+          "pulp_version": "4.4.0",
+          "status": "Optimal",
+          "optimal": true,
+          "objective": 7191416.79,
+          "solve_time_sec": 0.0342,
+          "mip_gap": 0.0,
+          "num_variables": 238,
+          "num_constraints": 362
+        },
+        "constraint_checks": {
+          "total_budget": {
+            "rule": "Total spend <= ₹10,00,000",
+            "limit": 1000000,
+            "achieved": 1000000,
+            "passed": true,
+            "status": "PASS"
+          },
+          "min_creators": {
+            "rule": "Selected creators >= 4",
+            "limit": 4,
+            "achieved": 5,
+            "passed": true,
+            "status": "PASS"
+          },
+          "max_mega_creators": {
+            "rule": "Mega creators (>= 10,00,000 subs) <= 2",
+            "limit": 2,
+            "achieved": 2,
+            "passed": true,
+            "status": "PASS"
+          },
+          "max_posts_per_creator": {
+            "rule": "Posts per creator <= 3",
+            "limit": 3,
+            "achieved": 2,
+            "passed": true,
+            "status": "PASS"
+          },
+          "max_single_creator_share": {
+            "rule": "Single creator spend <= 35% (₹3,50,000)",
+            "limit": 350000,
+            "achieved": 300000,
+            "achieved_share_pct": 30.0,
+            "passed": true,
+            "status": "PASS"
+          }
+        },
+        "predicted_totals": {
+          "low_views": 5083540.0,
+          "expected_views": 17878507.0,
+          "high_views": 48727759.1,
+          "expected_engagement": 524056.8,
+          "expected_views_per_1k_inr": 17878.5
+        },
+        "eval": {
+          "total_spend_inr": 1000000,
+          "selected_count": 5,
+          "total_posts_allocated": 7,
+          "coverage_views_creators": "5/5",
+          "coverage_eng_creators": "5/5",
+          "missing_view_creators": [],
+          "missing_eng_creators": [],
+          "raw_achieved_median_views": 6836016.0,
+          "raw_achieved_mean_views": 14207029.2,
+          "raw_achieved_median_engagement": 232019.0,
+          "raw_achieved_mean_engagement": 440228.2,
+          "median_views_per_1k_inr_all_spend": 6836.0,
+          "median_views_per_1k_inr_covered": 6836.0,
+          "median_eng_per_1k_inr_all_spend": 232.02,
+          "median_eng_per_1k_inr_covered": 232.02,
+          "per_creator": [
+            {
+              "channel_id": "UCHXLHapBVeJPHACQJGkHunw",
+              "channel_title": "Shadhik Azeez",
+              "posts_allocated": 1,
+              "total_cost_inr": 300000,
+              "test_uploads": 19,
+              "test_visible_eng_uploads": 19,
+              "actual_median_views_per_post": 3077350.0,
+              "actual_mean_views_per_post": 4569533.9,
+              "actual_median_eng_per_post": 128291.0,
+              "actual_mean_eng_per_post": 161115.2
+            },
+            {
+              "channel_id": "UCpKhb97MU80Ni4Sj1PfxY8w",
+              "channel_title": "Charanjeet Kaur",
+              "posts_allocated": 1,
+              "total_cost_inr": 300000,
+              "test_uploads": 31,
+              "test_visible_eng_uploads": 31,
+              "actual_median_views_per_post": 1945423.0,
+              "actual_mean_views_per_post": 3342254.2,
+              "actual_median_eng_per_post": 53696.0,
+              "actual_mean_eng_per_post": 88091.2
+            },
+            {
+              "channel_id": "UC4Od06BfmUtZ6yb_Wb0uU3g",
+              "channel_title": "kelly",
+              "posts_allocated": 2,
+              "total_cost_inr": 300000,
+              "test_uploads": 36,
+              "test_visible_eng_uploads": 36,
+              "actual_median_views_per_post": 759429.0,
+              "actual_mean_views_per_post": 2507148.3,
+              "actual_median_eng_per_post": 22076.0,
+              "actual_mean_eng_per_post": 90808.6
+            },
+            {
+              "channel_id": "UCFmvLbwdcs0yBD00fKRZEqA",
+              "channel_title": "Sana Saifi",
+              "posts_allocated": 1,
+              "total_cost_inr": 60000,
+              "test_uploads": 45,
+              "test_visible_eng_uploads": 43,
+              "actual_median_views_per_post": 153565.0,
+              "actual_mean_views_per_post": 275189.9,
+              "actual_median_eng_per_post": 3765.0,
+              "actual_mean_eng_per_post": 7044.5
+            },
+            {
+              "channel_id": "UC9uvypELvwOV77jtVRReaMQ",
+              "channel_title": "Shruthi Bavisetti",
+              "posts_allocated": 2,
+              "total_cost_inr": 40000,
+              "test_uploads": 8,
+              "test_visible_eng_uploads": 8,
+              "actual_median_views_per_post": 70410.0,
+              "actual_mean_views_per_post": 502877.2,
+              "actual_median_eng_per_post": 1057.5,
+              "actual_mean_eng_per_post": 1180.1
+            }
+          ]
+        }
+      },
+      "top_followed_baseline": {
+        "solver_meta": {
+          "solver": "HiGHS",
+          "pulp_version": "4.4.0",
+          "status": "Optimal",
+          "optimal": true,
+          "objective": 23134800.0,
+          "solve_time_sec": 0.0302,
+          "mip_gap": 0.0,
+          "num_variables": 238,
+          "num_constraints": 360
+        },
+        "constraint_checks": {
+          "total_budget": {
+            "rule": "Total spend <= ₹10,00,000",
+            "limit": 1000000,
+            "achieved": 1000000,
+            "passed": true,
+            "status": "PASS"
+          },
+          "min_creators": {
+            "rule": "Selected creators >= 4",
+            "limit": 4,
+            "achieved": 5,
+            "passed": true,
+            "status": "PASS"
+          },
+          "max_mega_creators": {
+            "rule": "Mega creators (>= 10,00,000 subs) <= 2",
+            "limit": 2,
+            "achieved": 2,
+            "passed": true,
+            "status": "PASS"
+          },
+          "max_posts_per_creator": {
+            "rule": "Posts per creator <= 3",
+            "limit": 3,
+            "achieved": 2,
+            "passed": true,
+            "status": "PASS"
+          },
+          "max_single_creator_share": {
+            "rule": "Single creator spend <= 35% (₹3,50,000)",
+            "limit": 350000,
+            "achieved": 300000,
+            "achieved_share_pct": 30.0,
+            "passed": true,
+            "status": "PASS"
+          }
+        },
+        "eval": {
+          "total_spend_inr": 1000000,
+          "selected_count": 5,
+          "total_posts_allocated": 7,
+          "coverage_views_creators": "5/5",
+          "coverage_eng_creators": "4/5",
+          "missing_view_creators": [],
+          "missing_eng_creators": [
+            "Tarini Peshawaria (UCHEiXYM8ybFqV_wWI69RjGQ)"
+          ],
+          "raw_achieved_median_views": 1112546.5,
+          "raw_achieved_mean_views": 1770758.7,
+          "raw_achieved_median_engagement": 20875.5,
+          "raw_achieved_mean_engagement": 32090.5,
+          "median_views_per_1k_inr_all_spend": 1112.5,
+          "median_views_per_1k_inr_covered": 1112.5,
+          "median_eng_per_1k_inr_all_spend": 20.88,
+          "median_eng_per_1k_inr_covered": 29.82,
+          "per_creator": [
+            {
+              "channel_id": "UCPfzFWn0bM2bhEQY7sERz0A",
+              "channel_title": "Priyankaa Tyagi",
+              "posts_allocated": 1,
+              "total_cost_inr": 300000,
+              "test_uploads": 42,
+              "test_visible_eng_uploads": 42,
+              "actual_median_views_per_post": 256938.5,
+              "actual_mean_views_per_post": 503224.4,
+              "actual_median_eng_per_post": 7098.5,
+              "actual_mean_eng_per_post": 12991.3
+            },
+            {
+              "channel_id": "UCVaSUu1B_Y4R2rFLUpvRmlA",
+              "channel_title": "The Formal Edit",
+              "posts_allocated": 1,
+              "total_cost_inr": 300000,
+              "test_uploads": 23,
+              "test_visible_eng_uploads": 23,
+              "actual_median_views_per_post": 403299.0,
+              "actual_mean_views_per_post": 640160.4,
+              "actual_median_eng_per_post": 13192.0,
+              "actual_mean_eng_per_post": 18450.0
+            },
+            {
+              "channel_id": "UCHEiXYM8ybFqV_wWI69RjGQ",
+              "channel_title": "Tarini Peshawaria",
+              "posts_allocated": 2,
+              "total_cost_inr": 300000,
+              "test_uploads": 17,
+              "test_visible_eng_uploads": 0,
+              "actual_median_views_per_post": 207921.0,
+              "actual_mean_views_per_post": 291535.8,
+              "actual_median_eng_per_post": null,
+              "actual_mean_eng_per_post": null
+            },
+            {
+              "channel_id": "UC3-eM8KKxWTn9bpsVhymBnA",
+              "channel_title": "Dr Sandesh Gupta Dermatologist",
+              "posts_allocated": 1,
+              "total_cost_inr": 60000,
+              "test_uploads": 11,
+              "test_visible_eng_uploads": 11,
+              "actual_median_views_per_post": 31849.0,
+              "actual_mean_views_per_post": 32735.0,
+              "actual_median_eng_per_post": 478.0,
+              "actual_mean_eng_per_post": 485.9
+            },
+            {
+              "channel_id": "UCGL06zovXosS2oY1ll7SdEA",
+              "channel_title": "Ucchi",
+              "posts_allocated": 2,
+              "total_cost_inr": 40000,
+              "test_uploads": 29,
+              "test_visible_eng_uploads": 20,
+              "actual_median_views_per_post": 2309.0,
+              "actual_mean_views_per_post": 5783.7,
+              "actual_median_eng_per_post": 53.5,
+              "actual_mean_eng_per_post": 81.7
+            }
+          ]
+        }
+      },
+      "simple_median_baseline": {
+        "solver_meta": {
+          "solver": "HiGHS",
+          "pulp_version": "4.4.0",
+          "status": "Optimal",
+          "optimal": true,
+          "objective": 12619869.0,
+          "solve_time_sec": 0.0321,
+          "mip_gap": 0.0,
+          "num_variables": 238,
+          "num_constraints": 360
+        },
+        "constraint_checks": {
+          "total_budget": {
+            "rule": "Total spend <= ₹10,00,000",
+            "limit": 1000000,
+            "achieved": 1000000,
+            "passed": true,
+            "status": "PASS"
+          },
+          "min_creators": {
+            "rule": "Selected creators >= 4",
+            "limit": 4,
+            "achieved": 5,
+            "passed": true,
+            "status": "PASS"
+          },
+          "max_mega_creators": {
+            "rule": "Mega creators (>= 10,00,000 subs) <= 2",
+            "limit": 2,
+            "achieved": 2,
+            "passed": true,
+            "status": "PASS"
+          },
+          "max_posts_per_creator": {
+            "rule": "Posts per creator <= 3",
+            "limit": 3,
+            "achieved": 2,
+            "passed": true,
+            "status": "PASS"
+          },
+          "max_single_creator_share": {
+            "rule": "Single creator spend <= 35% (₹3,50,000)",
+            "limit": 350000,
+            "achieved": 300000,
+            "achieved_share_pct": 30.0,
+            "passed": true,
+            "status": "PASS"
+          }
+        },
+        "eval": {
+          "total_spend_inr": 1000000,
+          "selected_count": 5,
+          "total_posts_allocated": 7,
+          "coverage_views_creators": "5/5",
+          "coverage_eng_creators": "4/5",
+          "missing_view_creators": [],
+          "missing_eng_creators": [
+            "Rhea Karki (UCKeWt7pKZuuOfkcc62U87eA)"
+          ],
+          "raw_achieved_median_views": 5524520.0,
+          "raw_achieved_mean_views": 9712738.2,
+          "raw_achieved_median_engagement": 187622.0,
+          "raw_achieved_mean_engagement": 260718.0,
+          "median_views_per_1k_inr_all_spend": 5524.5,
+          "median_views_per_1k_inr_covered": 5524.5,
+          "median_eng_per_1k_inr_all_spend": 187.62,
+          "median_eng_per_1k_inr_covered": 195.44,
+          "per_creator": [
+            {
+              "channel_id": "UCHXLHapBVeJPHACQJGkHunw",
+              "channel_title": "Shadhik Azeez",
+              "posts_allocated": 1,
+              "total_cost_inr": 300000,
+              "test_uploads": 19,
+              "test_visible_eng_uploads": 19,
+              "actual_median_views_per_post": 3077350.0,
+              "actual_mean_views_per_post": 4569533.9,
+              "actual_median_eng_per_post": 128291.0,
+              "actual_mean_eng_per_post": 161115.2
+            },
+            {
+              "channel_id": "UCpKhb97MU80Ni4Sj1PfxY8w",
+              "channel_title": "Charanjeet Kaur",
+              "posts_allocated": 1,
+              "total_cost_inr": 300000,
+              "test_uploads": 31,
+              "test_visible_eng_uploads": 31,
+              "actual_median_views_per_post": 1945423.0,
+              "actual_mean_views_per_post": 3342254.2,
+              "actual_median_eng_per_post": 53696.0,
+              "actual_mean_eng_per_post": 88091.2
+            },
+            {
+              "channel_id": "UCQLCc-NqiWSVcz2LdU4xZ_w",
+              "channel_title": "Dr. Priyanka Reddy",
+              "posts_allocated": 2,
+              "total_cost_inr": 300000,
+              "test_uploads": 15,
+              "test_visible_eng_uploads": 15,
+              "actual_median_views_per_post": 144759.0,
+              "actual_mean_views_per_post": 218818.7,
+              "actual_median_eng_per_post": 935.0,
+              "actual_mean_eng_per_post": 2233.6
+            },
+            {
+              "channel_id": "UCFmvLbwdcs0yBD00fKRZEqA",
+              "channel_title": "Sana Saifi",
+              "posts_allocated": 1,
+              "total_cost_inr": 60000,
+              "test_uploads": 45,
+              "test_visible_eng_uploads": 43,
+              "actual_median_views_per_post": 153565.0,
+              "actual_mean_views_per_post": 275189.9,
+              "actual_median_eng_per_post": 3765.0,
+              "actual_mean_eng_per_post": 7044.5
+            },
+            {
+              "channel_id": "UCKeWt7pKZuuOfkcc62U87eA",
+              "channel_title": "Rhea Karki",
+              "posts_allocated": 2,
+              "total_cost_inr": 40000,
+              "test_uploads": 21,
+              "test_visible_eng_uploads": 0,
+              "actual_median_views_per_post": 29332.0,
+              "actual_mean_views_per_post": 544061.4,
+              "actual_median_eng_per_post": null,
+              "actual_mean_eng_per_post": null
+            }
+          ]
+        }
+      },
+      "lifts": {
+        "views_vs_top_followed_pct": 514.45,
+        "views_per_1k_vs_top_followed_pct": 514.47,
+        "eng_vs_top_followed_pct": 1011.44,
+        "eng_per_1k_vs_top_followed_pct": 1011.21,
+        "views_vs_simple_median_pct": 23.74,
+        "eng_vs_simple_median_pct": 23.66
+      }
+    },
+    "gaming_headset": {
+      "ai_optimizer": {
+        "solver_meta": {
+          "solver": "HiGHS",
+          "pulp_version": "4.4.0",
+          "status": "Optimal",
+          "optimal": true,
+          "objective": 15238603.99,
+          "solve_time_sec": 0.0206,
+          "mip_gap": 0.0,
+          "num_variables": 236,
+          "num_constraints": 357
+        },
+        "constraint_checks": {
+          "total_budget": {
+            "rule": "Total spend <= ₹10,00,000",
+            "limit": 1000000,
+            "achieved": 1000000,
+            "passed": true,
+            "status": "PASS"
+          },
+          "min_creators": {
+            "rule": "Selected creators >= 4",
+            "limit": 4,
+            "achieved": 5,
+            "passed": true,
+            "status": "PASS"
+          },
+          "max_mega_creators": {
+            "rule": "Mega creators (>= 10,00,000 subs) <= 2",
+            "limit": 2,
+            "achieved": 2,
+            "passed": true,
+            "status": "PASS"
+          },
+          "max_posts_per_creator": {
+            "rule": "Posts per creator <= 3",
+            "limit": 3,
+            "achieved": 2,
+            "passed": true,
+            "status": "PASS"
+          },
+          "max_single_creator_share": {
+            "rule": "Single creator spend <= 35% (₹3,50,000)",
+            "limit": 350000,
+            "achieved": 300000,
+            "achieved_share_pct": 30.0,
+            "passed": true,
+            "status": "PASS"
+          }
+        },
+        "predicted_totals": {
+          "low_views": 9899872.5,
+          "expected_views": 37776297.4,
+          "high_views": 65283429.8,
+          "expected_engagement": 686233.5,
+          "expected_views_per_1k_inr": 37776.3
+        },
+        "eval": {
+          "total_spend_inr": 1000000,
+          "selected_count": 5,
+          "total_posts_allocated": 7,
+          "coverage_views_creators": "5/5",
+          "coverage_eng_creators": "5/5",
+          "missing_view_creators": [],
+          "missing_eng_creators": [],
+          "raw_achieved_median_views": 35530912.5,
+          "raw_achieved_mean_views": 37398171.5,
+          "raw_achieved_median_engagement": 1019496.5,
+          "raw_achieved_mean_engagement": 1092999.1,
+          "median_views_per_1k_inr_all_spend": 35530.9,
+          "median_views_per_1k_inr_covered": 35530.9,
+          "median_eng_per_1k_inr_all_spend": 1019.5,
+          "median_eng_per_1k_inr_covered": 1019.5,
+          "per_creator": [
+            {
+              "channel_id": "UCKnNrlSJF_hWoBSz1lY_D7g",
+              "channel_title": "NOT YOUR TYPE",
+              "posts_allocated": 1,
+              "total_cost_inr": 300000,
+              "test_uploads": 2,
+              "test_visible_eng_uploads": 2,
+              "actual_median_views_per_post": 21471778.0,
+              "actual_mean_views_per_post": 21471778.0,
+              "actual_median_eng_per_post": 692634.5,
+              "actual_mean_eng_per_post": 692634.5
+            },
+            {
+              "channel_id": "UCX8pnu3DYUnx8qy8V_c6oHg",
+              "channel_title": "Techno Gamerz",
+              "posts_allocated": 1,
+              "total_cost_inr": 300000,
+              "test_uploads": 23,
+              "test_visible_eng_uploads": 23,
+              "actual_median_views_per_post": 13256632.0,
+              "actual_mean_views_per_post": 14919073.2,
+              "actual_median_eng_per_post": 290189.0,
+              "actual_mean_eng_per_post": 357803.7
+            },
+            {
+              "channel_id": "UCXaxXVoETbr0B4dc82yY6Ow",
+              "channel_title": "Yt Speedrun",
+              "posts_allocated": 2,
+              "total_cost_inr": 300000,
+              "test_uploads": 24,
+              "test_visible_eng_uploads": 24,
+              "actual_median_views_per_post": 350729.5,
+              "actual_mean_views_per_post": 391907.0,
+              "actual_median_eng_per_post": 16275.0,
+              "actual_mean_eng_per_post": 18181.5
+            },
+            {
+              "channel_id": "UCJvSb9VfVL-YU1yN6I_WBqA",
+              "channel_title": "Aorus Playz",
+              "posts_allocated": 1,
+              "total_cost_inr": 60000,
+              "test_uploads": 8,
+              "test_visible_eng_uploads": 5,
+              "actual_median_views_per_post": 22365.5,
+              "actual_mean_views_per_post": 97651.8,
+              "actual_median_eng_per_post": 1097.0,
+              "actual_mean_eng_per_post": 1651.2
+            },
+            {
+              "channel_id": "UCm7g0TmUq3SRjkaHXtHsQ1A",
+              "channel_title": "RIG VeDA Tamil",
+              "posts_allocated": 2,
+              "total_cost_inr": 40000,
+              "test_uploads": 17,
+              "test_visible_eng_uploads": 17,
+              "actual_median_views_per_post": 39339.0,
+              "actual_mean_views_per_post": 62927.4,
+              "actual_median_eng_per_post": 1513.0,
+              "actual_mean_eng_per_post": 2273.4
+            }
+          ]
+        }
+      },
+      "top_followed_baseline": {
+        "solver_meta": {
+          "solver": "HiGHS",
+          "pulp_version": "4.4.0",
+          "status": "Optimal",
+          "optimal": true,
+          "objective": 102534000.0,
+          "solve_time_sec": 0.043,
+          "mip_gap": 0.0,
+          "num_variables": 236,
+          "num_constraints": 357
+        },
+        "constraint_checks": {
+          "total_budget": {
+            "rule": "Total spend <= ₹10,00,000",
+            "limit": 1000000,
+            "achieved": 1000000,
+            "passed": true,
+            "status": "PASS"
+          },
+          "min_creators": {
+            "rule": "Selected creators >= 4",
+            "limit": 4,
+            "achieved": 5,
+            "passed": true,
+            "status": "PASS"
+          },
+          "max_mega_creators": {
+            "rule": "Mega creators (>= 10,00,000 subs) <= 2",
+            "limit": 2,
+            "achieved": 2,
+            "passed": true,
+            "status": "PASS"
+          },
+          "max_posts_per_creator": {
+            "rule": "Posts per creator <= 3",
+            "limit": 3,
+            "achieved": 2,
+            "passed": true,
+            "status": "PASS"
+          },
+          "max_single_creator_share": {
+            "rule": "Single creator spend <= 35% (₹3,50,000)",
+            "limit": 350000,
+            "achieved": 300000,
+            "achieved_share_pct": 30.0,
+            "passed": true,
+            "status": "PASS"
+          }
+        },
+        "eval": {
+          "total_spend_inr": 1000000,
+          "selected_count": 5,
+          "total_posts_allocated": 7,
+          "coverage_views_creators": "4/5",
+          "coverage_eng_creators": "4/5",
+          "missing_view_creators": [
+            "Mohit Pal (UC9CGj0Q1ansl0g-l9a5dw1A)"
+          ],
+          "missing_eng_creators": [
+            "Mohit Pal (UC9CGj0Q1ansl0g-l9a5dw1A)"
+          ],
+          "raw_achieved_median_views": 14739491.0,
+          "raw_achieved_mean_views": 17640353.1,
+          "raw_achieved_median_engagement": 326795.5,
+          "raw_achieved_mean_engagement": 425055.1,
+          "median_views_per_1k_inr_all_spend": 14739.5,
+          "median_views_per_1k_inr_covered": 15680.3,
+          "median_eng_per_1k_inr_all_spend": 326.8,
+          "median_eng_per_1k_inr_covered": 347.65,
+          "per_creator": [
+            {
+              "channel_id": "UCX8pnu3DYUnx8qy8V_c6oHg",
+              "channel_title": "Techno Gamerz",
+              "posts_allocated": 1,
+              "total_cost_inr": 300000,
+              "test_uploads": 23,
+              "test_visible_eng_uploads": 23,
+              "actual_median_views_per_post": 13256632.0,
+              "actual_mean_views_per_post": 14919073.2,
+              "actual_median_eng_per_post": 290189.0,
+              "actual_mean_eng_per_post": 357803.7
+            },
+            {
+              "channel_id": "UC5c9VlYTSvBSCaoMu_GI6gQ",
+              "channel_title": "Total Gaming",
+              "posts_allocated": 1,
+              "total_cost_inr": 300000,
+              "test_uploads": 24,
+              "test_visible_eng_uploads": 24,
+              "actual_median_views_per_post": 721146.0,
+              "actual_mean_views_per_post": 1295532.9,
+              "actual_median_eng_per_post": 21919.5,
+              "actual_mean_eng_per_post": 42676.2
+            },
+            {
+              "channel_id": "UCC6m93pM38DgaKW7ht_JmHA",
+              "channel_title": "Dattrax",
+              "posts_allocated": 2,
+              "total_cost_inr": 300000,
+              "test_uploads": 28,
+              "test_visible_eng_uploads": 28,
+              "actual_median_views_per_post": 378643.5,
+              "actual_mean_views_per_post": 709666.7,
+              "actual_median_eng_per_post": 7287.5,
+              "actual_mean_eng_per_post": 12214.6
+            },
+            {
+              "channel_id": "UC9CGj0Q1ansl0g-l9a5dw1A",
+              "channel_title": "Mohit Pal",
+              "posts_allocated": 1,
+              "total_cost_inr": 60000,
+              "test_uploads": 0,
+              "test_visible_eng_uploads": 0,
+              "actual_median_views_per_post": null,
+              "actual_mean_views_per_post": null,
+              "actual_median_eng_per_post": null,
+              "actual_mean_eng_per_post": null
+            },
+            {
+              "channel_id": "UCJZEbv6GMPkPY35nAyIHU6g",
+              "channel_title": "PC Setup india",
+              "posts_allocated": 2,
+              "total_cost_inr": 40000,
+              "test_uploads": 31,
+              "test_visible_eng_uploads": 31,
+              "actual_median_views_per_post": 2213.0,
+              "actual_mean_views_per_post": 3206.8,
+              "actual_median_eng_per_post": 56.0,
+              "actual_mean_eng_per_post": 73.0
+            }
+          ]
+        }
+      },
+      "simple_median_baseline": {
+        "solver_meta": {
+          "solver": "HiGHS",
+          "pulp_version": "4.4.0",
+          "status": "Optimal",
+          "optimal": true,
+          "objective": 33739194.0,
+          "solve_time_sec": 0.0225,
+          "mip_gap": 0.0,
+          "num_variables": 236,
+          "num_constraints": 357
+        },
+        "constraint_checks": {
+          "total_budget": {
+            "rule": "Total spend <= ₹10,00,000",
+            "limit": 1000000,
+            "achieved": 1000000,
+            "passed": true,
+            "status": "PASS"
+          },
+          "min_creators": {
+            "rule": "Selected creators >= 4",
+            "limit": 4,
+            "achieved": 7,
+            "passed": true,
+            "status": "PASS"
+          },
+          "max_mega_creators": {
+            "rule": "Mega creators (>= 10,00,000 subs) <= 2",
+            "limit": 2,
+            "achieved": 2,
+            "passed": true,
+            "status": "PASS"
+          },
+          "max_posts_per_creator": {
+            "rule": "Posts per creator <= 3",
+            "limit": 3,
+            "achieved": 3,
+            "passed": true,
+            "status": "PASS"
+          },
+          "max_single_creator_share": {
+            "rule": "Single creator spend <= 35% (₹3,50,000)",
+            "limit": 350000,
+            "achieved": 300000,
+            "achieved_share_pct": 30.0,
+            "passed": true,
+            "status": "PASS"
+          }
+        },
+        "eval": {
+          "total_spend_inr": 1000000,
+          "selected_count": 7,
+          "total_posts_allocated": 10,
+          "coverage_views_creators": "7/7",
+          "coverage_eng_creators": "7/7",
+          "missing_view_creators": [],
+          "missing_eng_creators": [],
+          "raw_achieved_median_views": 35527426.5,
+          "raw_achieved_mean_views": 37403279.4,
+          "raw_achieved_median_engagement": 1018482.5,
+          "raw_achieved_mean_engagement": 1092103.3,
+          "median_views_per_1k_inr_all_spend": 35527.4,
+          "median_views_per_1k_inr_covered": 35527.4,
+          "median_eng_per_1k_inr_all_spend": 1018.48,
+          "median_eng_per_1k_inr_covered": 1018.48,
+          "per_creator": [
+            {
+              "channel_id": "UCX8pnu3DYUnx8qy8V_c6oHg",
+              "channel_title": "Techno Gamerz",
+              "posts_allocated": 1,
+              "total_cost_inr": 300000,
+              "test_uploads": 23,
+              "test_visible_eng_uploads": 23,
+              "actual_median_views_per_post": 13256632.0,
+              "actual_mean_views_per_post": 14919073.2,
+              "actual_median_eng_per_post": 290189.0,
+              "actual_mean_eng_per_post": 357803.7
+            },
+            {
+              "channel_id": "UCKnNrlSJF_hWoBSz1lY_D7g",
+              "channel_title": "NOT YOUR TYPE",
+              "posts_allocated": 1,
+              "total_cost_inr": 300000,
+              "test_uploads": 2,
+              "test_visible_eng_uploads": 2,
+              "actual_median_views_per_post": 21471778.0,
+              "actual_mean_views_per_post": 21471778.0,
+              "actual_median_eng_per_post": 692634.5,
+              "actual_mean_eng_per_post": 692634.5
+            },
+            {
+              "channel_id": "UCXaxXVoETbr0B4dc82yY6Ow",
+              "channel_title": "Yt Speedrun",
+              "posts_allocated": 2,
+              "total_cost_inr": 300000,
+              "test_uploads": 24,
+              "test_visible_eng_uploads": 24,
+              "actual_median_views_per_post": 350729.5,
+              "actual_mean_views_per_post": 391907.0,
+              "actual_median_eng_per_post": 16275.0,
+              "actual_mean_eng_per_post": 18181.5
+            },
+            {
+              "channel_id": "UCJvSb9VfVL-YU1yN6I_WBqA",
+              "channel_title": "Aorus Playz",
+              "posts_allocated": 1,
+              "total_cost_inr": 60000,
+              "test_uploads": 8,
+              "test_visible_eng_uploads": 5,
+              "actual_median_views_per_post": 22365.5,
+              "actual_mean_views_per_post": 97651.8,
+              "actual_median_eng_per_post": 1097.0,
+              "actual_mean_eng_per_post": 1651.2
+            },
+            {
+              "channel_id": "UCm7g0TmUq3SRjkaHXtHsQ1A",
+              "channel_title": "RIG VeDA Tamil",
+              "posts_allocated": 1,
+              "total_cost_inr": 20000,
+              "test_uploads": 17,
+              "test_visible_eng_uploads": 17,
+              "actual_median_views_per_post": 39339.0,
+              "actual_mean_views_per_post": 62927.4,
+              "actual_median_eng_per_post": 1513.0,
+              "actual_mean_eng_per_post": 2273.4
+            },
+            {
+              "channel_id": "UCIbAb2Cgu6_V32_wnm3jiJQ",
+              "channel_title": "Pc Build Mania",
+              "posts_allocated": 1,
+              "total_cost_inr": 5000,
+              "test_uploads": 15,
+              "test_visible_eng_uploads": 15,
+              "actual_median_views_per_post": 10215.0,
+              "actual_mean_views_per_post": 23014.7,
+              "actual_median_eng_per_post": 175.0,
+              "actual_mean_eng_per_post": 729.4
+            },
+            {
+              "channel_id": "UC66NXAw1ydnUy3VDWENtNGA",
+              "channel_title": "Soul Tech",
+              "posts_allocated": 3,
+              "total_cost_inr": 15000,
+              "test_uploads": 79,
+              "test_visible_eng_uploads": 79,
+              "actual_median_views_per_post": 8546.0,
+              "actual_mean_views_per_post": 15006.8,
+              "actual_median_eng_per_post": 108.0,
+              "actual_mean_eng_per_post": 216.1
+            }
+          ]
+        }
+      },
+      "lifts": {
+        "views_vs_top_followed_pct": 141.06,
+        "views_per_1k_vs_top_followed_pct": 141.06,
+        "eng_vs_top_followed_pct": 211.97,
+        "eng_per_1k_vs_top_followed_pct": 211.96,
+        "views_vs_simple_median_pct": 0.01,
+        "eng_vs_simple_median_pct": 0.1
+      }
+    },
+    "protein_snack": {
+      "ai_optimizer": {
+        "solver_meta": {
+          "solver": "HiGHS",
+          "pulp_version": "4.4.0",
+          "status": "Optimal",
+          "optimal": true,
+          "objective": 8406005.44,
+          "solve_time_sec": 0.0194,
+          "mip_gap": 0.0,
+          "num_variables": 246,
+          "num_constraints": 373
+        },
+        "constraint_checks": {
+          "total_budget": {
+            "rule": "Total spend <= ₹10,00,000",
+            "limit": 1000000,
+            "achieved": 1000000,
+            "passed": true,
+            "status": "PASS"
+          },
+          "min_creators": {
+            "rule": "Selected creators >= 4",
+            "limit": 4,
+            "achieved": 7,
+            "passed": true,
+            "status": "PASS"
+          },
+          "max_mega_creators": {
+            "rule": "Mega creators (>= 10,00,000 subs) <= 2",
+            "limit": 2,
+            "achieved": 2,
+            "passed": true,
+            "status": "PASS"
+          },
+          "max_posts_per_creator": {
+            "rule": "Posts per creator <= 3",
+            "limit": 3,
+            "achieved": 3,
+            "passed": true,
+            "status": "PASS"
+          },
+          "max_single_creator_share": {
+            "rule": "Single creator spend <= 35% (₹3,50,000)",
+            "limit": 350000,
+            "achieved": 300000,
+            "achieved_share_pct": 30.0,
+            "passed": true,
+            "status": "PASS"
+          }
+        },
+        "predicted_totals": {
+          "low_views": 4172632.2,
+          "expected_views": 14795674.5,
+          "high_views": 48421066.5,
+          "expected_engagement": 423145.2,
+          "expected_views_per_1k_inr": 14795.7
+        },
+        "eval": {
+          "total_spend_inr": 1000000,
+          "selected_count": 7,
+          "total_posts_allocated": 10,
+          "coverage_views_creators": "7/7",
+          "coverage_eng_creators": "7/7",
+          "missing_view_creators": [],
+          "missing_eng_creators": [],
+          "raw_achieved_median_views": 6145676.0,
+          "raw_achieved_mean_views": 8499228.1,
+          "raw_achieved_median_engagement": 178705.5,
+          "raw_achieved_mean_engagement": 223813.4,
+          "median_views_per_1k_inr_all_spend": 6145.7,
+          "median_views_per_1k_inr_covered": 6145.7,
+          "median_eng_per_1k_inr_all_spend": 178.71,
+          "median_eng_per_1k_inr_covered": 178.71,
+          "per_creator": [
+            {
+              "channel_id": "UC53cAvFeWsNwsfCQnJmLjDQ",
+              "channel_title": "Satvic Movement",
+              "posts_allocated": 1,
+              "total_cost_inr": 300000,
+              "test_uploads": 28,
+              "test_visible_eng_uploads": 28,
+              "actual_median_views_per_post": 3426363.5,
+              "actual_mean_views_per_post": 4500743.4,
+              "actual_median_eng_per_post": 97066.0,
+              "actual_mean_eng_per_post": 122016.4
+            },
+            {
+              "channel_id": "UCPk2s5c4R_d-EUUNvFFODoA",
+              "channel_title": "Gohar Khan",
+              "posts_allocated": 1,
+              "total_cost_inr": 300000,
+              "test_uploads": 28,
+              "test_visible_eng_uploads": 28,
+              "actual_median_views_per_post": 1488310.5,
+              "actual_mean_views_per_post": 1798594.5,
+              "actual_median_eng_per_post": 48906.5,
+              "actual_mean_eng_per_post": 48900.5
+            },
+            {
+              "channel_id": "UCHO7Wn_VjXJysgi67FreYTw",
+              "channel_title": "Foodwatii",
+              "posts_allocated": 2,
+              "total_cost_inr": 300000,
+              "test_uploads": 15,
+              "test_visible_eng_uploads": 15,
+              "actual_median_views_per_post": 290751.0,
+              "actual_mean_views_per_post": 536550.7,
+              "actual_median_eng_per_post": 11933.0,
+              "actual_mean_eng_per_post": 18676.5
+            },
+            {
+              "channel_id": "UCcOHDIezcw4SJZnxM06lxTQ",
+              "channel_title": "Gagan Saini",
+              "posts_allocated": 1,
+              "total_cost_inr": 60000,
+              "test_uploads": 17,
+              "test_visible_eng_uploads": 17,
+              "actual_median_views_per_post": 132429.0,
+              "actual_mean_views_per_post": 241550.2,
+              "actual_median_eng_per_post": 3324.0,
+              "actual_mean_eng_per_post": 6579.1
+            },
+            {
+              "channel_id": "UC-wlgHHHk21-6itC4oGczJQ",
+              "channel_title": "Gharkonnaa",
+              "posts_allocated": 1,
+              "total_cost_inr": 20000,
+              "test_uploads": 7,
+              "test_visible_eng_uploads": 7,
+              "actual_median_views_per_post": 513811.0,
+              "actual_mean_views_per_post": 856181.0,
+              "actual_median_eng_per_post": 5483.0,
+              "actual_mean_eng_per_post": 8649.0
+            },
+            {
+              "channel_id": "UCC48gXyt1tcirJuKrYS9m-g",
+              "channel_title": "Deep Impact",
+              "posts_allocated": 3,
+              "total_cost_inr": 15000,
+              "test_uploads": 12,
+              "test_visible_eng_uploads": 12,
+              "actual_median_views_per_post": 296.0,
+              "actual_mean_views_per_post": 552.2,
+              "actual_median_eng_per_post": 1.0,
+              "actual_mean_eng_per_post": 1.6
+            },
+            {
+              "channel_id": "UC14fd6S6rj9r9gnn7c9o3JA",
+              "channel_title": "Krish Gautam Vlogz ",
+              "posts_allocated": 1,
+              "total_cost_inr": 5000,
+              "test_uploads": 31,
+              "test_visible_eng_uploads": 31,
+              "actual_median_views_per_post": 2372.0,
+              "actual_mean_views_per_post": 27401.0,
+              "actual_median_eng_per_post": 57.0,
+              "actual_mean_eng_per_post": 310.6
+            }
+          ]
+        }
+      },
+      "top_followed_baseline": {
+        "solver_meta": {
+          "solver": "HiGHS",
+          "pulp_version": "4.4.0",
+          "status": "Optimal",
+          "optimal": true,
+          "objective": 20850200.0,
+          "solve_time_sec": 0.0341,
+          "mip_gap": 0.0,
+          "num_variables": 246,
+          "num_constraints": 372
+        },
+        "constraint_checks": {
+          "total_budget": {
+            "rule": "Total spend <= ₹10,00,000",
+            "limit": 1000000,
+            "achieved": 1000000,
+            "passed": true,
+            "status": "PASS"
+          },
+          "min_creators": {
+            "rule": "Selected creators >= 4",
+            "limit": 4,
+            "achieved": 5,
+            "passed": true,
+            "status": "PASS"
+          },
+          "max_mega_creators": {
+            "rule": "Mega creators (>= 10,00,000 subs) <= 2",
+            "limit": 2,
+            "achieved": 2,
+            "passed": true,
+            "status": "PASS"
+          },
+          "max_posts_per_creator": {
+            "rule": "Posts per creator <= 3",
+            "limit": 3,
+            "achieved": 2,
+            "passed": true,
+            "status": "PASS"
+          },
+          "max_single_creator_share": {
+            "rule": "Single creator spend <= 35% (₹3,50,000)",
+            "limit": 350000,
+            "achieved": 300000,
+            "achieved_share_pct": 30.0,
+            "passed": true,
+            "status": "PASS"
+          }
+        },
+        "eval": {
+          "total_spend_inr": 1000000,
+          "selected_count": 5,
+          "total_posts_allocated": 7,
+          "coverage_views_creators": "4/5",
+          "coverage_eng_creators": "4/5",
+          "missing_view_creators": [
+            "The Diet Channel (Hindi) (UC2_esJlDY1OcL7md9zp070A)"
+          ],
+          "missing_eng_creators": [
+            "The Diet Channel (Hindi) (UC2_esJlDY1OcL7md9zp070A)"
+          ],
+          "raw_achieved_median_views": 4752788.5,
+          "raw_achieved_mean_views": 6123243.9,
+          "raw_achieved_median_engagement": 114871.0,
+          "raw_achieved_mean_engagement": 138790.7,
+          "median_views_per_1k_inr_all_spend": 4752.8,
+          "median_views_per_1k_inr_covered": 4950.8,
+          "median_eng_per_1k_inr_all_spend": 114.87,
+          "median_eng_per_1k_inr_covered": 119.66,
+          "per_creator": [
+            {
+              "channel_id": "UC53cAvFeWsNwsfCQnJmLjDQ",
+              "channel_title": "Satvic Movement",
+              "posts_allocated": 1,
+              "total_cost_inr": 300000,
+              "test_uploads": 28,
+              "test_visible_eng_uploads": 28,
+              "actual_median_views_per_post": 3426363.5,
+              "actual_mean_views_per_post": 4500743.4,
+              "actual_median_eng_per_post": 97066.0,
+              "actual_mean_eng_per_post": 122016.4
+            },
+            {
+              "channel_id": "UCYC6Vcczj8v-Y5OgpEJTFBw",
+              "channel_title": "Fit Tuber",
+              "posts_allocated": 1,
+              "total_cost_inr": 300000,
+              "test_uploads": 3,
+              "test_visible_eng_uploads": 3,
+              "actual_median_views_per_post": 1311171.0,
+              "actual_mean_views_per_post": 1598563.7,
+              "actual_median_eng_per_post": 17627.0,
+              "actual_mean_eng_per_post": 16516.3
+            },
+            {
+              "channel_id": "UCQp0_CISXo8zgQgDE6xpGPA",
+              "channel_title": "Badri Fitness",
+              "posts_allocated": 2,
+              "total_cost_inr": 300000,
+              "test_uploads": 6,
+              "test_visible_eng_uploads": 6,
+              "actual_median_views_per_post": 3522.5,
+              "actual_mean_views_per_post": 3843.7,
+              "actual_median_eng_per_post": 44.0,
+              "actual_mean_eng_per_post": 51.3
+            },
+            {
+              "channel_id": "UCKWOHh_WY590O6e3OVqen8g",
+              "channel_title": "Darus Kitchen",
+              "posts_allocated": 1,
+              "total_cost_inr": 60000,
+              "test_uploads": 27,
+              "test_visible_eng_uploads": 27,
+              "actual_median_views_per_post": 8209.0,
+              "actual_mean_views_per_post": 16249.6,
+              "actual_median_eng_per_post": 90.0,
+              "actual_mean_eng_per_post": 155.4
+            },
+            {
+              "channel_id": "UC2_esJlDY1OcL7md9zp070A",
+              "channel_title": "The Diet Channel (Hindi)",
+              "posts_allocated": 2,
+              "total_cost_inr": 40000,
+              "test_uploads": 0,
+              "test_visible_eng_uploads": 0,
+              "actual_median_views_per_post": null,
+              "actual_mean_views_per_post": null,
+              "actual_median_eng_per_post": null,
+              "actual_mean_eng_per_post": null
+            }
+          ]
+        }
+      },
+      "simple_median_baseline": {
+        "solver_meta": {
+          "solver": "HiGHS",
+          "pulp_version": "4.4.0",
+          "status": "Optimal",
+          "optimal": true,
+          "objective": 8345906.0,
+          "solve_time_sec": 0.0205,
+          "mip_gap": 0.0,
+          "num_variables": 246,
+          "num_constraints": 372
+        },
+        "constraint_checks": {
+          "total_budget": {
+            "rule": "Total spend <= ₹10,00,000",
+            "limit": 1000000,
+            "achieved": 1000000,
+            "passed": true,
+            "status": "PASS"
+          },
+          "min_creators": {
+            "rule": "Selected creators >= 4",
+            "limit": 4,
+            "achieved": 5,
+            "passed": true,
+            "status": "PASS"
+          },
+          "max_mega_creators": {
+            "rule": "Mega creators (>= 10,00,000 subs) <= 2",
+            "limit": 2,
+            "achieved": 2,
+            "passed": true,
+            "status": "PASS"
+          },
+          "max_posts_per_creator": {
+            "rule": "Posts per creator <= 3",
+            "limit": 3,
+            "achieved": 2,
+            "passed": true,
+            "status": "PASS"
+          },
+          "max_single_creator_share": {
+            "rule": "Single creator spend <= 35% (₹3,50,000)",
+            "limit": 350000,
+            "achieved": 300000,
+            "achieved_share_pct": 30.0,
+            "passed": true,
+            "status": "PASS"
+          }
+        },
+        "eval": {
+          "total_spend_inr": 1000000,
+          "selected_count": 5,
+          "total_posts_allocated": 7,
+          "coverage_views_creators": "5/5",
+          "coverage_eng_creators": "5/5",
+          "missing_view_creators": [],
+          "missing_eng_creators": [],
+          "raw_achieved_median_views": 6656227.0,
+          "raw_achieved_mean_views": 9326351.4,
+          "raw_achieved_median_engagement": 184128.5,
+          "raw_achieved_mean_engagement": 232147.0,
+          "median_views_per_1k_inr_all_spend": 6656.2,
+          "median_views_per_1k_inr_covered": 6656.2,
+          "median_eng_per_1k_inr_all_spend": 184.13,
+          "median_eng_per_1k_inr_covered": 184.13,
+          "per_creator": [
+            {
+              "channel_id": "UC53cAvFeWsNwsfCQnJmLjDQ",
+              "channel_title": "Satvic Movement",
+              "posts_allocated": 1,
+              "total_cost_inr": 300000,
+              "test_uploads": 28,
+              "test_visible_eng_uploads": 28,
+              "actual_median_views_per_post": 3426363.5,
+              "actual_mean_views_per_post": 4500743.4,
+              "actual_median_eng_per_post": 97066.0,
+              "actual_mean_eng_per_post": 122016.4
+            },
+            {
+              "channel_id": "UCPk2s5c4R_d-EUUNvFFODoA",
+              "channel_title": "Gohar Khan",
+              "posts_allocated": 1,
+              "total_cost_inr": 300000,
+              "test_uploads": 28,
+              "test_visible_eng_uploads": 28,
+              "actual_median_views_per_post": 1488310.5,
+              "actual_mean_views_per_post": 1798594.5,
+              "actual_median_eng_per_post": 48906.5,
+              "actual_mean_eng_per_post": 48900.5
+            },
+            {
+              "channel_id": "UCHO7Wn_VjXJysgi67FreYTw",
+              "channel_title": "Foodwatii",
+              "posts_allocated": 2,
+              "total_cost_inr": 300000,
+              "test_uploads": 15,
+              "test_visible_eng_uploads": 15,
+              "actual_median_views_per_post": 290751.0,
+              "actual_mean_views_per_post": 536550.7,
+              "actual_median_eng_per_post": 11933.0,
+              "actual_mean_eng_per_post": 18676.5
+            },
+            {
+              "channel_id": "UCcOHDIezcw4SJZnxM06lxTQ",
+              "channel_title": "Gagan Saini",
+              "posts_allocated": 1,
+              "total_cost_inr": 60000,
+              "test_uploads": 17,
+              "test_visible_eng_uploads": 17,
+              "actual_median_views_per_post": 132429.0,
+              "actual_mean_views_per_post": 241550.2,
+              "actual_median_eng_per_post": 3324.0,
+              "actual_mean_eng_per_post": 6579.1
+            },
+            {
+              "channel_id": "UC-wlgHHHk21-6itC4oGczJQ",
+              "channel_title": "Gharkonnaa",
+              "posts_allocated": 2,
+              "total_cost_inr": 40000,
+              "test_uploads": 7,
+              "test_visible_eng_uploads": 7,
+              "actual_median_views_per_post": 513811.0,
+              "actual_mean_views_per_post": 856181.0,
+              "actual_median_eng_per_post": 5483.0,
+              "actual_mean_eng_per_post": 8649.0
+            }
+          ]
+        }
+      },
+      "lifts": {
+        "views_vs_top_followed_pct": 29.31,
+        "views_per_1k_vs_top_followed_pct": 29.31,
+        "eng_vs_top_followed_pct": 55.57,
+        "eng_per_1k_vs_top_followed_pct": 55.58,
+        "views_vs_simple_median_pct": -7.67,
+        "eng_vs_simple_median_pct": -2.95
+      }
+    }
+  },
+  "sample_conflicts": [
+    {
+      "channel_id": "UC_8xN9P40pxMh_vArbmUZqA",
+      "channel_title": "Say Swag",
+      "niche": "skincare_beauty",
+      "subscriber_tier": "1M+",
+      "conflict_type": "INTEL_VS_AUDITOR",
+      "agent_positions": {
+        "trend_scout": "trend_score=0.0/100, momentum_share=0.00",
+        "influencer_intel": "expected_views=53,551, uncertainty_ratio=5.11",
+        "campaign_auditor": "trust_score=32.0/100, brand_fit=40.6/100, dormant=True, hidden_likes=0%, disabled_comments=0%"
+      },
+      "action_taken": "VETO",
+      "penalty_factor": 0.0,
+      "max_posts_override": 0,
+      "rationale": "Vetoed: high views (53,551) but critical low Trust Score (32.0 < 35)."
+    },
+    {
+      "channel_id": "UCX79tdSg7jJCNz_0PIZP-Zw",
+      "channel_title": "Monti Sarkar ♡",
+      "niche": "skincare_beauty",
+      "subscriber_tier": "10k-50k",
+      "conflict_type": "FIT_VS_ACTIVITY_TRANSPARENCY",
+      "agent_positions": {
+        "trend_scout": "trend_score=50.6/100, momentum_share=0.14",
+        "influencer_intel": "expected_views=13,102, uncertainty_ratio=3.38",
+        "campaign_auditor": "trust_score=39.7/100, brand_fit=86.8/100, dormant=False, hidden_likes=52%, disabled_comments=0%"
+      },
+      "action_taken": "CAP_POSTS_1_AND_PENALTY (0.72x)",
+      "penalty_factor": 0.72,
+      "max_posts_override": 1,
+      "rationale": "Strong Brand Fit (86.8/100 >= 70), but Auditor flagged hidden likes 52% (>40%, transparency warning). Capped to 1 post and penalized objective."
+    },
+    {
+      "channel_id": "UCMO0fL9oNCKscgzJQgrfbmQ",
+      "channel_title": "Fit beauty",
+      "niche": "skincare_beauty",
+      "subscriber_tier": "1M+",
+      "conflict_type": "TREND_VS_INTEL",
+      "agent_positions": {
+        "trend_scout": "trend_score=83.5/100, momentum_share=0.50",
+        "influencer_intel": "expected_views=272,158, uncertainty_ratio=3.63",
+        "campaign_auditor": "trust_score=99.5/100, brand_fit=80.6/100, dormant=False, hidden_likes=0%, disabled_comments=0%"
+      },
+      "action_taken": "CAP_POSTS_1_AND_DISCOUNT (0.80x)",
+      "penalty_factor": 0.8,
+      "max_posts_override": 1,
+      "rationale": "Trend Scout reports high alignment (83.5/100 >= 65), but Influencer Intel shows unstable forecast (uncertainty_ratio=3.63 >= 2.50). Capped to 1 post and discounted downside."
+    }
+  ],
+  "diagnostics": [
+    "Era-flag ablation (`post_aug27_flag`): WAPE changed from 74.69% (no flag) to 75.64% (with flag); raw PICP changed from 72.51% to 71.81%.",
+    "Conformal calibration improved overall held-out PICP from 71.81% (raw) to 77.55% (target ~80%).",
+    "Format note (shorts): signed median bias = +17.97%, raw PICP = 71.56%, conformal PICP = 77.28% — likely influenced by YouTube's Aug 27, 2026 view-count methodology change and creator volatility.",
+    "Format note (long_form): signed median bias = +27.77%, raw PICP = 72.10%, conformal PICP = 77.86% — likely influenced by YouTube's Aug 27, 2026 view-count methodology change and creator volatility.",
+    "Raw view-count WAPE (75.64%) is high because viral outliers dominate linear sum-of-error metrics; MdAPE (68.94%) and log-pinball (0.3171) reflect typical per-video forecast accuracy more fairly."
+  ]
+}

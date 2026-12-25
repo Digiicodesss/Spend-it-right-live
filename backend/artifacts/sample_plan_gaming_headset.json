@@ -1,0 +1,838 @@
+{
+  "brief": {
+    "brief_id": "gaming_headset",
+    "title": "Budget Gaming Headset Under ₹2,500 (Gaming & Budget Tech)",
+    "target_niche": "gaming_budget_tech",
+    "brief_text": "Budget wireless and wired gaming headset under 2500 rupees with ultra low latency detachable mic, strong bass, comfortable ear cushions, BGMI mobile and PC gaming compatibility, unboxing and honest sound test for Indian budget gamers."
+  },
+  "as_of_date": "2026-09-25T00:00:00+00:00",
+  "feasible": true,
+  "budget_inr": 1000000,
+  "total_spend_inr": 1000000,
+  "budget_utilization_pct": 100.0,
+  "candidate_pool_size": 118,
+  "vetoed_count": 0,
+  "locked_creators": [],
+  "excluded_creators": [],
+  "solver_meta": {
+    "solver": "HiGHS",
+    "pulp_version": "4.4.0",
+    "status": "Optimal",
+    "optimal": true,
+    "objective": 15238603.99,
+    "solve_time_sec": 0.0206,
+    "mip_gap": 0.0,
+    "num_variables": 236,
+    "num_constraints": 357
+  },
+  "objective_weights": {
+    "formula": "downside_weighted_views * fit_multiplier * trend_multiplier * trust_multiplier * conflict_penalty_factor",
+    "expected_views_weight": 0.6,
+    "low_views_weight": 0.4,
+    "fit_base": 0.45,
+    "fit_slope": 0.55,
+    "trend_base": 0.85,
+    "trend_slope": 0.3,
+    "trust_base": 0.35,
+    "trust_slope": 0.65
+  },
+  "rising_topics": [
+    {
+      "term": "iphone duo",
+      "niche": "gaming_budget_tech",
+      "is_short": false,
+      "trend_score": 100.0,
+      "momentum_lift_pct": 1000.0,
+      "acceleration_pct": 1000.0,
+      "recent_post_count": 10,
+      "baseline_weekly_avg": 0.0,
+      "recent_weekly_avg": 2.5,
+      "recent_creator_count": 8,
+      "sample_video_ids": [
+        "tLeQSc-LN9k",
+        "KgbE1JwCII4",
+        "UvR22wkjMj0"
+      ]
+    },
+    {
+      "term": "bbd",
+      "niche": "gaming_budget_tech",
+      "is_short": true,
+      "trend_score": 100.0,
+      "momentum_lift_pct": 550.0,
+      "acceleration_pct": 600.0,
+      "recent_post_count": 6,
+      "baseline_weekly_avg": 0.12,
+      "recent_weekly_avg": 1.5,
+      "recent_creator_count": 3,
+      "sample_video_ids": [
+        "tMY_jurRF94",
+        "mePmocv-tKg",
+        "ijwXQv_ecTM"
+      ]
+    },
+    {
+      "term": "iphone",
+      "niche": "gaming_budget_tech",
+      "is_short": false,
+      "trend_score": 93.76,
+      "momentum_lift_pct": 291.3,
+      "acceleration_pct": 200.0,
+      "recent_post_count": 45,
+      "baseline_weekly_avg": 2.88,
+      "recent_weekly_avg": 11.25,
+      "recent_creator_count": 20,
+      "sample_video_ids": [
+        "mn3ewQvVCSQ",
+        "8MLlUafCvFM",
+        "msthIq99lZg"
+      ]
+    },
+    {
+      "term": "actually",
+      "niche": "gaming_budget_tech",
+      "is_short": true,
+      "trend_score": 81.35,
+      "momentum_lift_pct": 154.5,
+      "acceleration_pct": 180.0,
+      "recent_post_count": 14,
+      "baseline_weekly_avg": 1.38,
+      "recent_weekly_avg": 3.5,
+      "recent_creator_count": 8,
+      "sample_video_ids": [
+        "mw6bCdK3Vhg",
+        "-PU58Hsl9qk",
+        "8gobEswTFZU"
+      ]
+    },
+    {
+      "term": "billion",
+      "niche": "gaming_budget_tech",
+      "is_short": false,
+      "trend_score": 73.0,
+      "momentum_lift_pct": 1020.0,
+      "acceleration_pct": 460.0,
+      "recent_post_count": 28,
+      "baseline_weekly_avg": 0.62,
+      "recent_weekly_avg": 7.0,
+      "recent_creator_count": 8,
+      "sample_video_ids": [
+        "bbh4gX4kli8",
+        "XJvfB4V99Dg",
+        "JcUAoyPWVAY"
+      ]
+    },
+    {
+      "term": "big billion",
+      "niche": "gaming_budget_tech",
+      "is_short": false,
+      "trend_score": 71.47,
+      "momentum_lift_pct": 1020.0,
+      "acceleration_pct": 460.0,
+      "recent_post_count": 28,
+      "baseline_weekly_avg": 0.62,
+      "recent_weekly_avg": 7.0,
+      "recent_creator_count": 8,
+      "sample_video_ids": [
+        "bbh4gX4kli8",
+        "XJvfB4V99Dg",
+        "JcUAoyPWVAY"
+      ]
+    },
+    {
+      "term": "speed",
+      "niche": "gaming_budget_tech",
+      "is_short": true,
+      "trend_score": 71.22,
+      "momentum_lift_pct": 300.0,
+      "acceleration_pct": 500.0,
+      "recent_post_count": 6,
+      "baseline_weekly_avg": 0.38,
+      "recent_weekly_avg": 1.5,
+      "recent_creator_count": 5,
+      "sample_video_ids": [
+        "3HB3PBsRO7Y",
+        "W6rnAWG0WDs",
+        "KD8lDFWLmWs"
+      ]
+    },
+    {
+      "term": "airpods",
+      "niche": "gaming_budget_tech",
+      "is_short": true,
+      "trend_score": 67.43,
+      "momentum_lift_pct": 550.0,
+      "acceleration_pct": 600.0,
+      "recent_post_count": 6,
+      "baseline_weekly_avg": 0.12,
+      "recent_weekly_avg": 1.5,
+      "recent_creator_count": 3,
+      "sample_video_ids": [
+        "2YFxp_t_FQU",
+        "SsamN_KtiL4",
+        "tTHBsjy96-E"
+      ]
+    }
+  ],
+  "selected_creators": [
+    {
+      "channel_id": "UCKnNrlSJF_hWoBSz1lY_D7g",
+      "channel_title": "NOT YOUR TYPE",
+      "handle": "@notyourtype",
+      "niche": "gaming_budget_tech",
+      "country": "UNSPECIFIED",
+      "subscriber_count": 10300000,
+      "subscriber_tier": "1M+",
+      "is_mega": true,
+      "price_per_post_inr": 300000,
+      "posts_allocated": 1,
+      "total_cost_inr": 300000,
+      "budget_share_pct": 30.0,
+      "dominant_format": "long_form",
+      "recent_short_share": 0.0,
+      "forecast_per_post": {
+        "low_views": 3938086.4,
+        "expected_views": 22974279.0,
+        "high_views": 38217476.6,
+        "expected_engagement": 392069.9,
+        "uncertainty_ratio": 1.492
+      },
+      "forecast_total": {
+        "low_views": 3938086.4,
+        "expected_views": 22974279.0,
+        "high_views": 38217476.6,
+        "expected_engagement": 392069.9
+      },
+      "scores": {
+        "trust_score": 99.49,
+        "brand_fit_score": 44.03,
+        "tfidf_cosine_sim": 0.0208,
+        "trend_alignment_score": 0.0,
+        "penalty_factor": 1.0,
+        "risk_adjusted_value_per_post": 9006832.77
+      },
+      "trend_matched_topics": [],
+      "evidence_flags": [
+        {
+          "code": "CLEAN_AUDIT",
+          "severity": "OK",
+          "message": "No engagement anomalies, transparency warnings, or dormancy detected vs 1M+::long_form peers."
+        }
+      ],
+      "hidden_likes_rate": 0.0,
+      "disabled_comments_rate": 0.0
+    },
+    {
+      "channel_id": "UCX8pnu3DYUnx8qy8V_c6oHg",
+      "channel_title": "Techno Gamerz",
+      "handle": "@technogamerzofficial",
+      "niche": "gaming_budget_tech",
+      "country": "IN",
+      "subscriber_count": 54400000,
+      "subscriber_tier": "1M+",
+      "is_mega": true,
+      "price_per_post_inr": 300000,
+      "posts_allocated": 1,
+      "total_cost_inr": 300000,
+      "budget_share_pct": 30.0,
+      "dominant_format": "long_form",
+      "recent_short_share": 0.0,
+      "forecast_per_post": {
+        "low_views": 5405923.2,
+        "expected_views": 13358816.6,
+        "high_views": 23508847.9,
+        "expected_engagement": 233524.6,
+        "uncertainty_ratio": 1.355
+      },
+      "forecast_total": {
+        "low_views": 5405923.2,
+        "expected_views": 13358816.6,
+        "high_views": 23508847.9,
+        "expected_engagement": 233524.6
+      },
+      "scores": {
+        "trust_score": 91.52,
+        "brand_fit_score": 44.66,
+        "tfidf_cosine_sim": 0.0223,
+        "trend_alignment_score": 0.0,
+        "penalty_factor": 1.0,
+        "risk_adjusted_value_per_post": 5686195.56
+      },
+      "trend_matched_topics": [],
+      "evidence_flags": [
+        {
+          "code": "CLEAN_AUDIT",
+          "severity": "OK",
+          "message": "No engagement anomalies, transparency warnings, or dormancy detected vs 1M+::long_form peers."
+        }
+      ],
+      "hidden_likes_rate": 0.0,
+      "disabled_comments_rate": 0.0
+    },
+    {
+      "channel_id": "UCXaxXVoETbr0B4dc82yY6Ow",
+      "channel_title": "Yt Speedrun",
+      "handle": "@yt-speedrun",
+      "niche": "gaming_budget_tech",
+      "country": "IN",
+      "subscriber_count": 641000,
+      "subscriber_tier": "200k-1M",
+      "is_mega": false,
+      "price_per_post_inr": 150000,
+      "posts_allocated": 2,
+      "total_cost_inr": 300000,
+      "budget_share_pct": 30.0,
+      "dominant_format": "short",
+      "recent_short_share": 0.8421,
+      "forecast_per_post": {
+        "low_views": 250912.9,
+        "expected_views": 608972.8,
+        "high_views": 1276832.8,
+        "expected_engagement": 26979.7,
+        "uncertainty_ratio": 1.685
+      },
+      "forecast_total": {
+        "low_views": 501825.8,
+        "expected_views": 1217945.6,
+        "high_views": 2553665.6,
+        "expected_engagement": 53959.4
+      },
+      "scores": {
+        "trust_score": 67.43,
+        "brand_fit_score": 48.2,
+        "tfidf_cosine_sim": 0.0305,
+        "trend_alignment_score": 0.0,
+        "penalty_factor": 1.0,
+        "risk_adjusted_value_per_post": 223165.09
+      },
+      "trend_matched_topics": [],
+      "evidence_flags": [
+        {
+          "code": "HIGH_COMMENT_RATIO_VS_PEERS",
+          "severity": "WARNING",
+          "message": "Median comment/view ratio (0.2635%) exceeds 200k-1M::short peer IQR fence (0.1733%); inspect comment quality."
+        }
+      ],
+      "hidden_likes_rate": 0.0,
+      "disabled_comments_rate": 0.0
+    },
+    {
+      "channel_id": "UCJvSb9VfVL-YU1yN6I_WBqA",
+      "channel_title": "Aorus Playz",
+      "handle": "@aorusplayz",
+      "niche": "gaming_budget_tech",
+      "country": "IN",
+      "subscriber_count": 102000,
+      "subscriber_tier": "50k-200k",
+      "is_mega": false,
+      "price_per_post_inr": 60000,
+      "posts_allocated": 1,
+      "total_cost_inr": 60000,
+      "budget_share_pct": 6.0,
+      "dominant_format": "short",
+      "recent_short_share": 0.5,
+      "forecast_per_post": {
+        "low_views": 29273.1,
+        "expected_views": 133751.0,
+        "high_views": 554716.9,
+        "expected_engagement": 3108.8,
+        "uncertainty_ratio": 3.929
+      },
+      "forecast_total": {
+        "low_views": 29273.1,
+        "expected_views": 133751.0,
+        "high_views": 554716.9,
+        "expected_engagement": 3108.8
+      },
+      "scores": {
+        "trust_score": 98.9,
+        "brand_fit_score": 60.1,
+        "tfidf_cosine_sim": 0.0579,
+        "trend_alignment_score": 0.0,
+        "penalty_factor": 1.0,
+        "risk_adjusted_value_per_post": 60576.13
+      },
+      "trend_matched_topics": [],
+      "evidence_flags": [
+        {
+          "code": "CLEAN_AUDIT",
+          "severity": "OK",
+          "message": "No engagement anomalies, transparency warnings, or dormancy detected vs 50k-200k::long_form peers."
+        }
+      ],
+      "hidden_likes_rate": 0.125,
+      "disabled_comments_rate": 0.0
+    },
+    {
+      "channel_id": "UCm7g0TmUq3SRjkaHXtHsQ1A",
+      "channel_title": "RIG VeDA Tamil",
+      "handle": "@rigvedapctamil",
+      "niche": "gaming_budget_tech",
+      "country": "IN",
+      "subscriber_count": 23700,
+      "subscriber_tier": "10k-50k",
+      "is_mega": false,
+      "price_per_post_inr": 20000,
+      "posts_allocated": 2,
+      "total_cost_inr": 40000,
+      "budget_share_pct": 4.0,
+      "dominant_format": "long_form",
+      "recent_short_share": 0.1818,
+      "forecast_per_post": {
+        "low_views": 12382.0,
+        "expected_views": 45752.6,
+        "high_views": 224361.4,
+        "expected_engagement": 1785.4,
+        "uncertainty_ratio": 4.633
+      },
+      "forecast_total": {
+        "low_views": 24764.0,
+        "expected_views": 91505.2,
+        "high_views": 448722.8,
+        "expected_engagement": 3570.8
+      },
+      "scores": {
+        "trust_score": 92.13,
+        "brand_fit_score": 50.09,
+        "tfidf_cosine_sim": 0.0348,
+        "trend_alignment_score": 5.59,
+        "penalty_factor": 1.0,
+        "risk_adjusted_value_per_post": 19334.68
+      },
+      "trend_matched_topics": [
+        "evo"
+      ],
+      "evidence_flags": [
+        {
+          "code": "RECENT_VIEW_SPIKE",
+          "severity": "INFO",
+          "message": "Recent max video reached 14.2x creator median views; verify repeatability."
+        },
+        {
+          "code": "CLEAN_AUDIT",
+          "severity": "OK",
+          "message": "No engagement anomalies, transparency warnings, or dormancy detected vs 10k-50k::long_form peers."
+        }
+      ],
+      "hidden_likes_rate": 0.0,
+      "disabled_comments_rate": 0.0
+    }
+  ],
+  "predicted_totals": {
+    "low_views": 9899872.5,
+    "expected_views": 37776297.4,
+    "high_views": 65283429.8,
+    "expected_engagement": 686233.5,
+    "expected_views_per_1k_inr": 37776.3
+  },
+  "conflicts_resolved_count": 23,
+  "conflicts_resolved": [
+    {
+      "channel_id": "UCMx1buKzKAMZhA0QjuBJMsg",
+      "channel_title": "WildZilla Tech",
+      "niche": "gaming_budget_tech",
+      "subscriber_tier": "1M+",
+      "conflict_type": "INTEL_VS_AUDITOR",
+      "agent_positions": {
+        "trend_scout": "trend_score=26.7/100, momentum_share=0.17",
+        "influencer_intel": "expected_views=118,497, uncertainty_ratio=7.66",
+        "campaign_auditor": "trust_score=76.7/100, brand_fit=66.5/100, dormant=False, hidden_likes=0%, disabled_comments=0%"
+      },
+      "action_taken": "RISK_PENALTY (0.60x)",
+      "penalty_factor": 0.6,
+      "max_posts_override": 3,
+      "rationale": "Influencer Intel projects top-35% views (118,497 >= 28,637), but Campaign Auditor flagged severe anomaly flag. Applied risk penalty."
+    },
+    {
+      "channel_id": "UCDQ7m1H7ndx48nqTtryphHA",
+      "channel_title": "TECHY EAGLE",
+      "niche": "gaming_budget_tech",
+      "subscriber_tier": "200k-1M",
+      "conflict_type": "INTEL_VS_AUDITOR",
+      "agent_positions": {
+        "trend_scout": "trend_score=28.9/100, momentum_share=0.20",
+        "influencer_intel": "expected_views=67,808, uncertainty_ratio=19.70",
+        "campaign_auditor": "trust_score=84.0/100, brand_fit=88.8/100, dormant=False, hidden_likes=20%, disabled_comments=0%"
+      },
+      "action_taken": "RISK_PENALTY (0.60x)",
+      "penalty_factor": 0.6,
+      "max_posts_override": 3,
+      "rationale": "Influencer Intel projects top-35% views (67,808 >= 28,637), but Campaign Auditor flagged severe anomaly flag. Applied risk penalty."
+    },
+    {
+      "channel_id": "UChxK_CwwMx47mxsi-QEhKEQ",
+      "channel_title": "1GB Tech",
+      "niche": "gaming_budget_tech",
+      "subscriber_tier": "200k-1M",
+      "conflict_type": "INTEL_VS_AUDITOR",
+      "agent_positions": {
+        "trend_scout": "trend_score=54.0/100, momentum_share=0.09",
+        "influencer_intel": "expected_views=37,146, uncertainty_ratio=7.87",
+        "campaign_auditor": "trust_score=72.8/100, brand_fit=56.0/100, dormant=False, hidden_likes=0%, disabled_comments=0%"
+      },
+      "action_taken": "RISK_PENALTY (0.60x)",
+      "penalty_factor": 0.6,
+      "max_posts_override": 3,
+      "rationale": "Influencer Intel projects top-35% views (37,146 >= 28,637), but Campaign Auditor flagged severe anomaly flag. Applied risk penalty."
+    },
+    {
+      "channel_id": "UC9CGj0Q1ansl0g-l9a5dw1A",
+      "channel_title": "Mohit Pal",
+      "niche": "gaming_budget_tech",
+      "subscriber_tier": "50k-200k",
+      "conflict_type": "INTEL_VS_AUDITOR",
+      "agent_positions": {
+        "trend_scout": "trend_score=0.0/100, momentum_share=0.00",
+        "influencer_intel": "expected_views=87,787, uncertainty_ratio=18.27",
+        "campaign_auditor": "trust_score=64.6/100, brand_fit=35.0/100, dormant=True, hidden_likes=37%, disabled_comments=0%"
+      },
+      "action_taken": "RISK_PENALTY (0.60x)",
+      "penalty_factor": 0.6,
+      "max_posts_override": 3,
+      "rationale": "Influencer Intel projects top-35% views (87,787 >= 28,637), but Campaign Auditor flagged severe anomaly flag. Applied risk penalty."
+    },
+    {
+      "channel_id": "UCQ-7yY9imIxyG6FPVBpkPkQ",
+      "channel_title": "Bhaarat Chaudhary",
+      "niche": "gaming_budget_tech",
+      "subscriber_tier": "50k-200k",
+      "conflict_type": "INTEL_VS_AUDITOR",
+      "agent_positions": {
+        "trend_scout": "trend_score=19.3/100, momentum_share=0.07",
+        "influencer_intel": "expected_views=105,994, uncertainty_ratio=6.17",
+        "campaign_auditor": "trust_score=86.0/100, brand_fit=35.0/100, dormant=False, hidden_likes=0%, disabled_comments=0%"
+      },
+      "action_taken": "RISK_PENALTY (0.60x)",
+      "penalty_factor": 0.6,
+      "max_posts_override": 3,
+      "rationale": "Influencer Intel projects top-35% views (105,994 >= 28,637), but Campaign Auditor flagged severe anomaly flag. Applied risk penalty."
+    },
+    {
+      "channel_id": "UCakfrdHa0lItW8e5qpZd5lA",
+      "channel_title": "GadgetWiser",
+      "niche": "gaming_budget_tech",
+      "subscriber_tier": "50k-200k",
+      "conflict_type": "INTEL_VS_AUDITOR",
+      "agent_positions": {
+        "trend_scout": "trend_score=26.0/100, momentum_share=0.17",
+        "influencer_intel": "expected_views=79,731, uncertainty_ratio=15.49",
+        "campaign_auditor": "trust_score=80.2/100, brand_fit=66.7/100, dormant=False, hidden_likes=0%, disabled_comments=0%"
+      },
+      "action_taken": "RISK_PENALTY (0.60x)",
+      "penalty_factor": 0.6,
+      "max_posts_override": 3,
+      "rationale": "Influencer Intel projects top-35% views (79,731 >= 28,637), but Campaign Auditor flagged severe anomaly flag. Applied risk penalty."
+    },
+    {
+      "channel_id": "UCU0kfdMalI5WrFbHnpYtRFA",
+      "channel_title": "Tech India Firm",
+      "niche": "gaming_budget_tech",
+      "subscriber_tier": "200k-1M",
+      "conflict_type": "FIT_VS_ACTIVITY_TRANSPARENCY",
+      "agent_positions": {
+        "trend_scout": "trend_score=0.0/100, momentum_share=0.00",
+        "influencer_intel": "expected_views=3,314, uncertainty_ratio=7.09",
+        "campaign_auditor": "trust_score=49.1/100, brand_fit=100.0/100, dormant=True, hidden_likes=0%, disabled_comments=0%"
+      },
+      "action_taken": "CAP_POSTS_1_AND_PENALTY (0.72x)",
+      "penalty_factor": 0.72,
+      "max_posts_override": 1,
+      "rationale": "Strong Brand Fit (100.0/100 >= 70), but Auditor flagged posting dormancy. Capped to 1 post and penalized objective."
+    },
+    {
+      "channel_id": "UC4KKvc7byTkragBAuDaycTA",
+      "channel_title": "Oye Himanshu",
+      "niche": "gaming_budget_tech",
+      "subscriber_tier": "50k-200k",
+      "conflict_type": "FIT_VS_ACTIVITY_TRANSPARENCY",
+      "agent_positions": {
+        "trend_scout": "trend_score=0.0/100, momentum_share=0.00",
+        "influencer_intel": "expected_views=22,328, uncertainty_ratio=15.25",
+        "campaign_auditor": "trust_score=69.8/100, brand_fit=77.4/100, dormant=True, hidden_likes=30%, disabled_comments=35%"
+      },
+      "action_taken": "CAP_POSTS_1_AND_PENALTY (0.72x)",
+      "penalty_factor": 0.72,
+      "max_posts_override": 1,
+      "rationale": "Strong Brand Fit (77.4/100 >= 70), but Auditor flagged posting dormancy. Capped to 1 post and penalized objective."
+    },
+    {
+      "channel_id": "UC9eh3cmZUrrtbJU3YaEPPsA",
+      "channel_title": "Hindi Tech Review",
+      "niche": "gaming_budget_tech",
+      "subscriber_tier": "50k-200k",
+      "conflict_type": "FIT_VS_ACTIVITY_TRANSPARENCY",
+      "agent_positions": {
+        "trend_scout": "trend_score=0.0/100, momentum_share=0.00",
+        "influencer_intel": "expected_views=1,379, uncertainty_ratio=4.37",
+        "campaign_auditor": "trust_score=49.2/100, brand_fit=78.5/100, dormant=True, hidden_likes=17%, disabled_comments=0%"
+      },
+      "action_taken": "CAP_POSTS_1_AND_PENALTY (0.72x)",
+      "penalty_factor": 0.72,
+      "max_posts_override": 1,
+      "rationale": "Strong Brand Fit (78.5/100 >= 70), but Auditor flagged posting dormancy. Capped to 1 post and penalized objective."
+    },
+    {
+      "channel_id": "UCUuk0q814_SVuXfxugBav9A",
+      "channel_title": "Mystic Tech",
+      "niche": "gaming_budget_tech",
+      "subscriber_tier": "10k-50k",
+      "conflict_type": "FIT_VS_ACTIVITY_TRANSPARENCY",
+      "agent_positions": {
+        "trend_scout": "trend_score=19.1/100, momentum_share=0.08",
+        "influencer_intel": "expected_views=796, uncertainty_ratio=3.75",
+        "campaign_auditor": "trust_score=81.2/100, brand_fit=100.0/100, dormant=True, hidden_likes=0%, disabled_comments=0%"
+      },
+      "action_taken": "CAP_POSTS_1_AND_PENALTY (0.72x)",
+      "penalty_factor": 0.72,
+      "max_posts_override": 1,
+      "rationale": "Strong Brand Fit (100.0/100 >= 70), but Auditor flagged posting dormancy. Capped to 1 post and penalized objective."
+    },
+    {
+      "channel_id": "UC-v7Offw5FbqxsAcBJZPG2g",
+      "channel_title": "Unboxing Wala",
+      "niche": "gaming_budget_tech",
+      "subscriber_tier": "<10k",
+      "conflict_type": "FIT_VS_ACTIVITY_TRANSPARENCY",
+      "agent_positions": {
+        "trend_scout": "trend_score=0.0/100, momentum_share=0.00",
+        "influencer_intel": "expected_views=429, uncertainty_ratio=5.35",
+        "campaign_auditor": "trust_score=71.8/100, brand_fit=91.3/100, dormant=True, hidden_likes=0%, disabled_comments=0%"
+      },
+      "action_taken": "CAP_POSTS_1_AND_PENALTY (0.72x)",
+      "penalty_factor": 0.72,
+      "max_posts_override": 1,
+      "rationale": "Strong Brand Fit (91.3/100 >= 70), but Auditor flagged posting dormancy. Capped to 1 post and penalized objective."
+    },
+    {
+      "channel_id": "UCHTlG5YjkEtLbHJzahq95kw",
+      "channel_title": "WebStar Gaming ",
+      "niche": "gaming_budget_tech",
+      "subscriber_tier": "<10k",
+      "conflict_type": "FIT_VS_ACTIVITY_TRANSPARENCY",
+      "agent_positions": {
+        "trend_scout": "trend_score=0.0/100, momentum_share=0.00",
+        "influencer_intel": "expected_views=49, uncertainty_ratio=13.57",
+        "campaign_auditor": "trust_score=56.9/100, brand_fit=72.2/100, dormant=True, hidden_likes=3%, disabled_comments=0%"
+      },
+      "action_taken": "CAP_POSTS_1_AND_PENALTY (0.72x)",
+      "penalty_factor": 0.72,
+      "max_posts_override": 1,
+      "rationale": "Strong Brand Fit (72.2/100 >= 70), but Auditor flagged posting dormancy. Capped to 1 post and penalized objective."
+    },
+    {
+      "channel_id": "UC57mHEIqfzje745kGEAbZ2g",
+      "channel_title": "Impact reviews",
+      "niche": "gaming_budget_tech",
+      "subscriber_tier": "<10k",
+      "conflict_type": "FIT_VS_ACTIVITY_TRANSPARENCY",
+      "agent_positions": {
+        "trend_scout": "trend_score=0.0/100, momentum_share=0.00",
+        "influencer_intel": "expected_views=35, uncertainty_ratio=25.53",
+        "campaign_auditor": "trust_score=76.4/100, brand_fit=76.2/100, dormant=True, hidden_likes=0%, disabled_comments=0%"
+      },
+      "action_taken": "CAP_POSTS_1_AND_PENALTY (0.72x)",
+      "penalty_factor": 0.72,
+      "max_posts_override": 1,
+      "rationale": "Strong Brand Fit (76.2/100 >= 70), but Auditor flagged posting dormancy. Capped to 1 post and penalized objective."
+    },
+    {
+      "channel_id": "UC5p2HB41JVstSICaaqOr_oA",
+      "channel_title": "GADGETS ONE MALAYALAM TECH TIPS",
+      "niche": "gaming_budget_tech",
+      "subscriber_tier": "1M+",
+      "conflict_type": "TREND_VS_INTEL",
+      "agent_positions": {
+        "trend_scout": "trend_score=68.7/100, momentum_share=0.22",
+        "influencer_intel": "expected_views=15,311, uncertainty_ratio=4.03",
+        "campaign_auditor": "trust_score=92.5/100, brand_fit=68.3/100, dormant=False, hidden_likes=0%, disabled_comments=0%"
+      },
+      "action_taken": "CAP_POSTS_1_AND_DISCOUNT (0.80x)",
+      "penalty_factor": 0.8,
+      "max_posts_override": 1,
+      "rationale": "Trend Scout reports high alignment (68.7/100 >= 65), but Influencer Intel shows unstable forecast (uncertainty_ratio=4.03 >= 2.50). Capped to 1 post and discounted downside."
+    },
+    {
+      "channel_id": "UCAsVow-8MdMejn4LpwzWDWQ",
+      "channel_title": "Mr Technical",
+      "niche": "gaming_budget_tech",
+      "subscriber_tier": "1M+",
+      "conflict_type": "TREND_VS_INTEL",
+      "agent_positions": {
+        "trend_scout": "trend_score=81.7/100, momentum_share=0.30",
+        "influencer_intel": "expected_views=67,856, uncertainty_ratio=6.81",
+        "campaign_auditor": "trust_score=72.3/100, brand_fit=53.3/100, dormant=False, hidden_likes=0%, disabled_comments=0%"
+      },
+      "action_taken": "CAP_POSTS_1_AND_DISCOUNT (0.80x)",
+      "penalty_factor": 0.8,
+      "max_posts_override": 1,
+      "rationale": "Trend Scout reports high alignment (81.7/100 >= 65), but Influencer Intel shows unstable forecast (uncertainty_ratio=6.81 >= 2.50). Capped to 1 post and discounted downside."
+    },
+    {
+      "channel_id": "UC9CowaN91gLuFaFF92t9fWQ",
+      "channel_title": "Gaming Pathshala",
+      "niche": "gaming_budget_tech",
+      "subscriber_tier": "200k-1M",
+      "conflict_type": "TREND_VS_INTEL",
+      "agent_positions": {
+        "trend_scout": "trend_score=94.2/100, momentum_share=0.47",
+        "influencer_intel": "expected_views=104,983, uncertainty_ratio=2.55",
+        "campaign_auditor": "trust_score=97.2/100, brand_fit=62.5/100, dormant=False, hidden_likes=0%, disabled_comments=0%"
+      },
+      "action_taken": "CAP_POSTS_1_AND_DISCOUNT (0.80x)",
+      "penalty_factor": 0.8,
+      "max_posts_override": 1,
+      "rationale": "Trend Scout reports high alignment (94.2/100 >= 65), but Influencer Intel shows unstable forecast (uncertainty_ratio=2.55 >= 2.50). Capped to 1 post and discounted downside."
+    },
+    {
+      "channel_id": "UCUuh2FAXecgF2cxXvgENqVw",
+      "channel_title": "Gadget Gig",
+      "niche": "gaming_budget_tech",
+      "subscriber_tier": "200k-1M",
+      "conflict_type": "TREND_VS_INTEL",
+      "agent_positions": {
+        "trend_scout": "trend_score=90.6/100, momentum_share=0.34",
+        "influencer_intel": "expected_views=49,615, uncertainty_ratio=6.87",
+        "campaign_auditor": "trust_score=85.4/100, brand_fit=70.0/100, dormant=False, hidden_likes=0%, disabled_comments=0%"
+      },
+      "action_taken": "CAP_POSTS_1_AND_DISCOUNT (0.80x)",
+      "penalty_factor": 0.8,
+      "max_posts_override": 1,
+      "rationale": "Trend Scout reports high alignment (90.6/100 >= 65), but Influencer Intel shows unstable forecast (uncertainty_ratio=6.87 >= 2.50). Capped to 1 post and discounted downside."
+    },
+    {
+      "channel_id": "UC4eU_j-leK5_O068bmnZvXQ",
+      "channel_title": "MoonMayan",
+      "niche": "gaming_budget_tech",
+      "subscriber_tier": "200k-1M",
+      "conflict_type": "TREND_VS_INTEL",
+      "agent_positions": {
+        "trend_scout": "trend_score=93.4/100, momentum_share=0.44",
+        "influencer_intel": "expected_views=65,359, uncertainty_ratio=10.13",
+        "campaign_auditor": "trust_score=89.3/100, brand_fit=64.4/100, dormant=False, hidden_likes=0%, disabled_comments=0%"
+      },
+      "action_taken": "CAP_POSTS_1_AND_DISCOUNT (0.80x)",
+      "penalty_factor": 0.8,
+      "max_posts_override": 1,
+      "rationale": "Trend Scout reports high alignment (93.4/100 >= 65), but Influencer Intel shows unstable forecast (uncertainty_ratio=10.13 >= 2.50). Capped to 1 post and discounted downside."
+    },
+    {
+      "channel_id": "UCE2xAWyWyOpZz4CtRI7K8Bg",
+      "channel_title": "Technolobe",
+      "niche": "gaming_budget_tech",
+      "subscriber_tier": "200k-1M",
+      "conflict_type": "TREND_VS_INTEL",
+      "agent_positions": {
+        "trend_scout": "trend_score=90.3/100, momentum_share=0.33",
+        "influencer_intel": "expected_views=66,698, uncertainty_ratio=4.73",
+        "campaign_auditor": "trust_score=90.7/100, brand_fit=48.0/100, dormant=False, hidden_likes=0%, disabled_comments=0%"
+      },
+      "action_taken": "CAP_POSTS_1_AND_DISCOUNT (0.80x)",
+      "penalty_factor": 0.8,
+      "max_posts_override": 1,
+      "rationale": "Trend Scout reports high alignment (90.3/100 >= 65), but Influencer Intel shows unstable forecast (uncertainty_ratio=4.73 >= 2.50). Capped to 1 post and discounted downside."
+    },
+    {
+      "channel_id": "UCRnUEemBCkn-QUN25sqHQbA",
+      "channel_title": "Smart Supporter",
+      "niche": "gaming_budget_tech",
+      "subscriber_tier": "50k-200k",
+      "conflict_type": "TREND_VS_INTEL",
+      "agent_positions": {
+        "trend_scout": "trend_score=70.0/100, momentum_share=0.18",
+        "influencer_intel": "expected_views=20,729, uncertainty_ratio=4.69",
+        "campaign_auditor": "trust_score=79.9/100, brand_fit=53.0/100, dormant=False, hidden_likes=0%, disabled_comments=0%"
+      },
+      "action_taken": "CAP_POSTS_1_AND_DISCOUNT (0.80x)",
+      "penalty_factor": 0.8,
+      "max_posts_override": 1,
+      "rationale": "Trend Scout reports high alignment (70.0/100 >= 65), but Influencer Intel shows unstable forecast (uncertainty_ratio=4.69 >= 2.50). Capped to 1 post and discounted downside."
+    },
+    {
+      "channel_id": "UC70DR71Pl0DFjbi_7AZ7W-Q",
+      "channel_title": "TECH BOX HINDI",
+      "niche": "gaming_budget_tech",
+      "subscriber_tier": "10k-50k",
+      "conflict_type": "TREND_VS_INTEL",
+      "agent_positions": {
+        "trend_scout": "trend_score=86.3/100, momentum_share=0.20",
+        "influencer_intel": "expected_views=5,430, uncertainty_ratio=5.05",
+        "campaign_auditor": "trust_score=99.8/100, brand_fit=74.4/100, dormant=False, hidden_likes=0%, disabled_comments=0%"
+      },
+      "action_taken": "CAP_POSTS_1_AND_DISCOUNT (0.80x)",
+      "penalty_factor": 0.8,
+      "max_posts_override": 1,
+      "rationale": "Trend Scout reports high alignment (86.3/100 >= 65), but Influencer Intel shows unstable forecast (uncertainty_ratio=5.05 >= 2.50). Capped to 1 post and discounted downside."
+    },
+    {
+      "channel_id": "UC-B4PgjW06Usp2TA5kpMGYw",
+      "channel_title": "Tech Help India",
+      "niche": "gaming_budget_tech",
+      "subscriber_tier": "10k-50k",
+      "conflict_type": "TREND_VS_INTEL",
+      "agent_positions": {
+        "trend_scout": "trend_score=100.0/100, momentum_share=0.67",
+        "influencer_intel": "expected_views=7,549, uncertainty_ratio=6.74",
+        "campaign_auditor": "trust_score=90.4/100, brand_fit=58.0/100, dormant=False, hidden_likes=0%, disabled_comments=0%"
+      },
+      "action_taken": "CAP_POSTS_1_AND_DISCOUNT (0.80x)",
+      "penalty_factor": 0.8,
+      "max_posts_override": 1,
+      "rationale": "Trend Scout reports high alignment (100.0/100 >= 65), but Influencer Intel shows unstable forecast (uncertainty_ratio=6.74 >= 2.50). Capped to 1 post and discounted downside."
+    },
+    {
+      "channel_id": "UC66NXAw1ydnUy3VDWENtNGA",
+      "channel_title": "Soul Tech",
+      "niche": "gaming_budget_tech",
+      "subscriber_tier": "<10k",
+      "conflict_type": "TREND_VS_INTEL",
+      "agent_positions": {
+        "trend_scout": "trend_score=97.2/100, momentum_share=0.58",
+        "influencer_intel": "expected_views=5,589, uncertainty_ratio=6.89",
+        "campaign_auditor": "trust_score=98.3/100, brand_fit=43.6/100, dormant=False, hidden_likes=0%, disabled_comments=0%"
+      },
+      "action_taken": "CAP_POSTS_1_AND_DISCOUNT (0.80x)",
+      "penalty_factor": 0.8,
+      "max_posts_override": 1,
+      "rationale": "Trend Scout reports high alignment (97.2/100 >= 65), but Influencer Intel shows unstable forecast (uncertainty_ratio=6.89 >= 2.50). Capped to 1 post and discounted downside."
+    }
+  ],
+  "constraint_checks": {
+    "total_budget": {
+      "rule": "Total spend <= ₹10,00,000",
+      "limit": 1000000,
+      "achieved": 1000000,
+      "passed": true,
+      "status": "PASS"
+    },
+    "min_creators": {
+      "rule": "Selected creators >= 4",
+      "limit": 4,
+      "achieved": 5,
+      "passed": true,
+      "status": "PASS"
+    },
+    "max_mega_creators": {
+      "rule": "Mega creators (>= 10,00,000 subs) <= 2",
+      "limit": 2,
+      "achieved": 2,
+      "passed": true,
+      "status": "PASS"
+    },
+    "max_posts_per_creator": {
+      "rule": "Posts per creator <= 3",
+      "limit": 3,
+      "achieved": 2,
+      "passed": true,
+      "status": "PASS"
+    },
+    "max_single_creator_share": {
+      "rule": "Single creator spend <= 35% (₹3,50,000)",
+      "limit": 350000,
+      "achieved": 300000,
+      "achieved_share_pct": 30.0,
+      "passed": true,
+      "status": "PASS"
+    }
+  },
+  "all_constraints_passed": true
+}

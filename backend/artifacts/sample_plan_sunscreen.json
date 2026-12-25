@@ -1,0 +1,797 @@
+{
+  "brief": {
+    "brief_id": "sunscreen",
+    "title": "Lightweight Matte Sunscreen SPF 50+ (Skincare & Beauty)",
+    "target_niche": "skincare_beauty",
+    "brief_text": "Lightweight matte SPF 50+ PA++++ sunscreen formulated for Indian humid summers. No white cast, non-greasy, sweat-resistant daily wear skincare for oily and combination Indian skin, Gen Z college students, and young professionals."
+  },
+  "as_of_date": "2026-09-25T00:00:00+00:00",
+  "feasible": true,
+  "budget_inr": 1000000,
+  "total_spend_inr": 1000000,
+  "budget_utilization_pct": 100.0,
+  "candidate_pool_size": 119,
+  "vetoed_count": 2,
+  "locked_creators": [],
+  "excluded_creators": [],
+  "solver_meta": {
+    "solver": "HiGHS",
+    "pulp_version": "4.4.0",
+    "status": "Optimal",
+    "optimal": true,
+    "objective": 7191416.79,
+    "solve_time_sec": 0.0342,
+    "mip_gap": 0.0,
+    "num_variables": 238,
+    "num_constraints": 362
+  },
+  "objective_weights": {
+    "formula": "downside_weighted_views * fit_multiplier * trend_multiplier * trust_multiplier * conflict_penalty_factor",
+    "expected_views_weight": 0.6,
+    "low_views_weight": 0.4,
+    "fit_base": 0.45,
+    "fit_slope": 0.55,
+    "trend_base": 0.85,
+    "trend_slope": 0.3,
+    "trust_base": 0.35,
+    "trust_slope": 0.65
+  },
+  "rising_topics": [
+    {
+      "term": "festive",
+      "niche": "skincare_beauty",
+      "is_short": true,
+      "trend_score": 100.0,
+      "momentum_lift_pct": 411.1,
+      "acceleration_pct": 228.6,
+      "recent_post_count": 23,
+      "baseline_weekly_avg": 1.12,
+      "recent_weekly_avg": 5.75,
+      "recent_creator_count": 14,
+      "sample_video_ids": [
+        "8jrC_6PJXlo",
+        "4vu32WBkZkU",
+        "klrGC_zPbG8"
+      ]
+    },
+    {
+      "term": "years",
+      "niche": "skincare_beauty",
+      "is_short": false,
+      "trend_score": 100.0,
+      "momentum_lift_pct": 750.0,
+      "acceleration_pct": 750.0,
+      "recent_post_count": 17,
+      "baseline_weekly_avg": 0.5,
+      "recent_weekly_avg": 4.25,
+      "recent_creator_count": 7,
+      "sample_video_ids": [
+        "cbyuHc5QeqI",
+        "EPSXqH9NWB8",
+        "hMpqWhDOREg"
+      ]
+    },
+    {
+      "term": "ganesh",
+      "niche": "skincare_beauty",
+      "is_short": true,
+      "trend_score": 82.4,
+      "momentum_lift_pct": 600.0,
+      "acceleration_pct": 600.0,
+      "recent_post_count": 6,
+      "baseline_weekly_avg": 0.0,
+      "recent_weekly_avg": 1.5,
+      "recent_creator_count": 5,
+      "sample_video_ids": [
+        "etbqN91VcRI",
+        "zYFNOAjMSaU",
+        "rBG_zl-3OIc"
+      ]
+    },
+    {
+      "term": "janmashtami",
+      "niche": "skincare_beauty",
+      "is_short": true,
+      "trend_score": 56.87,
+      "momentum_lift_pct": 400.0,
+      "acceleration_pct": 400.0,
+      "recent_post_count": 4,
+      "baseline_weekly_avg": 0.0,
+      "recent_weekly_avg": 1.0,
+      "recent_creator_count": 3,
+      "sample_video_ids": [
+        "blAYUa4Fzm8",
+        "NM6xoFZd9nc",
+        "9hdjBqPXuiU"
+      ]
+    },
+    {
+      "term": "ganpati",
+      "niche": "skincare_beauty",
+      "is_short": true,
+      "trend_score": 55.97,
+      "momentum_lift_pct": 500.0,
+      "acceleration_pct": 500.0,
+      "recent_post_count": 5,
+      "baseline_weekly_avg": 0.0,
+      "recent_weekly_avg": 1.25,
+      "recent_creator_count": 5,
+      "sample_video_ids": [
+        "7jtEbFLPREk",
+        "IdZKtwCN_zs",
+        "KLIWVniSiHY"
+      ]
+    },
+    {
+      "term": "wonder",
+      "niche": "skincare_beauty",
+      "is_short": false,
+      "trend_score": 50.55,
+      "momentum_lift_pct": 1150.0,
+      "acceleration_pct": 1200.0,
+      "recent_post_count": 12,
+      "baseline_weekly_avg": 0.12,
+      "recent_weekly_avg": 3.0,
+      "recent_creator_count": 3,
+      "sample_video_ids": [
+        "JwHSJaIxWqA",
+        "WXEPs7RrEDo",
+        "Q59A0Kx2tq4"
+      ]
+    },
+    {
+      "term": "meeshoapp",
+      "niche": "skincare_beauty",
+      "is_short": true,
+      "trend_score": 50.18,
+      "momentum_lift_pct": 600.0,
+      "acceleration_pct": 600.0,
+      "recent_post_count": 6,
+      "baseline_weekly_avg": 0.0,
+      "recent_weekly_avg": 1.5,
+      "recent_creator_count": 3,
+      "sample_video_ids": [
+        "vsPF6Rqq5s8",
+        "3xgTni3YCnA",
+        "dctavQNkYhs"
+      ]
+    },
+    {
+      "term": "big",
+      "niche": "skincare_beauty",
+      "is_short": false,
+      "trend_score": 49.66,
+      "momentum_lift_pct": 450.0,
+      "acceleration_pct": 500.0,
+      "recent_post_count": 5,
+      "baseline_weekly_avg": 0.12,
+      "recent_weekly_avg": 1.25,
+      "recent_creator_count": 5,
+      "sample_video_ids": [
+        "o8RrpwP9epg",
+        "vekSJrZNkXI",
+        "TAM5e2OeRwg"
+      ]
+    }
+  ],
+  "selected_creators": [
+    {
+      "channel_id": "UCHXLHapBVeJPHACQJGkHunw",
+      "channel_title": "Shadhik Azeez",
+      "handle": "@shadhikazeez",
+      "niche": "skincare_beauty",
+      "country": "IN",
+      "subscriber_count": 4180000,
+      "subscriber_tier": "1M+",
+      "is_mega": true,
+      "price_per_post_inr": 300000,
+      "posts_allocated": 1,
+      "total_cost_inr": 300000,
+      "budget_share_pct": 30.0,
+      "dominant_format": "long_form",
+      "recent_short_share": 0.0,
+      "forecast_per_post": {
+        "low_views": 3018133.1,
+        "expected_views": 9073961.1,
+        "high_views": 20666687.6,
+        "expected_engagement": 283503.0,
+        "uncertainty_ratio": 1.945
+      },
+      "forecast_total": {
+        "low_views": 3018133.1,
+        "expected_views": 9073961.1,
+        "high_views": 20666687.6,
+        "expected_engagement": 283503.0
+      },
+      "scores": {
+        "trust_score": 94.7,
+        "brand_fit_score": 35.0,
+        "tfidf_cosine_sim": 0.0,
+        "trend_alignment_score": 12.76,
+        "penalty_factor": 1.0,
+        "risk_adjusted_value_per_post": 3665437.86
+      },
+      "trend_matched_topics": [
+        "big"
+      ],
+      "evidence_flags": [
+        {
+          "code": "CLEAN_AUDIT",
+          "severity": "OK",
+          "message": "No engagement anomalies, transparency warnings, or dormancy detected vs 1M+::long_form peers."
+        }
+      ],
+      "hidden_likes_rate": 0.0,
+      "disabled_comments_rate": 0.0
+    },
+    {
+      "channel_id": "UCpKhb97MU80Ni4Sj1PfxY8w",
+      "channel_title": "Charanjeet Kaur",
+      "handle": "@charannshernii",
+      "niche": "skincare_beauty",
+      "country": "IN",
+      "subscriber_count": 2030000,
+      "subscriber_tier": "1M+",
+      "is_mega": true,
+      "price_per_post_inr": 300000,
+      "posts_allocated": 1,
+      "total_cost_inr": 300000,
+      "budget_share_pct": 30.0,
+      "dominant_format": "short",
+      "recent_short_share": 0.6286,
+      "forecast_per_post": {
+        "low_views": 1703072.8,
+        "expected_views": 7442297.6,
+        "high_views": 20115367.0,
+        "expected_engagement": 184742.6,
+        "uncertainty_ratio": 2.474
+      },
+      "forecast_total": {
+        "low_views": 1703072.8,
+        "expected_views": 7442297.6,
+        "high_views": 20115367.0,
+        "expected_engagement": 184742.6
+      },
+      "scores": {
+        "trust_score": 100.0,
+        "brand_fit_score": 37.0,
+        "tfidf_cosine_sim": 0.0046,
+        "trend_alignment_score": 0.0,
+        "penalty_factor": 1.0,
+        "risk_adjusted_value_per_post": 2858811.9
+      },
+      "trend_matched_topics": [],
+      "evidence_flags": [
+        {
+          "code": "CLEAN_AUDIT",
+          "severity": "OK",
+          "message": "No engagement anomalies, transparency warnings, or dormancy detected vs 1M+::short peers."
+        }
+      ],
+      "hidden_likes_rate": 0.0,
+      "disabled_comments_rate": 0.0
+    },
+    {
+      "channel_id": "UC4Od06BfmUtZ6yb_Wb0uU3g",
+      "channel_title": "kelly",
+      "handle": "@itsbabykelz",
+      "niche": "skincare_beauty",
+      "country": "UNSPECIFIED",
+      "subscriber_count": 686000,
+      "subscriber_tier": "200k-1M",
+      "is_mega": false,
+      "price_per_post_inr": 150000,
+      "posts_allocated": 2,
+      "total_cost_inr": 300000,
+      "budget_share_pct": 30.0,
+      "dominant_format": "long_form",
+      "recent_short_share": 0.3103,
+      "forecast_per_post": {
+        "low_views": 143128.5,
+        "expected_views": 520066.9,
+        "high_views": 2743477.4,
+        "expected_engagement": 23046.3,
+        "uncertainty_ratio": 5.0
+      },
+      "forecast_total": {
+        "low_views": 286257.0,
+        "expected_views": 1040133.8,
+        "high_views": 5486954.8,
+        "expected_engagement": 46092.6
+      },
+      "scores": {
+        "trust_score": 89.04,
+        "brand_fit_score": 79.23,
+        "tfidf_cosine_sim": 0.1021,
+        "trend_alignment_score": 0.0,
+        "penalty_factor": 1.0,
+        "risk_adjusted_value_per_post": 258232.15
+      },
+      "trend_matched_topics": [],
+      "evidence_flags": [
+        {
+          "code": "RECENT_VIEW_SPIKE",
+          "severity": "INFO",
+          "message": "Recent max video reached 15.2x creator median views; verify repeatability."
+        },
+        {
+          "code": "CLEAN_AUDIT",
+          "severity": "OK",
+          "message": "No engagement anomalies, transparency warnings, or dormancy detected vs 200k-1M::long_form peers."
+        }
+      ],
+      "hidden_likes_rate": 0.0,
+      "disabled_comments_rate": 0.0
+    },
+    {
+      "channel_id": "UCFmvLbwdcs0yBD00fKRZEqA",
+      "channel_title": "Sana Saifi",
+      "handle": "@thesanasaifi",
+      "niche": "skincare_beauty",
+      "country": "IN",
+      "subscriber_count": 146000,
+      "subscriber_tier": "50k-200k",
+      "is_mega": false,
+      "price_per_post_inr": 60000,
+      "posts_allocated": 1,
+      "total_cost_inr": 60000,
+      "budget_share_pct": 6.0,
+      "dominant_format": "short",
+      "recent_short_share": 0.641,
+      "forecast_per_post": {
+        "low_views": 54012.5,
+        "expected_views": 172347.5,
+        "high_views": 1085448.5,
+        "expected_engagement": 6571.2,
+        "uncertainty_ratio": 5.985
+      },
+      "forecast_total": {
+        "low_views": 54012.5,
+        "expected_views": 172347.5,
+        "high_views": 1085448.5,
+        "expected_engagement": 6571.2
+      },
+      "scores": {
+        "trust_score": 92.14,
+        "brand_fit_score": 82.38,
+        "tfidf_cosine_sim": 0.1093,
+        "trend_alignment_score": 36.3,
+        "penalty_factor": 1.0,
+        "risk_adjusted_value_per_post": 102727.4
+      },
+      "trend_matched_topics": [
+        "skin makeup",
+        "ready",
+        "event",
+        "water"
+      ],
+      "evidence_flags": [
+        {
+          "code": "CLEAN_AUDIT",
+          "severity": "OK",
+          "message": "No engagement anomalies, transparency warnings, or dormancy detected vs 50k-200k::short peers."
+        }
+      ],
+      "hidden_likes_rate": 0.0,
+      "disabled_comments_rate": 0.0
+    },
+    {
+      "channel_id": "UC9uvypELvwOV77jtVRReaMQ",
+      "channel_title": "Shruthi Bavisetti",
+      "handle": "@shruthi_bavisetti",
+      "niche": "skincare_beauty",
+      "country": "UNSPECIFIED",
+      "subscriber_count": 35500,
+      "subscriber_tier": "10k-50k",
+      "is_mega": false,
+      "price_per_post_inr": 20000,
+      "posts_allocated": 2,
+      "total_cost_inr": 40000,
+      "budget_share_pct": 4.0,
+      "dominant_format": "long_form",
+      "recent_short_share": 0.4444,
+      "forecast_per_post": {
+        "low_views": 11032.3,
+        "expected_views": 74883.5,
+        "high_views": 686650.6,
+        "expected_engagement": 1573.7,
+        "uncertainty_ratio": 9.022
+      },
+      "forecast_total": {
+        "low_views": 22064.6,
+        "expected_views": 149767.0,
+        "high_views": 1373301.2,
+        "expected_engagement": 3147.4
+      },
+      "scores": {
+        "trust_score": 88.59,
+        "brand_fit_score": 100.0,
+        "tfidf_cosine_sim": 0.2054,
+        "trend_alignment_score": 8.38,
+        "penalty_factor": 0.6,
+        "risk_adjusted_value_per_post": 23987.67
+      },
+      "trend_matched_topics": [
+        "water"
+      ],
+      "evidence_flags": [
+        {
+          "code": "EXTREME_VIEW_VOLATILITY",
+          "severity": "WARNING",
+          "message": "View p95/median ratio is 18.3x (> 8x), indicating viral/paid outlier variance."
+        }
+      ],
+      "hidden_likes_rate": 0.0,
+      "disabled_comments_rate": 0.0
+    }
+  ],
+  "predicted_totals": {
+    "low_views": 5083540.0,
+    "expected_views": 17878507.0,
+    "high_views": 48727759.1,
+    "expected_engagement": 524056.8,
+    "expected_views_per_1k_inr": 17878.5
+  },
+  "conflicts_resolved_count": 20,
+  "conflicts_resolved": [
+    {
+      "channel_id": "UC_8xN9P40pxMh_vArbmUZqA",
+      "channel_title": "Say Swag",
+      "niche": "skincare_beauty",
+      "subscriber_tier": "1M+",
+      "conflict_type": "INTEL_VS_AUDITOR",
+      "agent_positions": {
+        "trend_scout": "trend_score=0.0/100, momentum_share=0.00",
+        "influencer_intel": "expected_views=53,551, uncertainty_ratio=5.11",
+        "campaign_auditor": "trust_score=32.0/100, brand_fit=40.6/100, dormant=True, hidden_likes=0%, disabled_comments=0%"
+      },
+      "action_taken": "VETO",
+      "penalty_factor": 0.0,
+      "max_posts_override": 0,
+      "rationale": "Vetoed: high views (53,551) but critical low Trust Score (32.0 < 35)."
+    },
+    {
+      "channel_id": "UC5qhqSIcahBKKMEdLPFqeVA",
+      "channel_title": "Mamaearth India",
+      "niche": "skincare_beauty",
+      "subscriber_tier": "50k-200k",
+      "conflict_type": "INTEL_VS_AUDITOR",
+      "agent_positions": {
+        "trend_scout": "trend_score=0.0/100, momentum_share=0.00",
+        "influencer_intel": "expected_views=1,275,910, uncertainty_ratio=51.50",
+        "campaign_auditor": "trust_score=34.5/100, brand_fit=41.8/100, dormant=False, hidden_likes=0%, disabled_comments=0%"
+      },
+      "action_taken": "VETO",
+      "penalty_factor": 0.0,
+      "max_posts_override": 0,
+      "rationale": "Vetoed: high views (1,275,910) but critical low Trust Score (34.5 < 35)."
+    },
+    {
+      "channel_id": "UCHB7C9wDcFQguDm84nh9KCw",
+      "channel_title": "Dhvani Bhanushali",
+      "niche": "skincare_beauty",
+      "subscriber_tier": "1M+",
+      "conflict_type": "INTEL_VS_AUDITOR",
+      "agent_positions": {
+        "trend_scout": "trend_score=18.2/100, momentum_share=0.25",
+        "influencer_intel": "expected_views=42,331, uncertainty_ratio=19.58",
+        "campaign_auditor": "trust_score=67.1/100, brand_fit=35.0/100, dormant=False, hidden_likes=0%, disabled_comments=0%"
+      },
+      "action_taken": "RISK_PENALTY (0.60x)",
+      "penalty_factor": 0.6,
+      "max_posts_override": 3,
+      "rationale": "Influencer Intel projects top-35% views (42,331 >= 40,376), but Campaign Auditor flagged severe anomaly flag. Applied risk penalty."
+    },
+    {
+      "channel_id": "UCeHzl7yBvyu3HalVxQScdhg",
+      "channel_title": "Madhuri Dixit Nene",
+      "niche": "skincare_beauty",
+      "subscriber_tier": "1M+",
+      "conflict_type": "INTEL_VS_AUDITOR",
+      "agent_positions": {
+        "trend_scout": "trend_score=0.0/100, momentum_share=0.00",
+        "influencer_intel": "expected_views=134,570, uncertainty_ratio=5.00",
+        "campaign_auditor": "trust_score=50.5/100, brand_fit=39.5/100, dormant=True, hidden_likes=0%, disabled_comments=0%"
+      },
+      "action_taken": "RISK_PENALTY (0.60x)",
+      "penalty_factor": 0.6,
+      "max_posts_override": 3,
+      "rationale": "Influencer Intel projects top-35% views (134,570 >= 40,376), but Campaign Auditor flagged Trust Score 50.5 < 55. Applied risk penalty."
+    },
+    {
+      "channel_id": "UCMiHKPizKBZGNojXfkIVFBg",
+      "channel_title": "MBBS Wali Didi",
+      "niche": "skincare_beauty",
+      "subscriber_tier": "200k-1M",
+      "conflict_type": "INTEL_VS_AUDITOR",
+      "agent_positions": {
+        "trend_scout": "trend_score=11.6/100, momentum_share=0.17",
+        "influencer_intel": "expected_views=370,194, uncertainty_ratio=8.20",
+        "campaign_auditor": "trust_score=87.2/100, brand_fit=49.5/100, dormant=False, hidden_likes=0%, disabled_comments=0%"
+      },
+      "action_taken": "RISK_PENALTY (0.60x)",
+      "penalty_factor": 0.6,
+      "max_posts_override": 3,
+      "rationale": "Influencer Intel projects top-35% views (370,194 >= 40,376), but Campaign Auditor flagged severe anomaly flag. Applied risk penalty."
+    },
+    {
+      "channel_id": "UCMO-eBo-xdOV8YkAPKB7_JA",
+      "channel_title": "Koyal Bhattacharjee",
+      "niche": "skincare_beauty",
+      "subscriber_tier": "50k-200k",
+      "conflict_type": "INTEL_VS_AUDITOR",
+      "agent_positions": {
+        "trend_scout": "trend_score=12.0/100, momentum_share=0.04",
+        "influencer_intel": "expected_views=138,128, uncertainty_ratio=7.69",
+        "campaign_auditor": "trust_score=86.2/100, brand_fit=62.2/100, dormant=False, hidden_likes=0%, disabled_comments=0%"
+      },
+      "action_taken": "RISK_PENALTY (0.60x)",
+      "penalty_factor": 0.6,
+      "max_posts_override": 3,
+      "rationale": "Influencer Intel projects top-35% views (138,128 >= 40,376), but Campaign Auditor flagged severe anomaly flag. Applied risk penalty."
+    },
+    {
+      "channel_id": "UC_WFZwKndr-jzIvKo1m-NyQ",
+      "channel_title": "Sangita's beauty Tips",
+      "niche": "skincare_beauty",
+      "subscriber_tier": "50k-200k",
+      "conflict_type": "INTEL_VS_AUDITOR",
+      "agent_positions": {
+        "trend_scout": "trend_score=49.1/100, momentum_share=0.26",
+        "influencer_intel": "expected_views=76,318, uncertainty_ratio=9.24",
+        "campaign_auditor": "trust_score=79.2/100, brand_fit=85.0/100, dormant=False, hidden_likes=0%, disabled_comments=0%"
+      },
+      "action_taken": "RISK_PENALTY (0.60x)",
+      "penalty_factor": 0.6,
+      "max_posts_override": 3,
+      "rationale": "Influencer Intel projects top-35% views (76,318 >= 40,376), but Campaign Auditor flagged severe anomaly flag. Applied risk penalty."
+    },
+    {
+      "channel_id": "UCNnKe8kGaSpzjJtpXYZ9IYg",
+      "channel_title": "Aayushhi Rana",
+      "niche": "skincare_beauty",
+      "subscriber_tier": "50k-200k",
+      "conflict_type": "INTEL_VS_AUDITOR",
+      "agent_positions": {
+        "trend_scout": "trend_score=12.6/100, momentum_share=0.05",
+        "influencer_intel": "expected_views=41,955, uncertainty_ratio=12.67",
+        "campaign_auditor": "trust_score=86.2/100, brand_fit=86.6/100, dormant=False, hidden_likes=0%, disabled_comments=0%"
+      },
+      "action_taken": "RISK_PENALTY (0.60x)",
+      "penalty_factor": 0.6,
+      "max_posts_override": 3,
+      "rationale": "Influencer Intel projects top-35% views (41,955 >= 40,376), but Campaign Auditor flagged severe anomaly flag. Applied risk penalty."
+    },
+    {
+      "channel_id": "UC42U0LqYpJVy4Nrh5s54Fgw",
+      "channel_title": "Atchaya Sony ",
+      "niche": "skincare_beauty",
+      "subscriber_tier": "50k-200k",
+      "conflict_type": "INTEL_VS_AUDITOR",
+      "agent_positions": {
+        "trend_scout": "trend_score=0.0/100, momentum_share=0.00",
+        "influencer_intel": "expected_views=118,219, uncertainty_ratio=10.30",
+        "campaign_auditor": "trust_score=88.4/100, brand_fit=82.2/100, dormant=False, hidden_likes=0%, disabled_comments=0%"
+      },
+      "action_taken": "RISK_PENALTY (0.60x)",
+      "penalty_factor": 0.6,
+      "max_posts_override": 3,
+      "rationale": "Influencer Intel projects top-35% views (118,219 >= 40,376), but Campaign Auditor flagged severe anomaly flag. Applied risk penalty."
+    },
+    {
+      "channel_id": "UCNjOy7pjyYIdvndaW9q-Kyg",
+      "channel_title": "Godsownprayag",
+      "niche": "skincare_beauty",
+      "subscriber_tier": "50k-200k",
+      "conflict_type": "INTEL_VS_AUDITOR",
+      "agent_positions": {
+        "trend_scout": "trend_score=7.7/100, momentum_share=0.05",
+        "influencer_intel": "expected_views=73,096, uncertainty_ratio=10.17",
+        "campaign_auditor": "trust_score=90.9/100, brand_fit=94.3/100, dormant=False, hidden_likes=0%, disabled_comments=0%"
+      },
+      "action_taken": "RISK_PENALTY (0.60x)",
+      "penalty_factor": 0.6,
+      "max_posts_override": 3,
+      "rationale": "Influencer Intel projects top-35% views (73,096 >= 40,376), but Campaign Auditor flagged severe anomaly flag. Applied risk penalty."
+    },
+    {
+      "channel_id": "UC9uvypELvwOV77jtVRReaMQ",
+      "channel_title": "Shruthi Bavisetti",
+      "niche": "skincare_beauty",
+      "subscriber_tier": "10k-50k",
+      "conflict_type": "INTEL_VS_AUDITOR",
+      "agent_positions": {
+        "trend_scout": "trend_score=8.4/100, momentum_share=0.11",
+        "influencer_intel": "expected_views=74,884, uncertainty_ratio=9.02",
+        "campaign_auditor": "trust_score=88.6/100, brand_fit=100.0/100, dormant=False, hidden_likes=0%, disabled_comments=0%"
+      },
+      "action_taken": "RISK_PENALTY (0.60x)",
+      "penalty_factor": 0.6,
+      "max_posts_override": 3,
+      "rationale": "Influencer Intel projects top-35% views (74,884 >= 40,376), but Campaign Auditor flagged severe anomaly flag. Applied risk penalty."
+    },
+    {
+      "channel_id": "UCX79tdSg7jJCNz_0PIZP-Zw",
+      "channel_title": "Monti Sarkar ♡",
+      "niche": "skincare_beauty",
+      "subscriber_tier": "10k-50k",
+      "conflict_type": "FIT_VS_ACTIVITY_TRANSPARENCY",
+      "agent_positions": {
+        "trend_scout": "trend_score=50.6/100, momentum_share=0.14",
+        "influencer_intel": "expected_views=13,102, uncertainty_ratio=3.38",
+        "campaign_auditor": "trust_score=39.7/100, brand_fit=86.8/100, dormant=False, hidden_likes=52%, disabled_comments=0%"
+      },
+      "action_taken": "CAP_POSTS_1_AND_PENALTY (0.72x)",
+      "penalty_factor": 0.72,
+      "max_posts_override": 1,
+      "rationale": "Strong Brand Fit (86.8/100 >= 70), but Auditor flagged hidden likes 52% (>40%, transparency warning). Capped to 1 post and penalized objective."
+    },
+    {
+      "channel_id": "UC0QtFheunFC4zCjRRlXnj6w",
+      "channel_title": "Sublime Life",
+      "niche": "skincare_beauty",
+      "subscriber_tier": "<10k",
+      "conflict_type": "FIT_VS_ACTIVITY_TRANSPARENCY",
+      "agent_positions": {
+        "trend_scout": "trend_score=0.0/100, momentum_share=0.00",
+        "influencer_intel": "expected_views=1,514, uncertainty_ratio=6.10",
+        "campaign_auditor": "trust_score=76.2/100, brand_fit=79.8/100, dormant=True, hidden_likes=0%, disabled_comments=0%"
+      },
+      "action_taken": "CAP_POSTS_1_AND_PENALTY (0.72x)",
+      "penalty_factor": 0.72,
+      "max_posts_override": 1,
+      "rationale": "Strong Brand Fit (79.8/100 >= 70), but Auditor flagged posting dormancy. Capped to 1 post and penalized objective."
+    },
+    {
+      "channel_id": "UCMO0fL9oNCKscgzJQgrfbmQ",
+      "channel_title": "Fit beauty",
+      "niche": "skincare_beauty",
+      "subscriber_tier": "1M+",
+      "conflict_type": "TREND_VS_INTEL",
+      "agent_positions": {
+        "trend_scout": "trend_score=83.5/100, momentum_share=0.50",
+        "influencer_intel": "expected_views=272,158, uncertainty_ratio=3.63",
+        "campaign_auditor": "trust_score=99.5/100, brand_fit=80.6/100, dormant=False, hidden_likes=0%, disabled_comments=0%"
+      },
+      "action_taken": "CAP_POSTS_1_AND_DISCOUNT (0.80x)",
+      "penalty_factor": 0.8,
+      "max_posts_override": 1,
+      "rationale": "Trend Scout reports high alignment (83.5/100 >= 65), but Influencer Intel shows unstable forecast (uncertainty_ratio=3.63 >= 2.50). Capped to 1 post and discounted downside."
+    },
+    {
+      "channel_id": "UCMGd2CJgU3oNA1z0_Pb83eA",
+      "channel_title": "Super Style Tips",
+      "niche": "skincare_beauty",
+      "subscriber_tier": "1M+",
+      "conflict_type": "TREND_VS_INTEL",
+      "agent_positions": {
+        "trend_scout": "trend_score=90.5/100, momentum_share=0.26",
+        "influencer_intel": "expected_views=120,015, uncertainty_ratio=5.22",
+        "campaign_auditor": "trust_score=96.2/100, brand_fit=68.1/100, dormant=False, hidden_likes=0%, disabled_comments=0%"
+      },
+      "action_taken": "CAP_POSTS_1_AND_DISCOUNT (0.80x)",
+      "penalty_factor": 0.8,
+      "max_posts_override": 1,
+      "rationale": "Trend Scout reports high alignment (90.5/100 >= 65), but Influencer Intel shows unstable forecast (uncertainty_ratio=5.22 >= 2.50). Capped to 1 post and discounted downside."
+    },
+    {
+      "channel_id": "UCITzb2KRTgPundoSqGeCTvQ",
+      "channel_title": "Aarti Kushwaha",
+      "niche": "skincare_beauty",
+      "subscriber_tier": "200k-1M",
+      "conflict_type": "TREND_VS_INTEL",
+      "agent_positions": {
+        "trend_scout": "trend_score=68.6/100, momentum_share=0.10",
+        "influencer_intel": "expected_views=317,464, uncertainty_ratio=5.16",
+        "campaign_auditor": "trust_score=86.2/100, brand_fit=79.5/100, dormant=False, hidden_likes=0%, disabled_comments=0%"
+      },
+      "action_taken": "CAP_POSTS_1_AND_DISCOUNT (0.80x)",
+      "penalty_factor": 0.8,
+      "max_posts_override": 1,
+      "rationale": "Trend Scout reports high alignment (68.6/100 >= 65), but Influencer Intel shows unstable forecast (uncertainty_ratio=5.16 >= 2.50). Capped to 1 post and discounted downside."
+    },
+    {
+      "channel_id": "UC4GsL03r0RQuEI0myH0WC-Q",
+      "channel_title": "Tamanna Dubey",
+      "niche": "skincare_beauty",
+      "subscriber_tier": "50k-200k",
+      "conflict_type": "TREND_VS_INTEL",
+      "agent_positions": {
+        "trend_scout": "trend_score=83.3/100, momentum_share=0.25",
+        "influencer_intel": "expected_views=8,493, uncertainty_ratio=7.36",
+        "campaign_auditor": "trust_score=80.1/100, brand_fit=58.5/100, dormant=False, hidden_likes=0%, disabled_comments=0%"
+      },
+      "action_taken": "CAP_POSTS_1_AND_DISCOUNT (0.80x)",
+      "penalty_factor": 0.8,
+      "max_posts_override": 1,
+      "rationale": "Trend Scout reports high alignment (83.3/100 >= 65), but Influencer Intel shows unstable forecast (uncertainty_ratio=7.36 >= 2.50). Capped to 1 post and discounted downside."
+    },
+    {
+      "channel_id": "UCdZgPx52eUyMmBmmLzkuZQw",
+      "channel_title": "The Soumi's Can Product",
+      "niche": "skincare_beauty",
+      "subscriber_tier": "50k-200k",
+      "conflict_type": "TREND_VS_INTEL",
+      "agent_positions": {
+        "trend_scout": "trend_score=83.1/100, momentum_share=0.26",
+        "influencer_intel": "expected_views=3,065, uncertainty_ratio=7.06",
+        "campaign_auditor": "trust_score=87.4/100, brand_fit=68.8/100, dormant=False, hidden_likes=4%, disabled_comments=0%"
+      },
+      "action_taken": "CAP_POSTS_1_AND_DISCOUNT (0.80x)",
+      "penalty_factor": 0.8,
+      "max_posts_override": 1,
+      "rationale": "Trend Scout reports high alignment (83.1/100 >= 65), but Influencer Intel shows unstable forecast (uncertainty_ratio=7.06 >= 2.50). Capped to 1 post and discounted downside."
+    },
+    {
+      "channel_id": "UC2VPWMcQ1bQZfusob9TjdGg",
+      "channel_title": "makeupspacewithneha",
+      "niche": "skincare_beauty",
+      "subscriber_tier": "50k-200k",
+      "conflict_type": "TREND_VS_INTEL",
+      "agent_positions": {
+        "trend_scout": "trend_score=85.0/100, momentum_share=0.36",
+        "influencer_intel": "expected_views=44,791, uncertainty_ratio=7.26",
+        "campaign_auditor": "trust_score=90.9/100, brand_fit=73.2/100, dormant=False, hidden_likes=0%, disabled_comments=0%"
+      },
+      "action_taken": "CAP_POSTS_1_AND_DISCOUNT (0.80x)",
+      "penalty_factor": 0.8,
+      "max_posts_override": 1,
+      "rationale": "Trend Scout reports high alignment (85.0/100 >= 65), but Influencer Intel shows unstable forecast (uncertainty_ratio=7.26 >= 2.50). Capped to 1 post and discounted downside."
+    },
+    {
+      "channel_id": "UC3rQ_zvoXaPA15zNLtfeHsg",
+      "channel_title": "Varsh Talez",
+      "niche": "skincare_beauty",
+      "subscriber_tier": "<10k",
+      "conflict_type": "TREND_VS_INTEL",
+      "agent_positions": {
+        "trend_scout": "trend_score=100.0/100, momentum_share=0.63",
+        "influencer_intel": "expected_views=1,061, uncertainty_ratio=2.79",
+        "campaign_auditor": "trust_score=100.0/100, brand_fit=65.1/100, dormant=False, hidden_likes=0%, disabled_comments=0%"
+      },
+      "action_taken": "CAP_POSTS_1_AND_DISCOUNT (0.80x)",
+      "penalty_factor": 0.8,
+      "max_posts_override": 1,
+      "rationale": "Trend Scout reports high alignment (100.0/100 >= 65), but Influencer Intel shows unstable forecast (uncertainty_ratio=2.79 >= 2.50). Capped to 1 post and discounted downside."
+    }
+  ],
+  "constraint_checks": {
+    "total_budget": {
+      "rule": "Total spend <= ₹10,00,000",
+      "limit": 1000000,
+      "achieved": 1000000,
+      "passed": true,
+      "status": "PASS"
+    },
+    "min_creators": {
+      "rule": "Selected creators >= 4",
+      "limit": 4,
+      "achieved": 5,
+      "passed": true,
+      "status": "PASS"
+    },
+    "max_mega_creators": {
+      "rule": "Mega creators (>= 10,00,000 subs) <= 2",
+      "limit": 2,
+      "achieved": 2,
+      "passed": true,
+      "status": "PASS"
+    },
+    "max_posts_per_creator": {
+      "rule": "Posts per creator <= 3",
+      "limit": 3,
+      "achieved": 2,
+      "passed": true,
+      "status": "PASS"
+    },
+    "max_single_creator_share": {
+      "rule": "Single creator spend <= 35% (₹3,50,000)",
+      "limit": 350000,
+      "achieved": 300000,
+      "achieved_share_pct": 30.0,
+      "passed": true,
+      "status": "PASS"
+    }
+  },
+  "all_constraints_passed": true
+}
